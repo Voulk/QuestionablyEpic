@@ -1,0 +1,8102 @@
+{
+    "1": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "10": {
+        "EpicF": [
+            9,
+            7,
+            5,
+            4,
+            3
+        ],
+        "SuperiorF": [
+            5,
+            4,
+            3,
+            2,
+            2
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "11": {
+        "EpicF": [
+            10,
+            8,
+            6,
+            4,
+            3
+        ],
+        "SuperiorF": [
+            5,
+            4,
+            3,
+            2,
+            2
+        ],
+        "GoodF": [
+            2,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "12": {
+        "EpicF": [
+            11,
+            8,
+            6,
+            5,
+            4
+        ],
+        "SuperiorF": [
+            6,
+            4,
+            3,
+            3,
+            2
+        ],
+        "GoodF": [
+            2,
+            2,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "13": {
+        "EpicF": [
+            12,
+            9,
+            7,
+            5,
+            4
+        ],
+        "SuperiorF": [
+            7,
+            5,
+            4,
+            3,
+            2
+        ],
+        "GoodF": [
+            3,
+            2,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "14": {
+        "EpicF": [
+            12,
+            9,
+            7,
+            5,
+            4
+        ],
+        "SuperiorF": [
+            7,
+            5,
+            4,
+            3,
+            2
+        ],
+        "GoodF": [
+            3,
+            2,
+            2,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "15": {
+        "EpicF": [
+            13,
+            10,
+            7,
+            5,
+            4
+        ],
+        "SuperiorF": [
+            8,
+            6,
+            4,
+            3,
+            2
+        ],
+        "GoodF": [
+            4,
+            3,
+            2,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "16": {
+        "EpicF": [
+            14,
+            10,
+            8,
+            6,
+            4
+        ],
+        "SuperiorF": [
+            8,
+            6,
+            5,
+            4,
+            3
+        ],
+        "GoodF": [
+            4,
+            3,
+            2,
+            2,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "17": {
+        "EpicF": [
+            14,
+            11,
+            8,
+            6,
+            5
+        ],
+        "SuperiorF": [
+            9,
+            7,
+            5,
+            4,
+            3
+        ],
+        "GoodF": [
+            5,
+            3,
+            3,
+            2,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "18": {
+        "EpicF": [
+            15,
+            11,
+            9,
+            7,
+            5
+        ],
+        "SuperiorF": [
+            9,
+            7,
+            5,
+            4,
+            3
+        ],
+        "GoodF": [
+            5,
+            4,
+            3,
+            2,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "19": {
+        "EpicF": [
+            16,
+            12,
+            9,
+            7,
+            5
+        ],
+        "SuperiorF": [
+            10,
+            8,
+            6,
+            4,
+            3
+        ],
+        "GoodF": [
+            6,
+            4,
+            3,
+            2,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "20": {
+        "EpicF": [
+            16,
+            12,
+            9,
+            7,
+            5
+        ],
+        "SuperiorF": [
+            11,
+            8,
+            6,
+            5,
+            3
+        ],
+        "GoodF": [
+            6,
+            5,
+            3,
+            3,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "21": {
+        "EpicF": [
+            17,
+            13,
+            9,
+            7,
+            5
+        ],
+        "SuperiorF": [
+            11,
+            8,
+            6,
+            5,
+            4
+        ],
+        "GoodF": [
+            7,
+            5,
+            4,
+            3,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "22": {
+        "EpicF": [
+            18,
+            13,
+            10,
+            7,
+            6
+        ],
+        "SuperiorF": [
+            12,
+            9,
+            7,
+            5,
+            4
+        ],
+        "GoodF": [
+            7,
+            5,
+            4,
+            3,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "23": {
+        "EpicF": [
+            18,
+            14,
+            11,
+            8,
+            6
+        ],
+        "SuperiorF": [
+            12,
+            9,
+            7,
+            5,
+            4
+        ],
+        "GoodF": [
+            8,
+            6,
+            4,
+            3,
+            2
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "24": {
+        "EpicF": [
+            19,
+            14,
+            11,
+            8,
+            6
+        ],
+        "SuperiorF": [
+            13,
+            10,
+            7,
+            6,
+            4
+        ],
+        "GoodF": [
+            8,
+            6,
+            5,
+            3,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "25": {
+        "EpicF": [
+            20,
+            15,
+            11,
+            9,
+            7
+        ],
+        "SuperiorF": [
+            14,
+            10,
+            8,
+            6,
+            4
+        ],
+        "GoodF": [
+            9,
+            6,
+            5,
+            4,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "26": {
+        "EpicF": [
+            20,
+            16,
+            11,
+            9,
+            7
+        ],
+        "SuperiorF": [
+            14,
+            11,
+            8,
+            6,
+            5
+        ],
+        "GoodF": [
+            9,
+            7,
+            5,
+            4,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "27": {
+        "EpicF": [
+            21,
+            16,
+            12,
+            9,
+            7
+        ],
+        "SuperiorF": [
+            15,
+            11,
+            8,
+            6,
+            5
+        ],
+        "GoodF": [
+            10,
+            7,
+            5,
+            4,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "28": {
+        "EpicF": [
+            22,
+            16,
+            12,
+            9,
+            7
+        ],
+        "SuperiorF": [
+            15,
+            12,
+            9,
+            7,
+            5
+        ],
+        "GoodF": [
+            10,
+            8,
+            6,
+            4,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "29": {
+        "EpicF": [
+            23,
+            17,
+            13,
+            9,
+            7
+        ],
+        "SuperiorF": [
+            16,
+            12,
+            9,
+            7,
+            5
+        ],
+        "GoodF": [
+            11,
+            8,
+            6,
+            4,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "30": {
+        "EpicF": [
+            23,
+            18,
+            13,
+            10,
+            7
+        ],
+        "SuperiorF": [
+            17,
+            12,
+            9,
+            7,
+            5
+        ],
+        "GoodF": [
+            11,
+            8,
+            6,
+            5,
+            3
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "31": {
+        "EpicF": [
+            24,
+            18,
+            14,
+            10,
+            7
+        ],
+        "SuperiorF": [
+            17,
+            13,
+            10,
+            7,
+            5
+        ],
+        "GoodF": [
+            12,
+            9,
+            6,
+            5,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "32": {
+        "EpicF": [
+            25,
+            18,
+            14,
+            11,
+            8
+        ],
+        "SuperiorF": [
+            18,
+            13,
+            10,
+            8,
+            6
+        ],
+        "GoodF": [
+            12,
+            9,
+            7,
+            5,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "33": {
+        "EpicF": [
+            25,
+            19,
+            14,
+            11,
+            8
+        ],
+        "SuperiorF": [
+            18,
+            14,
+            10,
+            8,
+            6
+        ],
+        "GoodF": [
+            13,
+            9,
+            7,
+            5,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "34": {
+        "EpicF": [
+            26,
+            20,
+            15,
+            11,
+            8
+        ],
+        "SuperiorF": [
+            19,
+            14,
+            11,
+            8,
+            6
+        ],
+        "GoodF": [
+            13,
+            10,
+            7,
+            5,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "35": {
+        "EpicF": [
+            27,
+            20,
+            15,
+            11,
+            9
+        ],
+        "SuperiorF": [
+            20,
+            15,
+            11,
+            8,
+            6
+        ],
+        "GoodF": [
+            14,
+            10,
+            8,
+            6,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "36": {
+        "EpicF": [
+            27,
+            20,
+            16,
+            11,
+            9
+        ],
+        "SuperiorF": [
+            20,
+            15,
+            11,
+            9,
+            6
+        ],
+        "GoodF": [
+            14,
+            11,
+            8,
+            6,
+            4
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "37": {
+        "EpicF": [
+            28,
+            21,
+            16,
+            12,
+            9
+        ],
+        "SuperiorF": [
+            21,
+            16,
+            12,
+            9,
+            7
+        ],
+        "GoodF": [
+            15,
+            11,
+            8,
+            6,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "38": {
+        "EpicF": [
+            29,
+            22,
+            16,
+            12,
+            9
+        ],
+        "SuperiorF": [
+            21,
+            16,
+            12,
+            9,
+            7
+        ],
+        "GoodF": [
+            15,
+            11,
+            8,
+            6,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "39": {
+        "EpicF": [
+            29,
+            22,
+            16,
+            12,
+            9
+        ],
+        "SuperiorF": [
+            22,
+            16,
+            12,
+            9,
+            7
+        ],
+        "GoodF": [
+            16,
+            12,
+            9,
+            7,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "40": {
+        "EpicF": [
+            30,
+            23,
+            17,
+            13,
+            9
+        ],
+        "SuperiorF": [
+            23,
+            17,
+            13,
+            10,
+            7
+        ],
+        "GoodF": [
+            16,
+            12,
+            9,
+            7,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "41": {
+        "EpicF": [
+            31,
+            23,
+            18,
+            13,
+            10
+        ],
+        "SuperiorF": [
+            23,
+            17,
+            13,
+            10,
+            7
+        ],
+        "GoodF": [
+            17,
+            12,
+            9,
+            7,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "42": {
+        "EpicF": [
+            32,
+            24,
+            18,
+            13,
+            10
+        ],
+        "SuperiorF": [
+            24,
+            18,
+            13,
+            10,
+            8
+        ],
+        "GoodF": [
+            17,
+            13,
+            10,
+            7,
+            5
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "43": {
+        "EpicF": [
+            32,
+            24,
+            18,
+            14,
+            10
+        ],
+        "SuperiorF": [
+            24,
+            18,
+            14,
+            10,
+            8
+        ],
+        "GoodF": [
+            18,
+            13,
+            10,
+            7,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "44": {
+        "EpicF": [
+            33,
+            25,
+            18,
+            14,
+            11
+        ],
+        "SuperiorF": [
+            25,
+            19,
+            14,
+            11,
+            8
+        ],
+        "GoodF": [
+            18,
+            14,
+            10,
+            8,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "45": {
+        "EpicF": [
+            34,
+            25,
+            19,
+            14,
+            11
+        ],
+        "SuperiorF": [
+            26,
+            19,
+            14,
+            11,
+            8
+        ],
+        "GoodF": [
+            19,
+            14,
+            10,
+            8,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "46": {
+        "EpicF": [
+            34,
+            25,
+            19,
+            14,
+            11
+        ],
+        "SuperiorF": [
+            26,
+            20,
+            15,
+            11,
+            8
+        ],
+        "GoodF": [
+            19,
+            14,
+            11,
+            8,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "47": {
+        "EpicF": [
+            35,
+            26,
+            20,
+            15,
+            11
+        ],
+        "SuperiorF": [
+            27,
+            20,
+            15,
+            11,
+            8
+        ],
+        "GoodF": [
+            20,
+            15,
+            11,
+            8,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "48": {
+        "EpicF": [
+            36,
+            27,
+            20,
+            15,
+            11
+        ],
+        "SuperiorF": [
+            27,
+            20,
+            15,
+            12,
+            9
+        ],
+        "GoodF": [
+            20,
+            15,
+            11,
+            8,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "49": {
+        "EpicF": [
+            36,
+            27,
+            20,
+            16,
+            11
+        ],
+        "SuperiorF": [
+            28,
+            21,
+            16,
+            12,
+            9
+        ],
+        "GoodF": [
+            21,
+            15,
+            12,
+            9,
+            6
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "50": {
+        "EpicF": [
+            37,
+            28,
+            21,
+            16,
+            12
+        ],
+        "SuperiorF": [
+            28,
+            21,
+            16,
+            12,
+            9
+        ],
+        "GoodF": [
+            21,
+            16,
+            12,
+            9,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "51": {
+        "EpicF": [
+            38,
+            28,
+            21,
+            16,
+            12
+        ],
+        "SuperiorF": [
+            29,
+            22,
+            16,
+            12,
+            9
+        ],
+        "GoodF": [
+            22,
+            16,
+            12,
+            9,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "52": {
+        "EpicF": [
+            38,
+            29,
+            22,
+            16,
+            12
+        ],
+        "SuperiorF": [
+            30,
+            22,
+            17,
+            13,
+            9
+        ],
+        "GoodF": [
+            22,
+            17,
+            12,
+            9,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "53": {
+        "EpicF": [
+            39,
+            29,
+            22,
+            16,
+            12
+        ],
+        "SuperiorF": [
+            30,
+            23,
+            17,
+            13,
+            10
+        ],
+        "GoodF": [
+            23,
+            17,
+            13,
+            9,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "54": {
+        "EpicF": [
+            40,
+            30,
+            22,
+            17,
+            13
+        ],
+        "SuperiorF": [
+            31,
+            23,
+            17,
+            13,
+            10
+        ],
+        "GoodF": [
+            23,
+            17,
+            13,
+            10,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "55": {
+        "EpicF": [
+            41,
+            30,
+            23,
+            17,
+            13
+        ],
+        "SuperiorF": [
+            31,
+            24,
+            18,
+            13,
+            10
+        ],
+        "GoodF": [
+            24,
+            18,
+            13,
+            10,
+            7
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "56": {
+        "EpicF": [
+            41,
+            31,
+            23,
+            18,
+            13
+        ],
+        "SuperiorF": [
+            32,
+            24,
+            18,
+            14,
+            10
+        ],
+        "GoodF": [
+            24,
+            18,
+            14,
+            10,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "57": {
+        "EpicF": [
+            42,
+            32,
+            23,
+            18,
+            13
+        ],
+        "SuperiorF": [
+            33,
+            24,
+            18,
+            14,
+            10
+        ],
+        "GoodF": [
+            25,
+            18,
+            14,
+            10,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "58": {
+        "EpicF": [
+            43,
+            32,
+            24,
+            18,
+            14
+        ],
+        "SuperiorF": [
+            33,
+            25,
+            19,
+            14,
+            11
+        ],
+        "GoodF": [
+            25,
+            19,
+            14,
+            11,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "59": {
+        "EpicF": [
+            43,
+            32,
+            25,
+            18,
+            14
+        ],
+        "SuperiorF": [
+            34,
+            25,
+            19,
+            14,
+            11
+        ],
+        "GoodF": [
+            26,
+            19,
+            14,
+            11,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "60": {
+        "EpicF": [
+            44,
+            33,
+            25,
+            18,
+            14
+        ],
+        "SuperiorF": [
+            34,
+            26,
+            19,
+            15,
+            11
+        ],
+        "GoodF": [
+            26,
+            20,
+            15,
+            11,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "61": {
+        "EpicF": [
+            45,
+            34,
+            25,
+            19,
+            14
+        ],
+        "SuperiorF": [
+            35,
+            26,
+            20,
+            15,
+            11
+        ],
+        "GoodF": [
+            27,
+            20,
+            15,
+            11,
+            8
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "62": {
+        "EpicF": [
+            45,
+            34,
+            25,
+            19,
+            14
+        ],
+        "SuperiorF": [
+            36,
+            27,
+            20,
+            15,
+            11
+        ],
+        "GoodF": [
+            27,
+            20,
+            15,
+            11,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "63": {
+        "EpicF": [
+            46,
+            34,
+            26,
+            19,
+            14
+        ],
+        "SuperiorF": [
+            36,
+            27,
+            20,
+            15,
+            11
+        ],
+        "GoodF": [
+            28,
+            21,
+            15,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "64": {
+        "EpicF": [
+            47,
+            35,
+            26,
+            20,
+            15
+        ],
+        "SuperiorF": [
+            37,
+            28,
+            21,
+            16,
+            12
+        ],
+        "GoodF": [
+            28,
+            21,
+            16,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "65": {
+        "EpicF": [
+            47,
+            36,
+            27,
+            20,
+            15
+        ],
+        "SuperiorF": [
+            37,
+            28,
+            21,
+            16,
+            12
+        ],
+        "GoodF": [
+            29,
+            21,
+            16,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "67": {
+        "EpicF": [
+            48,
+            37,
+            28,
+            20,
+            15
+        ],
+        "SuperiorF": [
+            38,
+            29,
+            21,
+            16,
+            12
+        ],
+        "GoodF": [
+            30,
+            21,
+            16,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "68": {
+        "EpicF": [
+            48,
+            37,
+            28,
+            21,
+            15
+        ],
+        "SuperiorF": [
+            38,
+            29,
+            22,
+            16,
+            12
+        ],
+        "GoodF": [
+            30,
+            22,
+            16,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "69": {
+        "EpicF": [
+            49,
+            37,
+            28,
+            21,
+            16
+        ],
+        "SuperiorF": [
+            38,
+            29,
+            22,
+            17,
+            12
+        ],
+        "GoodF": [
+            30,
+            22,
+            17,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "70": {
+        "EpicF": [
+            49,
+            38,
+            28,
+            21,
+            16
+        ],
+        "SuperiorF": [
+            39,
+            29,
+            22,
+            17,
+            13
+        ],
+        "GoodF": [
+            30,
+            22,
+            17,
+            13,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "71": {
+        "EpicF": [
+            50,
+            38,
+            29,
+            21,
+            16
+        ],
+        "SuperiorF": [
+            39,
+            30,
+            22,
+            17,
+            13
+        ],
+        "GoodF": [
+            31,
+            22,
+            17,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "73": {
+        "EpicF": [
+            51,
+            39,
+            29,
+            22,
+            16
+        ],
+        "SuperiorF": [
+            40,
+            30,
+            23,
+            17,
+            13
+        ],
+        "GoodF": [
+            31,
+            23,
+            17,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "74": {
+        "EpicF": [
+            51,
+            39,
+            29,
+            22,
+            16
+        ],
+        "SuperiorF": [
+            40,
+            30,
+            23,
+            17,
+            13
+        ],
+        "GoodF": [
+            32,
+            23,
+            17,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "75": {
+        "EpicF": [
+            52,
+            40,
+            30,
+            22,
+            16
+        ],
+        "SuperiorF": [
+            41,
+            31,
+            23,
+            18,
+            13
+        ],
+        "GoodF": [
+            32,
+            23,
+            18,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "76": {
+        "EpicF": [
+            52,
+            40,
+            30,
+            22,
+            17
+        ],
+        "SuperiorF": [
+            41,
+            31,
+            23,
+            18,
+            13
+        ],
+        "GoodF": [
+            32,
+            23,
+            18,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "77": {
+        "EpicF": [
+            53,
+            40,
+            30,
+            22,
+            17
+        ],
+        "SuperiorF": [
+            41,
+            31,
+            23,
+            18,
+            13
+        ],
+        "GoodF": [
+            32,
+            23,
+            18,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "78": {
+        "EpicF": [
+            53,
+            41,
+            30,
+            23,
+            17
+        ],
+        "SuperiorF": [
+            42,
+            32,
+            24,
+            18,
+            14
+        ],
+        "GoodF": [
+            33,
+            24,
+            18,
+            14,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "79": {
+        "EpicF": [
+            54,
+            41,
+            31,
+            23,
+            17
+        ],
+        "SuperiorF": [
+            42,
+            32,
+            24,
+            18,
+            14
+        ],
+        "GoodF": [
+            33,
+            24,
+            18,
+            14,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "80": {
+        "EpicF": [
+            54,
+            41,
+            31,
+            23,
+            17
+        ],
+        "SuperiorF": [
+            43,
+            32,
+            24,
+            18,
+            14
+        ],
+        "GoodF": [
+            33,
+            24,
+            18,
+            14,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "81": {
+        "EpicF": [
+            55,
+            42,
+            31,
+            23,
+            17
+        ],
+        "SuperiorF": [
+            43,
+            33,
+            24,
+            19,
+            14
+        ],
+        "GoodF": [
+            34,
+            24,
+            19,
+            14,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "82": {
+        "EpicF": [
+            55,
+            42,
+            32,
+            23,
+            18
+        ],
+        "SuperiorF": [
+            43,
+            33,
+            25,
+            19,
+            14
+        ],
+        "GoodF": [
+            34,
+            25,
+            19,
+            14,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "83": {
+        "EpicF": [
+            56,
+            43,
+            32,
+            24,
+            18
+        ],
+        "SuperiorF": [
+            44,
+            33,
+            25,
+            19,
+            14
+        ],
+        "GoodF": [
+            34,
+            25,
+            19,
+            14,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "84": {
+        "EpicF": [
+            56,
+            43,
+            32,
+            24,
+            18
+        ],
+        "SuperiorF": [
+            44,
+            33,
+            25,
+            19,
+            14
+        ],
+        "GoodF": [
+            35,
+            25,
+            19,
+            14,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "85": {
+        "EpicF": [
+            57,
+            43,
+            33,
+            24,
+            18
+        ],
+        "SuperiorF": [
+            45,
+            34,
+            25,
+            19,
+            14
+        ],
+        "GoodF": [
+            35,
+            25,
+            19,
+            14,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "86": {
+        "EpicF": [
+            57,
+            44,
+            33,
+            24,
+            18
+        ],
+        "SuperiorF": [
+            45,
+            34,
+            26,
+            19,
+            15
+        ],
+        "GoodF": [
+            35,
+            26,
+            19,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "87": {
+        "EpicF": [
+            58,
+            44,
+            33,
+            25,
+            18
+        ],
+        "SuperiorF": [
+            45,
+            34,
+            26,
+            20,
+            15
+        ],
+        "GoodF": [
+            36,
+            26,
+            20,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "88": {
+        "EpicF": [
+            58,
+            45,
+            33,
+            25,
+            19
+        ],
+        "SuperiorF": [
+            46,
+            35,
+            26,
+            20,
+            15
+        ],
+        "GoodF": [
+            36,
+            26,
+            20,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "89": {
+        "EpicF": [
+            59,
+            45,
+            34,
+            25,
+            19
+        ],
+        "SuperiorF": [
+            46,
+            35,
+            26,
+            20,
+            15
+        ],
+        "GoodF": [
+            36,
+            26,
+            20,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "90": {
+        "EpicF": [
+            59,
+            45,
+            34,
+            25,
+            19
+        ],
+        "SuperiorF": [
+            47,
+            35,
+            27,
+            20,
+            15
+        ],
+        "GoodF": [
+            37,
+            27,
+            20,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "91": {
+        "EpicF": [
+            60,
+            46,
+            34,
+            25,
+            19
+        ],
+        "SuperiorF": [
+            47,
+            36,
+            27,
+            20,
+            15
+        ],
+        "GoodF": [
+            37,
+            27,
+            20,
+            15,
+            11
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "92": {
+        "EpicF": [
+            60,
+            46,
+            35,
+            26,
+            19
+        ],
+        "SuperiorF": [
+            48,
+            36,
+            27,
+            21,
+            15
+        ],
+        "GoodF": [
+            37,
+            27,
+            21,
+            15,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "93": {
+        "EpicF": [
+            61,
+            47,
+            35,
+            26,
+            19
+        ],
+        "SuperiorF": [
+            48,
+            36,
+            27,
+            21,
+            16
+        ],
+        "GoodF": [
+            38,
+            27,
+            21,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "94": {
+        "EpicF": [
+            62,
+            47,
+            35,
+            26,
+            20
+        ],
+        "SuperiorF": [
+            48,
+            37,
+            28,
+            21,
+            16
+        ],
+        "GoodF": [
+            38,
+            28,
+            21,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "95": {
+        "EpicF": [
+            62,
+            48,
+            36,
+            26,
+            20
+        ],
+        "SuperiorF": [
+            49,
+            37,
+            28,
+            21,
+            16
+        ],
+        "GoodF": [
+            38,
+            28,
+            21,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "96": {
+        "EpicF": [
+            63,
+            48,
+            36,
+            27,
+            20
+        ],
+        "SuperiorF": [
+            49,
+            37,
+            28,
+            21,
+            16
+        ],
+        "GoodF": [
+            39,
+            28,
+            21,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "97": {
+        "EpicF": [
+            63,
+            49,
+            36,
+            27,
+            20
+        ],
+        "SuperiorF": [
+            50,
+            38,
+            28,
+            22,
+            16
+        ],
+        "GoodF": [
+            39,
+            28,
+            22,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "98": {
+        "EpicF": [
+            64,
+            49,
+            37,
+            27,
+            20
+        ],
+        "SuperiorF": [
+            50,
+            38,
+            29,
+            22,
+            16
+        ],
+        "GoodF": [
+            39,
+            29,
+            22,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "99": {
+        "EpicF": [
+            65,
+            49,
+            37,
+            27,
+            21
+        ],
+        "SuperiorF": [
+            51,
+            38,
+            29,
+            22,
+            16
+        ],
+        "GoodF": [
+            40,
+            29,
+            22,
+            16,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "100": {
+        "EpicF": [
+            65,
+            50,
+            37,
+            28,
+            21
+        ],
+        "SuperiorF": [
+            51,
+            39,
+            29,
+            22,
+            17
+        ],
+        "GoodF": [
+            40,
+            29,
+            22,
+            17,
+            12
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "101": {
+        "EpicF": [
+            66,
+            50,
+            38,
+            28,
+            21
+        ],
+        "SuperiorF": [
+            52,
+            39,
+            29,
+            22,
+            17
+        ],
+        "GoodF": [
+            41,
+            29,
+            22,
+            17,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "102": {
+        "EpicF": [
+            66,
+            51,
+            38,
+            28,
+            21
+        ],
+        "SuperiorF": [
+            52,
+            40,
+            30,
+            23,
+            17
+        ],
+        "GoodF": [
+            41,
+            30,
+            23,
+            17,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "103": {
+        "EpicF": [
+            67,
+            51,
+            38,
+            28,
+            21
+        ],
+        "SuperiorF": [
+            53,
+            40,
+            30,
+            23,
+            17
+        ],
+        "GoodF": [
+            41,
+            30,
+            23,
+            17,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "104": {
+        "EpicF": [
+            68,
+            52,
+            39,
+            29,
+            22
+        ],
+        "SuperiorF": [
+            53,
+            40,
+            30,
+            23,
+            17
+        ],
+        "GoodF": [
+            42,
+            30,
+            23,
+            17,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "105": {
+        "EpicF": [
+            68,
+            52,
+            39,
+            29,
+            22
+        ],
+        "SuperiorF": [
+            54,
+            41,
+            30,
+            23,
+            17
+        ],
+        "GoodF": [
+            42,
+            30,
+            23,
+            17,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "106": {
+        "EpicF": [
+            69,
+            53,
+            40,
+            29,
+            22
+        ],
+        "SuperiorF": [
+            54,
+            41,
+            31,
+            23,
+            18
+        ],
+        "GoodF": [
+            42,
+            31,
+            23,
+            18,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "107": {
+        "EpicF": [
+            70,
+            53,
+            40,
+            30,
+            22
+        ],
+        "SuperiorF": [
+            55,
+            41,
+            31,
+            24,
+            18
+        ],
+        "GoodF": [
+            43,
+            31,
+            24,
+            18,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "108": {
+        "EpicF": [
+            70,
+            54,
+            40,
+            30,
+            22
+        ],
+        "SuperiorF": [
+            55,
+            42,
+            31,
+            24,
+            18
+        ],
+        "GoodF": [
+            43,
+            31,
+            24,
+            18,
+            13
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "109": {
+        "EpicF": [
+            71,
+            54,
+            41,
+            30,
+            23
+        ],
+        "SuperiorF": [
+            56,
+            42,
+            32,
+            24,
+            18
+        ],
+        "GoodF": [
+            44,
+            32,
+            24,
+            18,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "110": {
+        "EpicF": [
+            71,
+            55,
+            41,
+            30,
+            23
+        ],
+        "SuperiorF": [
+            56,
+            43,
+            32,
+            24,
+            18
+        ],
+        "GoodF": [
+            44,
+            32,
+            24,
+            18,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "111": {
+        "EpicF": [
+            72,
+            55,
+            41,
+            31,
+            23
+        ],
+        "SuperiorF": [
+            57,
+            43,
+            32,
+            25,
+            18
+        ],
+        "GoodF": [
+            45,
+            32,
+            25,
+            18,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "112": {
+        "EpicF": [
+            73,
+            56,
+            42,
+            31,
+            23
+        ],
+        "SuperiorF": [
+            57,
+            43,
+            33,
+            25,
+            19
+        ],
+        "GoodF": [
+            45,
+            33,
+            25,
+            19,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "113": {
+        "EpicF": [
+            74,
+            56,
+            42,
+            31,
+            23
+        ],
+        "SuperiorF": [
+            58,
+            44,
+            33,
+            25,
+            19
+        ],
+        "GoodF": [
+            45,
+            33,
+            25,
+            19,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "114": {
+        "EpicF": [
+            74,
+            57,
+            43,
+            32,
+            24
+        ],
+        "SuperiorF": [
+            58,
+            44,
+            33,
+            25,
+            19
+        ],
+        "GoodF": [
+            46,
+            33,
+            25,
+            19,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "115": {
+        "EpicF": [
+            75,
+            57,
+            43,
+            32,
+            24
+        ],
+        "SuperiorF": [
+            59,
+            45,
+            33,
+            25,
+            19
+        ],
+        "GoodF": [
+            46,
+            33,
+            25,
+            19,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "116": {
+        "EpicF": [
+            76,
+            58,
+            43,
+            32,
+            24
+        ],
+        "SuperiorF": [
+            60,
+            45,
+            34,
+            26,
+            19
+        ],
+        "GoodF": [
+            47,
+            34,
+            26,
+            19,
+            14
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "117": {
+        "EpicF": [
+            76,
+            58,
+            44,
+            32,
+            24
+        ],
+        "SuperiorF": [
+            60,
+            45,
+            34,
+            26,
+            19
+        ],
+        "GoodF": [
+            47,
+            34,
+            26,
+            19,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "118": {
+        "EpicF": [
+            77,
+            59,
+            44,
+            33,
+            25
+        ],
+        "SuperiorF": [
+            61,
+            46,
+            34,
+            26,
+            20
+        ],
+        "GoodF": [
+            48,
+            34,
+            26,
+            20,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "119": {
+        "EpicF": [
+            78,
+            60,
+            45,
+            33,
+            25
+        ],
+        "SuperiorF": [
+            61,
+            46,
+            35,
+            26,
+            20
+        ],
+        "GoodF": [
+            48,
+            35,
+            26,
+            20,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "120": {
+        "EpicF": [
+            78,
+            60,
+            45,
+            33,
+            25
+        ],
+        "SuperiorF": [
+            62,
+            47,
+            35,
+            27,
+            20
+        ],
+        "GoodF": [
+            48,
+            35,
+            27,
+            20,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "121": {
+        "EpicF": [
+            79,
+            61,
+            45,
+            34,
+            25
+        ],
+        "SuperiorF": [
+            62,
+            47,
+            35,
+            27,
+            20
+        ],
+        "GoodF": [
+            49,
+            35,
+            27,
+            20,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "122": {
+        "EpicF": [
+            80,
+            61,
+            46,
+            34,
+            26
+        ],
+        "SuperiorF": [
+            63,
+            48,
+            36,
+            27,
+            20
+        ],
+        "GoodF": [
+            49,
+            36,
+            27,
+            20,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "123": {
+        "EpicF": [
+            81,
+            62,
+            46,
+            34,
+            26
+        ],
+        "SuperiorF": [
+            64,
+            48,
+            36,
+            27,
+            21
+        ],
+        "GoodF": [
+            50,
+            36,
+            27,
+            21,
+            15
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "124": {
+        "EpicF": [
+            81,
+            62,
+            47,
+            35,
+            26
+        ],
+        "SuperiorF": [
+            64,
+            49,
+            36,
+            28,
+            21
+        ],
+        "GoodF": [
+            50,
+            36,
+            28,
+            21,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "125": {
+        "EpicF": [
+            82,
+            63,
+            47,
+            35,
+            26
+        ],
+        "SuperiorF": [
+            65,
+            49,
+            37,
+            28,
+            21
+        ],
+        "GoodF": [
+            51,
+            37,
+            28,
+            21,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "126": {
+        "EpicF": [
+            83,
+            64,
+            48,
+            35,
+            26
+        ],
+        "SuperiorF": [
+            65,
+            49,
+            37,
+            28,
+            21
+        ],
+        "GoodF": [
+            51,
+            37,
+            28,
+            21,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "127": {
+        "EpicF": [
+            84,
+            64,
+            48,
+            36,
+            27
+        ],
+        "SuperiorF": [
+            66,
+            50,
+            37,
+            29,
+            21
+        ],
+        "GoodF": [
+            52,
+            37,
+            29,
+            21,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "128": {
+        "EpicF": [
+            85,
+            65,
+            49,
+            36,
+            27
+        ],
+        "SuperiorF": [
+            67,
+            50,
+            38,
+            29,
+            22
+        ],
+        "GoodF": [
+            52,
+            38,
+            29,
+            22,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "129": {
+        "EpicF": [
+            85,
+            65,
+            49,
+            36,
+            27
+        ],
+        "SuperiorF": [
+            67,
+            51,
+            38,
+            29,
+            22
+        ],
+        "GoodF": [
+            53,
+            38,
+            29,
+            22,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "130": {
+        "EpicF": [
+            86,
+            66,
+            49,
+            37,
+            27
+        ],
+        "SuperiorF": [
+            68,
+            51,
+            38,
+            29,
+            22
+        ],
+        "GoodF": [
+            53,
+            38,
+            29,
+            22,
+            16
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "131": {
+        "EpicF": [
+            87,
+            67,
+            50,
+            37,
+            28
+        ],
+        "SuperiorF": [
+            68,
+            52,
+            39,
+            30,
+            22
+        ],
+        "GoodF": [
+            54,
+            39,
+            30,
+            22,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "132": {
+        "EpicF": [
+            88,
+            67,
+            50,
+            37,
+            28
+        ],
+        "SuperiorF": [
+            69,
+            52,
+            39,
+            30,
+            22
+        ],
+        "GoodF": [
+            54,
+            39,
+            30,
+            22,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "133": {
+        "EpicF": [
+            89,
+            68,
+            51,
+            38,
+            28
+        ],
+        "SuperiorF": [
+            70,
+            53,
+            40,
+            30,
+            23
+        ],
+        "GoodF": [
+            55,
+            40,
+            30,
+            23,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "134": {
+        "EpicF": [
+            89,
+            68,
+            51,
+            38,
+            29
+        ],
+        "SuperiorF": [
+            70,
+            53,
+            40,
+            30,
+            23
+        ],
+        "GoodF": [
+            55,
+            40,
+            30,
+            23,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "135": {
+        "EpicF": [
+            90,
+            69,
+            52,
+            38,
+            29
+        ],
+        "SuperiorF": [
+            71,
+            54,
+            40,
+            31,
+            23
+        ],
+        "GoodF": [
+            56,
+            40,
+            31,
+            23,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "136": {
+        "EpicF": [
+            91,
+            70,
+            52,
+            39,
+            29
+        ],
+        "SuperiorF": [
+            72,
+            54,
+            41,
+            31,
+            23
+        ],
+        "GoodF": [
+            56,
+            41,
+            31,
+            23,
+            17
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "137": {
+        "EpicF": [
+            92,
+            70,
+            53,
+            39,
+            29
+        ],
+        "SuperiorF": [
+            72,
+            55,
+            41,
+            31,
+            23
+        ],
+        "GoodF": [
+            57,
+            41,
+            31,
+            23,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "138": {
+        "EpicF": [
+            93,
+            71,
+            53,
+            39,
+            30
+        ],
+        "SuperiorF": [
+            73,
+            55,
+            41,
+            32,
+            24
+        ],
+        "GoodF": [
+            57,
+            41,
+            32,
+            24,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "139": {
+        "EpicF": [
+            94,
+            72,
+            54,
+            40,
+            30
+        ],
+        "SuperiorF": [
+            74,
+            56,
+            42,
+            32,
+            24
+        ],
+        "GoodF": [
+            58,
+            42,
+            32,
+            24,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "140": {
+        "EpicF": [
+            95,
+            72,
+            54,
+            40,
+            30
+        ],
+        "SuperiorF": [
+            74,
+            56,
+            42,
+            32,
+            24
+        ],
+        "GoodF": [
+            58,
+            42,
+            32,
+            24,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "141": {
+        "EpicF": [
+            95,
+            73,
+            55,
+            41,
+            30
+        ],
+        "SuperiorF": [
+            75,
+            57,
+            43,
+            32,
+            24
+        ],
+        "GoodF": [
+            59,
+            43,
+            32,
+            24,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "142": {
+        "EpicF": [
+            96,
+            74,
+            55,
+            41,
+            31
+        ],
+        "SuperiorF": [
+            76,
+            57,
+            43,
+            33,
+            25
+        ],
+        "GoodF": [
+            59,
+            43,
+            33,
+            25,
+            18
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "143": {
+        "EpicF": [
+            97,
+            74,
+            56,
+            41,
+            31
+        ],
+        "SuperiorF": [
+            77,
+            58,
+            43,
+            33,
+            25
+        ],
+        "GoodF": [
+            60,
+            43,
+            33,
+            25,
+            19
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "144": {
+        "EpicF": [
+            98,
+            75,
+            56,
+            42,
+            31
+        ],
+        "SuperiorF": [
+            77,
+            58,
+            44,
+            33,
+            25
+        ],
+        "GoodF": [
+            61,
+            44,
+            33,
+            25,
+            19
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "145": {
+        "EpicF": [
+            99,
+            76,
+            57,
+            42,
+            32
+        ],
+        "SuperiorF": [
+            78,
+            59,
+            44,
+            34,
+            25
+        ],
+        "GoodF": [
+            61,
+            44,
+            34,
+            25,
+            19
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "146": {
+        "EpicF": [
+            100,
+            77,
+            57,
+            43,
+            32
+        ],
+        "SuperiorF": [
+            79,
+            60,
+            45,
+            34,
+            26
+        ],
+        "GoodF": [
+            62,
+            45,
+            34,
+            26,
+            19
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "147": {
+        "EpicF": [
+            101,
+            77,
+            58,
+            43,
+            32
+        ],
+        "SuperiorF": [
+            79,
+            60,
+            45,
+            34,
+            26
+        ],
+        "GoodF": [
+            62,
+            45,
+            34,
+            26,
+            19
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "148": {
+        "EpicF": [
+            102,
+            78,
+            59,
+            43,
+            33
+        ],
+        "SuperiorF": [
+            80,
+            61,
+            46,
+            35,
+            26
+        ],
+        "GoodF": [
+            63,
+            46,
+            35,
+            26,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "149": {
+        "EpicF": [
+            103,
+            79,
+            59,
+            44,
+            33
+        ],
+        "SuperiorF": [
+            81,
+            61,
+            46,
+            35,
+            26
+        ],
+        "GoodF": [
+            63,
+            46,
+            35,
+            26,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "150": {
+        "EpicF": [
+            104,
+            79,
+            60,
+            44,
+            33
+        ],
+        "SuperiorF": [
+            82,
+            62,
+            46,
+            35,
+            26
+        ],
+        "GoodF": [
+            64,
+            46,
+            35,
+            26,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "151": {
+        "EpicF": [
+            105,
+            80,
+            60,
+            45,
+            33
+        ],
+        "SuperiorF": [
+            82,
+            62,
+            47,
+            36,
+            27
+        ],
+        "GoodF": [
+            65,
+            47,
+            36,
+            27,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "152": {
+        "EpicF": [
+            106,
+            81,
+            61,
+            45,
+            34
+        ],
+        "SuperiorF": [
+            83,
+            63,
+            47,
+            36,
+            27
+        ],
+        "GoodF": [
+            65,
+            47,
+            36,
+            27,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "153": {
+        "EpicF": [
+            107,
+            82,
+            61,
+            45,
+            34
+        ],
+        "SuperiorF": [
+            84,
+            64,
+            48,
+            36,
+            27
+        ],
+        "GoodF": [
+            66,
+            48,
+            36,
+            27,
+            20
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "154": {
+        "EpicF": [
+            108,
+            82,
+            62,
+            46,
+            34
+        ],
+        "SuperiorF": [
+            85,
+            64,
+            48,
+            37,
+            27
+        ],
+        "GoodF": [
+            66,
+            48,
+            37,
+            27,
+            21
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "155": {
+        "EpicF": [
+            109,
+            83,
+            62,
+            46,
+            35
+        ],
+        "SuperiorF": [
+            86,
+            65,
+            49,
+            37,
+            28
+        ],
+        "GoodF": [
+            67,
+            49,
+            37,
+            28,
+            21
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "156": {
+        "EpicF": [
+            110,
+            84,
+            63,
+            47,
+            35
+        ],
+        "SuperiorF": [
+            95,
+            73,
+            55,
+            41,
+            30
+        ],
+        "GoodF": [
+            75,
+            57,
+            43,
+            32,
+            24
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "157": {
+        "EpicF": [
+            111,
+            85,
+            64,
+            47,
+            35
+        ],
+        "SuperiorF": [
+            96,
+            74,
+            55,
+            41,
+            31
+        ],
+        "GoodF": [
+            76,
+            57,
+            43,
+            33,
+            25
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "158": {
+        "EpicF": [
+            112,
+            86,
+            64,
+            48,
+            36
+        ],
+        "SuperiorF": [
+            97,
+            74,
+            56,
+            41,
+            31
+        ],
+        "GoodF": [
+            77,
+            58,
+            43,
+            33,
+            25
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "159": {
+        "EpicF": [
+            113,
+            86,
+            65,
+            48,
+            36
+        ],
+        "SuperiorF": [
+            98,
+            75,
+            56,
+            42,
+            31
+        ],
+        "GoodF": [
+            77,
+            58,
+            44,
+            33,
+            25
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "160": {
+        "EpicF": [
+            114,
+            87,
+            65,
+            48,
+            36
+        ],
+        "SuperiorF": [
+            99,
+            76,
+            57,
+            42,
+            32
+        ],
+        "GoodF": [
+            78,
+            59,
+            44,
+            34,
+            25
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "161": {
+        "EpicF": [
+            115,
+            88,
+            66,
+            49,
+            37
+        ],
+        "SuperiorF": [
+            100,
+            77,
+            57,
+            43,
+            32
+        ],
+        "GoodF": [
+            79,
+            60,
+            45,
+            34,
+            26
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "162": {
+        "EpicF": [
+            116,
+            89,
+            67,
+            49,
+            37
+        ],
+        "SuperiorF": [
+            101,
+            77,
+            58,
+            43,
+            32
+        ],
+        "GoodF": [
+            79,
+            60,
+            45,
+            34,
+            26
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "163": {
+        "EpicF": [
+            117,
+            90,
+            67,
+            50,
+            37
+        ],
+        "SuperiorF": [
+            102,
+            78,
+            59,
+            43,
+            33
+        ],
+        "GoodF": [
+            80,
+            61,
+            46,
+            35,
+            26
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "164": {
+        "EpicF": [
+            118,
+            91,
+            68,
+            50,
+            38
+        ],
+        "SuperiorF": [
+            103,
+            79,
+            59,
+            44,
+            33
+        ],
+        "GoodF": [
+            81,
+            61,
+            46,
+            35,
+            26
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "165": {
+        "EpicF": [
+            119,
+            91,
+            69,
+            51,
+            38
+        ],
+        "SuperiorF": [
+            104,
+            79,
+            60,
+            44,
+            33
+        ],
+        "GoodF": [
+            82,
+            62,
+            46,
+            35,
+            26
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "166": {
+        "EpicF": [
+            120,
+            92,
+            69,
+            51,
+            38
+        ],
+        "SuperiorF": [
+            105,
+            80,
+            60,
+            45,
+            33
+        ],
+        "GoodF": [
+            82,
+            62,
+            47,
+            36,
+            27
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "167": {
+        "EpicF": [
+            122,
+            93,
+            70,
+            52,
+            39
+        ],
+        "SuperiorF": [
+            106,
+            81,
+            61,
+            45,
+            34
+        ],
+        "GoodF": [
+            83,
+            63,
+            47,
+            36,
+            27
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "168": {
+        "EpicF": [
+            123,
+            94,
+            70,
+            52,
+            39
+        ],
+        "SuperiorF": [
+            107,
+            82,
+            61,
+            45,
+            34
+        ],
+        "GoodF": [
+            84,
+            64,
+            48,
+            36,
+            27
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "169": {
+        "EpicF": [
+            124,
+            95,
+            71,
+            53,
+            40
+        ],
+        "SuperiorF": [
+            108,
+            82,
+            62,
+            46,
+            34
+        ],
+        "GoodF": [
+            85,
+            64,
+            48,
+            37,
+            27
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "170": {
+        "EpicF": [
+            125,
+            96,
+            72,
+            53,
+            40
+        ],
+        "SuperiorF": [
+            109,
+            83,
+            62,
+            46,
+            35
+        ],
+        "GoodF": [
+            86,
+            65,
+            49,
+            37,
+            28
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "171": {
+        "EpicF": [
+            126,
+            97,
+            72,
+            54,
+            40
+        ],
+        "SuperiorF": [
+            110,
+            84,
+            63,
+            47,
+            35
+        ],
+        "GoodF": [
+            95,
+            73,
+            55,
+            41,
+            30
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "172": {
+        "EpicF": [
+            127,
+            98,
+            73,
+            54,
+            41
+        ],
+        "SuperiorF": [
+            111,
+            85,
+            64,
+            47,
+            35
+        ],
+        "GoodF": [
+            96,
+            74,
+            55,
+            41,
+            31
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "173": {
+        "EpicF": [
+            129,
+            98,
+            74,
+            55,
+            41
+        ],
+        "SuperiorF": [
+            112,
+            86,
+            64,
+            48,
+            36
+        ],
+        "GoodF": [
+            97,
+            74,
+            56,
+            41,
+            31
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "174": {
+        "EpicF": [
+            130,
+            99,
+            75,
+            55,
+            41
+        ],
+        "SuperiorF": [
+            113,
+            86,
+            65,
+            48,
+            36
+        ],
+        "GoodF": [
+            98,
+            75,
+            56,
+            42,
+            31
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "175": {
+        "EpicF": [
+            131,
+            100,
+            75,
+            56,
+            42
+        ],
+        "SuperiorF": [
+            114,
+            87,
+            65,
+            48,
+            36
+        ],
+        "GoodF": [
+            99,
+            76,
+            57,
+            42,
+            32
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "176": {
+        "EpicF": [
+            132,
+            101,
+            76,
+            56,
+            42
+        ],
+        "SuperiorF": [
+            115,
+            88,
+            66,
+            49,
+            37
+        ],
+        "GoodF": [
+            100,
+            77,
+            57,
+            43,
+            32
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "177": {
+        "EpicF": [
+            133,
+            102,
+            77,
+            57,
+            43
+        ],
+        "SuperiorF": [
+            116,
+            89,
+            67,
+            49,
+            37
+        ],
+        "GoodF": [
+            101,
+            77,
+            58,
+            43,
+            32
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "178": {
+        "EpicF": [
+            135,
+            103,
+            77,
+            57,
+            43
+        ],
+        "SuperiorF": [
+            117,
+            90,
+            67,
+            50,
+            37
+        ],
+        "GoodF": [
+            102,
+            78,
+            59,
+            43,
+            33
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "179": {
+        "EpicF": [
+            136,
+            104,
+            78,
+            58,
+            43
+        ],
+        "SuperiorF": [
+            118,
+            91,
+            68,
+            50,
+            38
+        ],
+        "GoodF": [
+            103,
+            79,
+            59,
+            44,
+            33
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "180": {
+        "EpicF": [
+            137,
+            105,
+            79,
+            58,
+            44
+        ],
+        "SuperiorF": [
+            119,
+            91,
+            69,
+            51,
+            38
+        ],
+        "GoodF": [
+            104,
+            79,
+            60,
+            44,
+            33
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "181": {
+        "EpicF": [
+            139,
+            106,
+            80,
+            59,
+            44
+        ],
+        "SuperiorF": [
+            120,
+            92,
+            69,
+            51,
+            38
+        ],
+        "GoodF": [
+            105,
+            80,
+            60,
+            45,
+            33
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "182": {
+        "EpicF": [
+            140,
+            107,
+            80,
+            59,
+            45
+        ],
+        "SuperiorF": [
+            122,
+            93,
+            70,
+            52,
+            39
+        ],
+        "GoodF": [
+            106,
+            81,
+            61,
+            45,
+            34
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "183": {
+        "EpicF": [
+            141,
+            108,
+            81,
+            60,
+            45
+        ],
+        "SuperiorF": [
+            123,
+            94,
+            70,
+            52,
+            39
+        ],
+        "GoodF": [
+            107,
+            82,
+            61,
+            45,
+            34
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "184": {
+        "EpicF": [
+            142,
+            109,
+            82,
+            61,
+            45
+        ],
+        "SuperiorF": [
+            124,
+            95,
+            71,
+            53,
+            40
+        ],
+        "GoodF": [
+            108,
+            82,
+            62,
+            46,
+            34
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "185": {
+        "EpicF": [
+            144,
+            110,
+            83,
+            61,
+            46
+        ],
+        "SuperiorF": [
+            125,
+            96,
+            72,
+            53,
+            40
+        ],
+        "GoodF": [
+            109,
+            83,
+            62,
+            46,
+            35
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "186": {
+        "EpicF": [
+            145,
+            111,
+            83,
+            62,
+            46
+        ],
+        "SuperiorF": [
+            126,
+            97,
+            72,
+            54,
+            40
+        ],
+        "GoodF": [
+            110,
+            84,
+            63,
+            47,
+            35
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "187": {
+        "EpicF": [
+            146,
+            112,
+            84,
+            62,
+            47
+        ],
+        "SuperiorF": [
+            127,
+            98,
+            73,
+            54,
+            41
+        ],
+        "GoodF": [
+            111,
+            85,
+            64,
+            47,
+            35
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "188": {
+        "EpicF": [
+            148,
+            113,
+            85,
+            63,
+            47
+        ],
+        "SuperiorF": [
+            129,
+            98,
+            74,
+            55,
+            41
+        ],
+        "GoodF": [
+            112,
+            86,
+            64,
+            48,
+            36
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "189": {
+        "EpicF": [
+            149,
+            114,
+            86,
+            64,
+            48
+        ],
+        "SuperiorF": [
+            130,
+            99,
+            75,
+            55,
+            41
+        ],
+        "GoodF": [
+            113,
+            86,
+            65,
+            48,
+            36
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "190": {
+        "EpicF": [
+            151,
+            115,
+            87,
+            64,
+            48
+        ],
+        "SuperiorF": [
+            131,
+            100,
+            75,
+            56,
+            42
+        ],
+        "GoodF": [
+            114,
+            87,
+            65,
+            48,
+            36
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "191": {
+        "EpicF": [
+            152,
+            116,
+            87,
+            65,
+            49
+        ],
+        "SuperiorF": [
+            132,
+            101,
+            76,
+            56,
+            42
+        ],
+        "GoodF": [
+            115,
+            88,
+            66,
+            49,
+            37
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "192": {
+        "EpicF": [
+            153,
+            118,
+            88,
+            65,
+            49
+        ],
+        "SuperiorF": [
+            133,
+            102,
+            77,
+            57,
+            43
+        ],
+        "GoodF": [
+            116,
+            89,
+            67,
+            49,
+            37
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "193": {
+        "EpicF": [
+            155,
+            119,
+            89,
+            66,
+            49
+        ],
+        "SuperiorF": [
+            135,
+            103,
+            77,
+            57,
+            43
+        ],
+        "GoodF": [
+            117,
+            90,
+            67,
+            50,
+            37
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "194": {
+        "EpicF": [
+            156,
+            120,
+            90,
+            67,
+            50
+        ],
+        "SuperiorF": [
+            136,
+            104,
+            78,
+            58,
+            43
+        ],
+        "GoodF": [
+            118,
+            91,
+            68,
+            50,
+            38
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "195": {
+        "EpicF": [
+            158,
+            121,
+            91,
+            67,
+            50
+        ],
+        "SuperiorF": [
+            137,
+            105,
+            79,
+            58,
+            44
+        ],
+        "GoodF": [
+            119,
+            91,
+            69,
+            51,
+            38
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "196": {
+        "EpicF": [
+            159,
+            122,
+            92,
+            68,
+            51
+        ],
+        "SuperiorF": [
+            139,
+            106,
+            80,
+            59,
+            44
+        ],
+        "GoodF": [
+            120,
+            92,
+            69,
+            51,
+            38
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "197": {
+        "EpicF": [
+            161,
+            123,
+            92,
+            68,
+            51
+        ],
+        "SuperiorF": [
+            140,
+            107,
+            80,
+            59,
+            45
+        ],
+        "GoodF": [
+            122,
+            93,
+            70,
+            52,
+            39
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "198": {
+        "EpicF": [
+            162,
+            124,
+            93,
+            69,
+            52
+        ],
+        "SuperiorF": [
+            141,
+            108,
+            81,
+            60,
+            45
+        ],
+        "GoodF": [
+            123,
+            94,
+            70,
+            52,
+            39
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "199": {
+        "EpicF": [
+            164,
+            125,
+            94,
+            70,
+            52
+        ],
+        "SuperiorF": [
+            142,
+            109,
+            82,
+            61,
+            45
+        ],
+        "GoodF": [
+            124,
+            95,
+            71,
+            53,
+            40
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "200": {
+        "EpicF": [
+            165,
+            127,
+            95,
+            70,
+            53
+        ],
+        "SuperiorF": [
+            144,
+            110,
+            83,
+            61,
+            46
+        ],
+        "GoodF": [
+            125,
+            96,
+            72,
+            53,
+            40
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "201": {
+        "EpicF": [
+            167,
+            128,
+            96,
+            71,
+            53
+        ],
+        "SuperiorF": [
+            145,
+            111,
+            83,
+            62,
+            46
+        ],
+        "GoodF": [
+            126,
+            97,
+            72,
+            54,
+            40
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "202": {
+        "EpicF": [
+            168,
+            129,
+            97,
+            72,
+            54
+        ],
+        "SuperiorF": [
+            146,
+            112,
+            84,
+            62,
+            47
+        ],
+        "GoodF": [
+            127,
+            98,
+            73,
+            54,
+            41
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "203": {
+        "EpicF": [
+            170,
+            130,
+            98,
+            72,
+            54
+        ],
+        "SuperiorF": [
+            148,
+            113,
+            85,
+            63,
+            47
+        ],
+        "GoodF": [
+            129,
+            98,
+            74,
+            55,
+            41
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "204": {
+        "EpicF": [
+            172,
+            131,
+            99,
+            73,
+            55
+        ],
+        "SuperiorF": [
+            149,
+            114,
+            86,
+            64,
+            48
+        ],
+        "GoodF": [
+            130,
+            99,
+            75,
+            55,
+            41
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "205": {
+        "EpicF": [
+            173,
+            133,
+            100,
+            74,
+            55
+        ],
+        "SuperiorF": [
+            151,
+            115,
+            87,
+            64,
+            48
+        ],
+        "GoodF": [
+            131,
+            100,
+            75,
+            56,
+            42
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "206": {
+        "EpicF": [
+            175,
+            134,
+            100,
+            74,
+            56
+        ],
+        "SuperiorF": [
+            152,
+            116,
+            87,
+            65,
+            49
+        ],
+        "GoodF": [
+            132,
+            101,
+            76,
+            56,
+            42
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "207": {
+        "EpicF": [
+            176,
+            135,
+            101,
+            75,
+            56
+        ],
+        "SuperiorF": [
+            153,
+            118,
+            88,
+            65,
+            49
+        ],
+        "GoodF": [
+            133,
+            102,
+            77,
+            57,
+            43
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "208": {
+        "EpicF": [
+            178,
+            136,
+            102,
+            76,
+            57
+        ],
+        "SuperiorF": [
+            155,
+            119,
+            89,
+            66,
+            49
+        ],
+        "GoodF": [
+            135,
+            103,
+            77,
+            57,
+            43
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "209": {
+        "EpicF": [
+            180,
+            138,
+            103,
+            77,
+            57
+        ],
+        "SuperiorF": [
+            156,
+            120,
+            90,
+            67,
+            50
+        ],
+        "GoodF": [
+            136,
+            104,
+            78,
+            58,
+            43
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "210": {
+        "EpicF": [
+            181,
+            139,
+            104,
+            77,
+            58
+        ],
+        "SuperiorF": [
+            158,
+            121,
+            91,
+            67,
+            50
+        ],
+        "GoodF": [
+            137,
+            105,
+            79,
+            58,
+            44
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "211": {
+        "EpicF": [
+            183,
+            140,
+            105,
+            78,
+            58
+        ],
+        "SuperiorF": [
+            159,
+            122,
+            92,
+            68,
+            51
+        ],
+        "GoodF": [
+            139,
+            106,
+            80,
+            59,
+            44
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "212": {
+        "EpicF": [
+            185,
+            142,
+            106,
+            79,
+            59
+        ],
+        "SuperiorF": [
+            161,
+            123,
+            92,
+            68,
+            51
+        ],
+        "GoodF": [
+            140,
+            107,
+            80,
+            59,
+            45
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "213": {
+        "EpicF": [
+            187,
+            143,
+            107,
+            79,
+            60
+        ],
+        "SuperiorF": [
+            162,
+            124,
+            93,
+            69,
+            52
+        ],
+        "GoodF": [
+            141,
+            108,
+            81,
+            60,
+            45
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "214": {
+        "EpicF": [
+            188,
+            144,
+            108,
+            80,
+            60
+        ],
+        "SuperiorF": [
+            164,
+            125,
+            94,
+            70,
+            52
+        ],
+        "GoodF": [
+            142,
+            109,
+            82,
+            61,
+            45
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "215": {
+        "EpicF": [
+            190,
+            146,
+            109,
+            81,
+            61
+        ],
+        "SuperiorF": [
+            165,
+            127,
+            95,
+            70,
+            53
+        ],
+        "GoodF": [
+            144,
+            110,
+            83,
+            61,
+            46
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "216": {
+        "EpicF": [
+            192,
+            147,
+            110,
+            82,
+            61
+        ],
+        "SuperiorF": [
+            167,
+            128,
+            96,
+            71,
+            53
+        ],
+        "GoodF": [
+            145,
+            111,
+            83,
+            62,
+            46
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "217": {
+        "EpicF": [
+            194,
+            148,
+            111,
+            82,
+            62
+        ],
+        "SuperiorF": [
+            168,
+            129,
+            97,
+            72,
+            54
+        ],
+        "GoodF": [
+            146,
+            112,
+            84,
+            62,
+            47
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "218": {
+        "EpicF": [
+            196,
+            150,
+            112,
+            83,
+            62
+        ],
+        "SuperiorF": [
+            170,
+            130,
+            98,
+            72,
+            54
+        ],
+        "GoodF": [
+            148,
+            113,
+            85,
+            63,
+            47
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "219": {
+        "EpicF": [
+            197,
+            151,
+            113,
+            84,
+            63
+        ],
+        "SuperiorF": [
+            172,
+            131,
+            99,
+            73,
+            55
+        ],
+        "GoodF": [
+            149,
+            114,
+            86,
+            64,
+            48
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "220": {
+        "EpicF": [
+            199,
+            153,
+            114,
+            85,
+            64
+        ],
+        "SuperiorF": [
+            173,
+            133,
+            100,
+            74,
+            55
+        ],
+        "GoodF": [
+            151,
+            115,
+            87,
+            64,
+            48
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "221": {
+        "EpicF": [
+            201,
+            154,
+            116,
+            86,
+            64
+        ],
+        "SuperiorF": [
+            175,
+            134,
+            100,
+            74,
+            56
+        ],
+        "GoodF": [
+            152,
+            116,
+            87,
+            65,
+            49
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "222": {
+        "EpicF": [
+            203,
+            155,
+            117,
+            86,
+            65
+        ],
+        "SuperiorF": [
+            176,
+            135,
+            101,
+            75,
+            56
+        ],
+        "GoodF": [
+            153,
+            118,
+            88,
+            65,
+            49
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "223": {
+        "EpicF": [
+            205,
+            157,
+            118,
+            87,
+            65
+        ],
+        "SuperiorF": [
+            178,
+            136,
+            102,
+            76,
+            57
+        ],
+        "GoodF": [
+            155,
+            119,
+            89,
+            66,
+            49
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "224": {
+        "EpicF": [
+            207,
+            158,
+            119,
+            88,
+            66
+        ],
+        "SuperiorF": [
+            180,
+            138,
+            103,
+            77,
+            57
+        ],
+        "GoodF": [
+            156,
+            120,
+            90,
+            67,
+            50
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "225": {
+        "EpicF": [
+            209,
+            160,
+            120,
+            89,
+            67
+        ],
+        "SuperiorF": [
+            181,
+            139,
+            104,
+            77,
+            58
+        ],
+        "GoodF": [
+            158,
+            121,
+            91,
+            67,
+            50
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "226": {
+        "EpicF": [
+            211,
+            161,
+            121,
+            90,
+            67
+        ],
+        "SuperiorF": [
+            183,
+            140,
+            105,
+            78,
+            58
+        ],
+        "GoodF": [
+            159,
+            122,
+            92,
+            68,
+            51
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "227": {
+        "EpicF": [
+            213,
+            163,
+            122,
+            90,
+            68
+        ],
+        "SuperiorF": [
+            185,
+            142,
+            106,
+            79,
+            59
+        ],
+        "GoodF": [
+            161,
+            123,
+            92,
+            68,
+            51
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "228": {
+        "EpicF": [
+            215,
+            164,
+            123,
+            91,
+            68
+        ],
+        "SuperiorF": [
+            187,
+            143,
+            107,
+            79,
+            60
+        ],
+        "GoodF": [
+            162,
+            124,
+            93,
+            69,
+            52
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "229": {
+        "EpicF": [
+            217,
+            166,
+            124,
+            92,
+            69
+        ],
+        "SuperiorF": [
+            188,
+            144,
+            108,
+            80,
+            60
+        ],
+        "GoodF": [
+            164,
+            125,
+            94,
+            70,
+            52
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "230": {
+        "EpicF": [
+            219,
+            167,
+            126,
+            93,
+            70
+        ],
+        "SuperiorF": [
+            190,
+            146,
+            109,
+            81,
+            61
+        ],
+        "GoodF": [
+            165,
+            127,
+            95,
+            70,
+            53
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "231": {
+        "EpicF": [
+            221,
+            169,
+            127,
+            94,
+            70
+        ],
+        "SuperiorF": [
+            192,
+            147,
+            110,
+            82,
+            61
+        ],
+        "GoodF": [
+            167,
+            128,
+            96,
+            71,
+            53
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "232": {
+        "EpicF": [
+            223,
+            171,
+            128,
+            95,
+            71
+        ],
+        "SuperiorF": [
+            194,
+            148,
+            111,
+            82,
+            62
+        ],
+        "GoodF": [
+            168,
+            129,
+            97,
+            72,
+            54
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "233": {
+        "EpicF": [
+            225,
+            172,
+            129,
+            96,
+            72
+        ],
+        "SuperiorF": [
+            196,
+            150,
+            112,
+            83,
+            62
+        ],
+        "GoodF": [
+            170,
+            130,
+            98,
+            72,
+            54
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "234": {
+        "EpicF": [
+            227,
+            174,
+            130,
+            97,
+            72
+        ],
+        "SuperiorF": [
+            197,
+            151,
+            113,
+            84,
+            63
+        ],
+        "GoodF": [
+            172,
+            131,
+            99,
+            73,
+            55
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "235": {
+        "EpicF": [
+            229,
+            175,
+            132,
+            97,
+            73
+        ],
+        "SuperiorF": [
+            199,
+            153,
+            114,
+            85,
+            64
+        ],
+        "GoodF": [
+            173,
+            133,
+            100,
+            74,
+            55
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "236": {
+        "EpicF": [
+            231,
+            177,
+            133,
+            98,
+            74
+        ],
+        "SuperiorF": [
+            201,
+            154,
+            116,
+            86,
+            64
+        ],
+        "GoodF": [
+            175,
+            134,
+            100,
+            74,
+            56
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "237": {
+        "EpicF": [
+            233,
+            179,
+            134,
+            99,
+            74
+        ],
+        "SuperiorF": [
+            203,
+            155,
+            117,
+            86,
+            65
+        ],
+        "GoodF": [
+            176,
+            135,
+            101,
+            75,
+            56
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "238": {
+        "EpicF": [
+            236,
+            180,
+            135,
+            100,
+            75
+        ],
+        "SuperiorF": [
+            205,
+            157,
+            118,
+            87,
+            65
+        ],
+        "GoodF": [
+            178,
+            136,
+            102,
+            76,
+            57
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "239": {
+        "EpicF": [
+            238,
+            182,
+            137,
+            101,
+            76
+        ],
+        "SuperiorF": [
+            207,
+            158,
+            119,
+            88,
+            66
+        ],
+        "GoodF": [
+            180,
+            138,
+            103,
+            77,
+            57
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "240": {
+        "EpicF": [
+            240,
+            184,
+            138,
+            102,
+            77
+        ],
+        "SuperiorF": [
+            209,
+            160,
+            120,
+            89,
+            67
+        ],
+        "GoodF": [
+            181,
+            139,
+            104,
+            77,
+            58
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "241": {
+        "EpicF": [
+            242,
+            186,
+            139,
+            103,
+            77
+        ],
+        "SuperiorF": [
+            211,
+            161,
+            121,
+            90,
+            67
+        ],
+        "GoodF": [
+            183,
+            140,
+            105,
+            78,
+            58
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "242": {
+        "EpicF": [
+            245,
+            187,
+            140,
+            104,
+            78
+        ],
+        "SuperiorF": [
+            213,
+            163,
+            122,
+            90,
+            68
+        ],
+        "GoodF": [
+            185,
+            142,
+            106,
+            79,
+            59
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "243": {
+        "EpicF": [
+            247,
+            189,
+            142,
+            105,
+            79
+        ],
+        "SuperiorF": [
+            215,
+            164,
+            123,
+            91,
+            68
+        ],
+        "GoodF": [
+            187,
+            143,
+            107,
+            79,
+            60
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "244": {
+        "EpicF": [
+            249,
+            191,
+            143,
+            106,
+            80
+        ],
+        "SuperiorF": [
+            217,
+            166,
+            124,
+            92,
+            69
+        ],
+        "GoodF": [
+            188,
+            144,
+            108,
+            80,
+            60
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "245": {
+        "EpicF": [
+            251,
+            193,
+            144,
+            107,
+            80
+        ],
+        "SuperiorF": [
+            219,
+            167,
+            126,
+            93,
+            70
+        ],
+        "GoodF": [
+            190,
+            146,
+            109,
+            81,
+            61
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "246": {
+        "EpicF": [
+            254,
+            194,
+            146,
+            108,
+            81
+        ],
+        "SuperiorF": [
+            221,
+            169,
+            127,
+            94,
+            70
+        ],
+        "GoodF": [
+            192,
+            147,
+            110,
+            82,
+            61
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "247": {
+        "EpicF": [
+            256,
+            196,
+            147,
+            109,
+            82
+        ],
+        "SuperiorF": [
+            223,
+            171,
+            128,
+            95,
+            71
+        ],
+        "GoodF": [
+            194,
+            148,
+            111,
+            82,
+            62
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "248": {
+        "EpicF": [
+            259,
+            198,
+            149,
+            110,
+            83
+        ],
+        "SuperiorF": [
+            225,
+            172,
+            129,
+            96,
+            72
+        ],
+        "GoodF": [
+            196,
+            150,
+            112,
+            83,
+            62
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "249": {
+        "EpicF": [
+            261,
+            200,
+            150,
+            111,
+            83
+        ],
+        "SuperiorF": [
+            227,
+            174,
+            130,
+            97,
+            72
+        ],
+        "GoodF": [
+            197,
+            151,
+            113,
+            84,
+            63
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "250": {
+        "EpicF": [
+            263,
+            202,
+            151,
+            112,
+            84
+        ],
+        "SuperiorF": [
+            229,
+            175,
+            132,
+            97,
+            73
+        ],
+        "GoodF": [
+            199,
+            153,
+            114,
+            85,
+            64
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "251": {
+        "EpicF": [
+            266,
+            204,
+            153,
+            113,
+            85
+        ],
+        "SuperiorF": [
+            231,
+            177,
+            133,
+            98,
+            74
+        ],
+        "GoodF": [
+            201,
+            154,
+            116,
+            86,
+            64
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "252": {
+        "EpicF": [
+            268,
+            206,
+            154,
+            114,
+            86
+        ],
+        "SuperiorF": [
+            233,
+            179,
+            134,
+            99,
+            74
+        ],
+        "GoodF": [
+            203,
+            155,
+            117,
+            86,
+            65
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "253": {
+        "EpicF": [
+            271,
+            208,
+            156,
+            115,
+            86
+        ],
+        "SuperiorF": [
+            236,
+            180,
+            135,
+            100,
+            75
+        ],
+        "GoodF": [
+            205,
+            157,
+            118,
+            87,
+            65
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "254": {
+        "EpicF": [
+            273,
+            209,
+            157,
+            116,
+            87
+        ],
+        "SuperiorF": [
+            238,
+            182,
+            137,
+            101,
+            76
+        ],
+        "GoodF": [
+            207,
+            158,
+            119,
+            88,
+            66
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "255": {
+        "EpicF": [
+            276,
+            211,
+            159,
+            117,
+            88
+        ],
+        "SuperiorF": [
+            240,
+            184,
+            138,
+            102,
+            77
+        ],
+        "GoodF": [
+            209,
+            160,
+            120,
+            89,
+            67
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "256": {
+        "EpicF": [
+            279,
+            213,
+            160,
+            119,
+            89
+        ],
+        "SuperiorF": [
+            242,
+            186,
+            139,
+            103,
+            77
+        ],
+        "GoodF": [
+            211,
+            161,
+            121,
+            90,
+            67
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "257": {
+        "EpicF": [
+            281,
+            215,
+            162,
+            120,
+            90
+        ],
+        "SuperiorF": [
+            245,
+            187,
+            140,
+            104,
+            78
+        ],
+        "GoodF": [
+            213,
+            163,
+            122,
+            90,
+            68
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "258": {
+        "EpicF": [
+            284,
+            217,
+            163,
+            121,
+            91
+        ],
+        "SuperiorF": [
+            247,
+            189,
+            142,
+            105,
+            79
+        ],
+        "GoodF": [
+            215,
+            164,
+            123,
+            91,
+            68
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "259": {
+        "EpicF": [
+            286,
+            219,
+            165,
+            122,
+            91
+        ],
+        "SuperiorF": [
+            249,
+            191,
+            143,
+            106,
+            80
+        ],
+        "GoodF": [
+            217,
+            166,
+            124,
+            92,
+            69
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "260": {
+        "EpicF": [
+            289,
+            222,
+            166,
+            123,
+            92
+        ],
+        "SuperiorF": [
+            251,
+            193,
+            144,
+            107,
+            80
+        ],
+        "GoodF": [
+            219,
+            167,
+            126,
+            93,
+            70
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "261": {
+        "EpicF": [
+            292,
+            224,
+            168,
+            124,
+            93
+        ],
+        "SuperiorF": [
+            254,
+            194,
+            146,
+            108,
+            81
+        ],
+        "GoodF": [
+            221,
+            169,
+            127,
+            94,
+            70
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "262": {
+        "EpicF": [
+            295,
+            226,
+            169,
+            125,
+            94
+        ],
+        "SuperiorF": [
+            256,
+            196,
+            147,
+            109,
+            82
+        ],
+        "GoodF": [
+            223,
+            171,
+            128,
+            95,
+            71
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "263": {
+        "EpicF": [
+            297,
+            228,
+            171,
+            127,
+            95
+        ],
+        "SuperiorF": [
+            259,
+            198,
+            149,
+            110,
+            83
+        ],
+        "GoodF": [
+            225,
+            172,
+            129,
+            96,
+            72
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "264": {
+        "EpicF": [
+            300,
+            230,
+            172,
+            128,
+            96
+        ],
+        "SuperiorF": [
+            261,
+            200,
+            150,
+            111,
+            83
+        ],
+        "GoodF": [
+            227,
+            174,
+            130,
+            97,
+            72
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "265": {
+        "EpicF": [
+            303,
+            232,
+            174,
+            129,
+            97
+        ],
+        "SuperiorF": [
+            263,
+            202,
+            151,
+            112,
+            84
+        ],
+        "GoodF": [
+            229,
+            175,
+            132,
+            97,
+            73
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "266": {
+        "EpicF": [
+            306,
+            234,
+            176,
+            130,
+            98
+        ],
+        "SuperiorF": [
+            266,
+            204,
+            153,
+            113,
+            85
+        ],
+        "GoodF": [
+            231,
+            177,
+            133,
+            98,
+            74
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "267": {
+        "EpicF": [
+            309,
+            236,
+            177,
+            131,
+            99
+        ],
+        "SuperiorF": [
+            268,
+            206,
+            154,
+            114,
+            86
+        ],
+        "GoodF": [
+            233,
+            179,
+            134,
+            99,
+            74
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "268": {
+        "EpicF": [
+            312,
+            239,
+            179,
+            133,
+            99
+        ],
+        "SuperiorF": [
+            271,
+            208,
+            156,
+            115,
+            86
+        ],
+        "GoodF": [
+            236,
+            180,
+            135,
+            100,
+            75
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "269": {
+        "EpicF": [
+            314,
+            241,
+            181,
+            134,
+            100
+        ],
+        "SuperiorF": [
+            273,
+            209,
+            157,
+            116,
+            87
+        ],
+        "GoodF": [
+            238,
+            182,
+            137,
+            101,
+            76
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "270": {
+        "EpicF": [
+            317,
+            243,
+            182,
+            135,
+            101
+        ],
+        "SuperiorF": [
+            276,
+            211,
+            159,
+            117,
+            88
+        ],
+        "GoodF": [
+            240,
+            184,
+            138,
+            102,
+            77
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "271": {
+        "EpicF": [
+            320,
+            245,
+            184,
+            136,
+            102
+        ],
+        "SuperiorF": [
+            279,
+            213,
+            160,
+            119,
+            89
+        ],
+        "GoodF": [
+            242,
+            186,
+            139,
+            103,
+            77
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "272": {
+        "EpicF": [
+            323,
+            248,
+            186,
+            138,
+            103
+        ],
+        "SuperiorF": [
+            281,
+            215,
+            162,
+            120,
+            90
+        ],
+        "GoodF": [
+            245,
+            187,
+            140,
+            104,
+            78
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "273": {
+        "EpicF": [
+            326,
+            250,
+            188,
+            139,
+            104
+        ],
+        "SuperiorF": [
+            284,
+            217,
+            163,
+            121,
+            91
+        ],
+        "GoodF": [
+            247,
+            189,
+            142,
+            105,
+            79
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "274": {
+        "EpicF": [
+            329,
+            252,
+            189,
+            140,
+            105
+        ],
+        "SuperiorF": [
+            286,
+            219,
+            165,
+            122,
+            91
+        ],
+        "GoodF": [
+            249,
+            191,
+            143,
+            106,
+            80
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "275": {
+        "EpicF": [
+            333,
+            255,
+            191,
+            142,
+            106
+        ],
+        "SuperiorF": [
+            289,
+            222,
+            166,
+            123,
+            92
+        ],
+        "GoodF": [
+            251,
+            193,
+            144,
+            107,
+            80
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "276": {
+        "EpicF": [
+            336,
+            257,
+            193,
+            143,
+            107
+        ],
+        "SuperiorF": [
+            292,
+            224,
+            168,
+            124,
+            93
+        ],
+        "GoodF": [
+            254,
+            194,
+            146,
+            108,
+            81
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "277": {
+        "EpicF": [
+            339,
+            260,
+            195,
+            144,
+            108
+        ],
+        "SuperiorF": [
+            295,
+            226,
+            169,
+            125,
+            94
+        ],
+        "GoodF": [
+            256,
+            196,
+            147,
+            109,
+            82
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "278": {
+        "EpicF": [
+            342,
+            262,
+            196,
+            146,
+            109
+        ],
+        "SuperiorF": [
+            297,
+            228,
+            171,
+            127,
+            95
+        ],
+        "GoodF": [
+            259,
+            198,
+            149,
+            110,
+            83
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "279": {
+        "EpicF": [
+            345,
+            264,
+            198,
+            147,
+            110
+        ],
+        "SuperiorF": [
+            300,
+            230,
+            172,
+            128,
+            96
+        ],
+        "GoodF": [
+            261,
+            200,
+            150,
+            111,
+            83
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "280": {
+        "EpicF": [
+            348,
+            267,
+            200,
+            148,
+            111
+        ],
+        "SuperiorF": [
+            303,
+            232,
+            174,
+            129,
+            97
+        ],
+        "GoodF": [
+            263,
+            202,
+            151,
+            112,
+            84
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "281": {
+        "EpicF": [
+            352,
+            269,
+            202,
+            150,
+            112
+        ],
+        "SuperiorF": [
+            306,
+            234,
+            176,
+            130,
+            98
+        ],
+        "GoodF": [
+            266,
+            204,
+            153,
+            113,
+            85
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "282": {
+        "EpicF": [
+            355,
+            272,
+            204,
+            151,
+            113
+        ],
+        "SuperiorF": [
+            309,
+            236,
+            177,
+            131,
+            99
+        ],
+        "GoodF": [
+            268,
+            206,
+            154,
+            114,
+            86
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "283": {
+        "EpicF": [
+            358,
+            274,
+            206,
+            152,
+            114
+        ],
+        "SuperiorF": [
+            312,
+            239,
+            179,
+            133,
+            99
+        ],
+        "GoodF": [
+            271,
+            208,
+            156,
+            115,
+            86
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "284": {
+        "EpicF": [
+            362,
+            277,
+            208,
+            154,
+            115
+        ],
+        "SuperiorF": [
+            314,
+            241,
+            181,
+            134,
+            100
+        ],
+        "GoodF": [
+            273,
+            209,
+            157,
+            116,
+            87
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "285": {
+        "EpicF": [
+            365,
+            280,
+            210,
+            155,
+            117
+        ],
+        "SuperiorF": [
+            317,
+            243,
+            182,
+            135,
+            101
+        ],
+        "GoodF": [
+            276,
+            211,
+            159,
+            117,
+            88
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "286": {
+        "EpicF": [
+            368,
+            282,
+            212,
+            157,
+            118
+        ],
+        "SuperiorF": [
+            320,
+            245,
+            184,
+            136,
+            102
+        ],
+        "GoodF": [
+            279,
+            213,
+            160,
+            119,
+            89
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "287": {
+        "EpicF": [
+            372,
+            285,
+            214,
+            158,
+            119
+        ],
+        "SuperiorF": [
+            323,
+            248,
+            186,
+            138,
+            103
+        ],
+        "GoodF": [
+            281,
+            215,
+            162,
+            120,
+            90
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "288": {
+        "EpicF": [
+            375,
+            288,
+            216,
+            160,
+            120
+        ],
+        "SuperiorF": [
+            326,
+            250,
+            188,
+            139,
+            104
+        ],
+        "GoodF": [
+            284,
+            217,
+            163,
+            121,
+            91
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "289": {
+        "EpicF": [
+            379,
+            290,
+            218,
+            161,
+            121
+        ],
+        "SuperiorF": [
+            329,
+            252,
+            189,
+            140,
+            105
+        ],
+        "GoodF": [
+            286,
+            219,
+            165,
+            122,
+            91
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "290": {
+        "EpicF": [
+            382,
+            293,
+            220,
+            163,
+            122
+        ],
+        "SuperiorF": [
+            333,
+            255,
+            191,
+            142,
+            106
+        ],
+        "GoodF": [
+            289,
+            222,
+            166,
+            123,
+            92
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "291": {
+        "EpicF": [
+            386,
+            296,
+            222,
+            164,
+            123
+        ],
+        "SuperiorF": [
+            336,
+            257,
+            193,
+            143,
+            107
+        ],
+        "GoodF": [
+            292,
+            224,
+            168,
+            124,
+            93
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "292": {
+        "EpicF": [
+            390,
+            298,
+            224,
+            166,
+            124
+        ],
+        "SuperiorF": [
+            339,
+            260,
+            195,
+            144,
+            108
+        ],
+        "GoodF": [
+            295,
+            226,
+            169,
+            125,
+            94
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "293": {
+        "EpicF": [
+            393,
+            301,
+            226,
+            167,
+            126
+        ],
+        "SuperiorF": [
+            342,
+            262,
+            196,
+            146,
+            109
+        ],
+        "GoodF": [
+            297,
+            228,
+            171,
+            127,
+            95
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "294": {
+        "EpicF": [
+            397,
+            304,
+            228,
+            169,
+            127
+        ],
+        "SuperiorF": [
+            345,
+            264,
+            198,
+            147,
+            110
+        ],
+        "GoodF": [
+            300,
+            230,
+            172,
+            128,
+            96
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "295": {
+        "EpicF": [
+            401,
+            307,
+            230,
+            171,
+            128
+        ],
+        "SuperiorF": [
+            348,
+            267,
+            200,
+            148,
+            111
+        ],
+        "GoodF": [
+            303,
+            232,
+            174,
+            129,
+            97
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "296": {
+        "EpicF": [
+            404,
+            310,
+            232,
+            172,
+            129
+        ],
+        "SuperiorF": [
+            352,
+            269,
+            202,
+            150,
+            112
+        ],
+        "GoodF": [
+            306,
+            234,
+            176,
+            130,
+            98
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "297": {
+        "EpicF": [
+            408,
+            313,
+            235,
+            174,
+            130
+        ],
+        "SuperiorF": [
+            355,
+            272,
+            204,
+            151,
+            113
+        ],
+        "GoodF": [
+            309,
+            236,
+            177,
+            131,
+            99
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "298": {
+        "EpicF": [
+            412,
+            316,
+            237,
+            175,
+            132
+        ],
+        "SuperiorF": [
+            358,
+            274,
+            206,
+            152,
+            114
+        ],
+        "GoodF": [
+            312,
+            239,
+            179,
+            133,
+            99
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "299": {
+        "EpicF": [
+            416,
+            319,
+            239,
+            177,
+            133
+        ],
+        "SuperiorF": [
+            362,
+            277,
+            208,
+            154,
+            115
+        ],
+        "GoodF": [
+            314,
+            241,
+            181,
+            134,
+            100
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "300": {
+        "EpicF": [
+            420,
+            322,
+            241,
+            179,
+            134
+        ],
+        "SuperiorF": [
+            365,
+            280,
+            210,
+            155,
+            117
+        ],
+        "GoodF": [
+            317,
+            243,
+            182,
+            135,
+            101
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "2": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "3": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "4": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "5": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "6": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "7": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "8": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "9": {
+        "EpicF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "SuperiorF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "GoodF": [
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "66": {
+        "EpicF": [
+            47,
+            36,
+            27,
+            20,
+            15
+        ],
+        "SuperiorF": [
+            37,
+            28,
+            21,
+            16,
+            12
+        ],
+        "GoodF": [
+            29,
+            21,
+            16,
+            12,
+            9
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    },
+    "72": {
+        "EpicF": [
+            50,
+            38,
+            29,
+            21,
+            16
+        ],
+        "SuperiorF": [
+            39,
+            30,
+            22,
+            17,
+            13
+        ],
+        "GoodF": [
+            31,
+            22,
+            17,
+            13,
+            10
+        ],
+        "DamageReplaceStatF": 0,
+        "DamageSecondaryF": 0,
+        "DamageReplaceStat": 0,
+        "DamageSecondary": 0
+    }
+}
