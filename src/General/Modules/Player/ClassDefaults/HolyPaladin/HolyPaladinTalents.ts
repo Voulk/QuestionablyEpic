@@ -4,7 +4,16 @@ import { addStatPerc, attachSpellEffect, buffSpellCritChance, buffSpellCritMult,
 /**
  * A list of talents to turn on
  */
-export const defaultTalents = (talents: TalentTree, loadoutName: string, heroTree: string = "Herald of the Sun") => {
+// Top Gear passes settings as {averageRaidHealth: {value: 90, ...}} (percent, Redux registry); tests pass a plain fraction (0.8).
+// Reading it directly gave NaN on the site, which removed Holy Shock and every filler from the score.
+const getAverageRaidHealth = (settings: any): number => {
+    const v = settings ? settings.averageRaidHealth : undefined;
+    const n = (v && typeof v === "object") ? v.value : v;
+    if (typeof n !== "number" || isNaN(n)) return 0.9;
+    return n > 1 ? n / 100 : n;
+}
+
+export const defaultTalents = (talents: TalentTree, loadoutName: string, heroTree: string = "Herald of the Sun", talentList?: Record<string, number>) => {
     let talentsEnabled: string[] = []
     let halfTalents: string[] = []
 
@@ -12,11 +21,20 @@ export const defaultTalents = (talents: TalentTree, loadoutName: string, heroTre
        "Greater Judgment", "Holy Aegis", "Quickened Invocation", "Divine Purpose", "Selfless Healer", "Seal of Might",
         
         // Spec talents
-        "Divine Glimpse", "Light's Conviction", "Ringing of the Heavens", "Awestruck",  "Unending Light", "Extrication",
-        "Resplendent Light", "Divine Favor", "Imbued Infusions", "Light of the Martyr", "Overflowing Light", "Commanding Light", "Glistening Radiance", "Breaking Dawn",
-        "Divine Glimpse", "Bestow Light", "Beacon of Faith", "Reclamation", "Seek Deliverance", "Sanctified Wrath", "Truth Prevails", "Glorious Dawn", 
-        "Hand of Divinity", "Inflorescence of the Sunwell"  
+        "Divine Glimpse", "Light's Conviction", "Ringing of the Heavens", "Awestruck", "Extrication",
+        // Build of the top 1000 Mythic Holy Paladin healing parses (Warcraft Logs, 7 Dec 2026). Removed: Resplendent Light (0%),
+        // Divine Favor (2%), Breaking Dawn (8%), Beacon of Faith (2%), Hand of Divinity (0%), Unending Light (13%).
+        "Imbued Infusions", "Light of the Martyr", "Overflowing Light", "Commanding Light", "Glistening Radiance",
+        "Divine Glimpse", "Bestow Light", "Reclamation", "Seek Deliverance", "Sanctified Wrath", "Truth Prevails", "Glorious Dawn",
+        "Inflorescence of the Sunwell", "Infusion of Light", "Beacon of the Lightbringer", "Moment of Compassion", "Saved by the Light",
+        "Light's Protection", "Divine Revelations", "Pillars of Light", "Rising Sunlight", "Armory of Light", "Beacon of Virtue",
     ]
+
+    // An exact talent list (name -> points), for example from a log, replaces the loadout.
+    if (talentList) {
+        Object.keys(talents).forEach(talentName => { talents[talentName].points = Math.min(talentList[talentName] || 0, talents[talentName].maxPoints); });
+        return;
+    }
 
     // Apply talents
     Object.keys(talents).forEach(talentName => {
@@ -158,7 +176,7 @@ const specTalents: TalentTree = {
 
     /* Word of Glory and Light of Dawn gain up to X% additional chance to critically strike, based on their target's current health. Lower health targets are more likely to be critically struck. */
     "Extrication": {id: 461278, values: [30.0],  points: 0, maxPoints: 1, icon: "spell_holy_spiritualguidence", select: true, tier: 1, runFunc: function (state: any, spellDB: SpellDB, talentValues: number[], points: number) {
-        const effectiveValue = talentValues[0] * (1 - state.settings.averageRaidHealth);
+        const effectiveValue = talentValues[0] * (1 - getAverageRaidHealth(state.settings));
         buffSpellCritChance(spellDB["Light of Dawn"], effectiveValue);
         buffSpellCritChance(spellDB["Word of Glory"], effectiveValue);
         buffSpellCritChance(spellDB["Eternal Flame"], effectiveValue);
@@ -189,7 +207,8 @@ const specTalents: TalentTree = {
     /* Your Flash of Light heals for an additional X% when cast on a target affected by your Beacon of Light. */
     "Moment of Compassion": {id: 387786, values: [50.0],  points: 0, maxPoints: 1, icon: "spell_holy_flashheal", select: true, tier: 1, runFunc: function (state: any, spellDB: SpellDB, talentData: 
     any, points: number) {
-        
+        // Flash of Light +X% on beaconed allies; 14% of Flash of Light heals land on one (60 top logs).
+        buffSpellPerc(spellDB["Flash of Light"], talentData[0] * 0.14);
     }},
 
     /* Holy Light heals up to Y targets within $392903a1 yds for X% of its healing. */
@@ -313,9 +332,10 @@ const specTalents: TalentTree = {
 
     /* Holy Shock refunds up to X% of its Mana cost and deals up to Y% more healing or damage, based on the target's missing health. */
     "Reclamation": {id: 415364, values: [10.0, 50.0],  points: 0, maxPoints: 1, icon: "ability_paladin_longarmofthelaw", select: true, tier: 1, runFunc: function (state: any, spellDB: SpellDB, talentValues: number[], points: number) {
-        const healthMod = (1 - state.settings.averageRaidHealth);
+        // Holy Shock goes to hurt players: their missing health, not the raid average, drives Reclamation.
+        const healthMod = (state.settings && typeof state.settings.holyShockTargetMissingHealth === "number") ? state.settings.holyShockTargetMissingHealth : 0.30;
         manaCostAdj(spellDB["Holy Shock"], talentValues[0] * healthMod * -1);
-        buffSpellPerc(spellDB["Holy Shock"], talentValues[1] * healthMod * -1);
+        buffSpellPerc(spellDB["Holy Shock"], talentValues[1] * healthMod); // was * -1: the healing bonus became a cut
     }},
 
     /* $@spellicon156910 $@spellname156910:  Allies with Beacon of Light or Beacon of Faith are healed for $53563s5 every $53563t5 sec.    $@spellicon200025 $@spellname200025:  Beacon of Virtue instantly heals allies for $1232617s1. */

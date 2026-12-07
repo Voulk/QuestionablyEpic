@@ -15,6 +15,8 @@ import { discPriestOracleSpecialQueries, discPriestOracleStatWeights, runOracleC
 import { restoShamanProfile, scoreShamanSet } from "./ClassDefaults/RestoShaman/RestoShamanProfile";
 import { scoreEvokerSet } from "./ClassDefaults/PreservationEvoker/PreservationEvokerProfile";
 import { scoreDruidSet } from "./ClassDefaults/RestoDruid/RestoDruidProfile";
+import { scorePaladinSet } from "./ClassDefaults/HolyPaladin/HolyPaladinProfile";
+import { scoreLightsmithSet } from "./ClassDefaults/HolyPaladin/LightsmithProfile";
 import { monkModels } from "./ClassDefaults/MistweaverMonk/MonkModels";
 
 import { holyPriestDefaults } from "General/Modules/Player/ClassDefaults/Classic/Priest/HolyPriestClassic"
@@ -48,6 +50,7 @@ class CastModel {
   baseStatWeights = {}
   modelType = {"Raid": "Default", "Dungeon": "Default"};
   runCastModel = null;
+  scoreUnit = "HPS";
   talents = []; // A list of enabled talents
 
   setSpellList = (spellListing) => {
@@ -116,19 +119,25 @@ class CastModel {
 
     } else if (spec === SPEC.HOLYPALADIN) {
       if (modelID === "Herald of the Sun") {
+        // Raid healing build. Cast model calibrated on 60 top Mythic kills (was: fixed stat weights).
         this.modelName = "Herald of the Sun";
-        this.modelType["Raid"] = "Default"; 
-        this.modelType["Dungeon"] = "Default";
+        this.modelType["Raid"] = "CastModel";
+        this.modelType["Dungeon"] = "CastModel";
+        this.runCastModel = scorePaladinSet;
         spellList = paladinDefaultSpellData(contentType);
         specialQueries = paladinDefaultSpecialQueries(contentType);
         this.baseStatWeights = paladinDefaultStatWeights("Raid");
       }
       else if (modelID === "Lightsmith") {
-        //this.modelName = "Lightsmith";
-        //spellList = paladinACSpellData(contentType);
-        //specialQueries = paladinACSpecialQueries(contentType);
-        //this.baseStatWeights = paladinACStatWeights("Raid");
-        //this.fightInfo.dps = 15000;
+        // Mythic+ healing (Dungeon) and raid damage play (Raid). Calibrated on 63 top logs.
+        this.modelName = contentType === "Raid" ? "Lightsmith (Damage)" : "Lightsmith";
+        this.scoreUnit = contentType === "Raid" ? "DPS" : "HPS + DPS"; // label of the score in the Top Gear report
+        this.modelType["Raid"] = "CastModel";
+        this.modelType["Dungeon"] = "CastModel";
+        this.runCastModel = (stats, playerData, settings) => scoreLightsmithSet(stats, playerData, settings, contentType);
+        spellList = paladinDefaultSpellData(contentType);
+        specialQueries = paladinDefaultSpecialQueries(contentType);
+        this.baseStatWeights = paladinDefaultStatWeights(contentType);
       }
       else if (modelID === "Default") { // Dungeon
         this.modelName = "Default";

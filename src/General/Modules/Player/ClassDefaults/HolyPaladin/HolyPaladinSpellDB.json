@@ -17,7 +17,7 @@
                 "maxCharges": 1
             },
             "coeff": 11.17,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -48,7 +48,7 @@
             },
             "targets": 5,
             "coeff": 5.0674,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -73,7 +73,7 @@
                 "holyPower": 3
             },
             "coeff": 0.1368,
-            "aura": 3.367,
+            "aura": 3.5462,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -91,7 +91,7 @@
         },
         {
             "coeff": 3.78,
-            "aura": 7.707,
+            "aura": 8.1158,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -116,7 +116,7 @@
                 "holyPower": 3
             },
             "coeff": 4.158,
-            "aura": 6.464,
+            "aura": 6.8068,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -154,7 +154,7 @@
             "school": "holy",
             "cost": 0.6,
             "coeff": 3.156,
-            "aura": 1.695,
+            "aura": 1.785,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -181,7 +181,7 @@
             "school": "holy",
             "cost": 7.0,
             "coeff": 32.5,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -504,7 +504,7 @@
             "cost": 0.0,
             "targets": 1.25,
             "coeff": 1.3455,
-            "aura": 2.0,
+            "aura": 2.1063,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -533,7 +533,7 @@
             "school": "radiant",
             "cost": 0.0,
             "coeff": 0.135,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -562,7 +562,7 @@
             "school": "radiant",
             "cost": 0.0,
             "coeff": 0.3726,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -584,7 +584,7 @@
             "school": "holy",
             "cost": 0.0,
             "coeff": 3.12,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",
@@ -618,7 +618,7 @@
             "school": "holy",
             "cost": 0.0,
             "coeff": 20.0,
-            "aura": 1.13,
+            "aura": 1.19,
             "expectedOverheal": 0.2,
             "secondaries": [
                 "crit",

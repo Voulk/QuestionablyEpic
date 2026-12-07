@@ -166,7 +166,7 @@ function CompetitiveAlternatives(props) {
                               width: "100%",
                             }}
                           >
-                            {(gameType === "Classic" ? Math.round(key.rawDifference / 60) : key.rawDifference) + " HPS (" + roundTo(key.scoreDifference, 2) + "%)"}
+                            {(gameType === "Classic" ? Math.round(key.rawDifference / 60) : key.rawDifference) + " " + (key.scoreUnit || "HPS") + " (" + roundTo(key.scoreDifference, 2) + "%)"}
                           </Typography>
                         </Grid>
                       </Grid>

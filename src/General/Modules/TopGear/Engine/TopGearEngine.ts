@@ -289,7 +289,9 @@ export function runTopGear(rawItemList: Item[], wepCombos: Item[], player: Playe
   let primeSet = resultSets[0];
   for (var k = 1; k < Math.min(CONSTRAINTS.Shared.topGearDifferentials + 1, resultSets.length); k++) {
     //differentials.push(buildDifferential(itemSets[k], primeSet, newPlayer, contentType));
-    differentials.push(buildDifferential(resultSets[k], primeSet, newPlayer, contentType, newCastModel.modelType[contentType] || "Default"));
+    const differential: any = buildDifferential(resultSets[k], primeSet, newPlayer, contentType, newCastModel.modelType[contentType] || "Default");
+    differential.scoreUnit = newCastModel.scoreUnit || "HPS"; // Lightsmith damage play shows DPS
+    differentials.push(differential);
   }
 
   // == Return sets ==
@@ -996,7 +998,11 @@ function evalSet(rawItemSet: ItemSet, player: Player, contentType: contentTypes,
     }
     const castModelResult = castModel.runCastModel(setStats, playerData, userSettings)
     
-    setStats.hps = (setStats.hps || 0) + castModelResult.healing;
+    // Lightsmith damage play is scored on damage (scoreBy), every other model on healing.
+    const modelScore = castModelResult.scoreBy === "damage" ? castModelResult.damage
+                     : castModelResult.scoreBy === "healing+damage" ? castModelResult.healing + (castModelResult.damage || 0) * CONSTANTS.dpsValue
+                     : castModelResult.healing;
+    setStats.hps = (setStats.hps || 0) + modelScore;
     
     // Stuff that we won't handle in the model itself
     evalStats.allyStats = (setStats.allyStats || 0);

@@ -1,0 +1,399 @@
+{
+ "source": "63 top Warcraft Logs: 24 Mythic+ healing runs and 39 Heroic and Mythic raid damage parses (7 Dec 2026). K per spell group = trimmed mean (middle 80%) of output per minute divided by the stat multiplier. kind: heal (mastery applies), absorb (shields and beacon copies, no mastery), damage.",
+ "modes": {
+  "Dungeon": {
+   "logs": 24,
+   "groups": [
+    {
+     "kind": "heal",
+     "spell": "Flash of Light",
+     "K": 280.03435714938445,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Holy Bulwark",
+     "K": 272.6998570476765,
+     "hasted": false
+    },
+    {
+     "kind": "heal",
+     "spell": "Word of Glory",
+     "K": 239.23457745056209,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Beacon of Light",
+     "K": 210.31947776189318,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Shield of the Righteous",
+     "K": 133.9326190855513,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Sacred Weapon",
+     "K": 114.37516873684652,
+     "hasted": false
+    },
+    {
+     "kind": "heal",
+     "spell": "Holy Light",
+     "K": 106.3863915279245,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Forge's Reckoning",
+     "K": 71.24779854451927,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Consecration",
+     "K": 66.19902738176341,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Greater Judgment",
+     "K": 64.13022536596488,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Divine Guidance",
+     "K": 54.61473273118003,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Glistening Radiance",
+     "K": 52.33367314580852,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Divine Guidance",
+     "K": 49.59495954998146,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Lesser Weapon",
+     "K": 41.66311142408152,
+     "hasted": false
+    },
+    {
+     "kind": "absorb",
+     "spell": "Beacon of the Savior",
+     "K": 40.92616619713979,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Judgment",
+     "K": 37.289998769554906,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Shining Righteousness",
+     "K": 36.380240920920826,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Hammer and Anvil",
+     "K": 32.652964675172626,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Selfless Healer",
+     "K": 26.63576416638516,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Holy Shock",
+     "K": 20.996816534066944,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Sacred Weapon",
+     "K": 20.953071552705804,
+     "hasted": false
+    },
+    {
+     "kind": "damage",
+     "spell": "Hammer of Wrath",
+     "K": 20.040049661103676,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Light of Dawn",
+     "K": 17.10695925468218,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Brought to Light",
+     "K": 15.402165340950962,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lightforged Blessing",
+     "K": 14.06239803366029,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Holy Shock",
+     "K": 12.922101534021655,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Armory of Light",
+     "K": 11.853869880649572,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lay on Hands",
+     "K": 11.434564689376671,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Lesser Bulwark",
+     "K": 11.422356706465958,
+     "hasted": false
+    },
+    {
+     "kind": "absorb",
+     "spell": "Saved by the Light",
+     "K": 8.82600788932001,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Sacred Word",
+     "K": 4.626101078507733,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Melee",
+     "K": 3.4345206360065736,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Holy Ritual",
+     "K": 2.58325271970305,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lesser Weapon",
+     "K": 0.5607110699117661,
+     "hasted": false
+    }
+   ]
+  },
+  "RaidDamage": {
+   "logs": 39,
+   "groups": [
+    {
+     "kind": "absorb",
+     "spell": "Holy Bulwark",
+     "K": 317.3428234694066,
+     "hasted": false
+    },
+    {
+     "kind": "absorb",
+     "spell": "Greater Judgment",
+     "K": 137.8362050597838,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Shield of the Righteous",
+     "K": 119.82154211131773,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Shining Righteousness",
+     "K": 104.01047790053953,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Divine Guidance",
+     "K": 87.72921404761063,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Divine Guidance",
+     "K": 86.62066864611805,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Hammer and Anvil",
+     "K": 85.65503978200763,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Forge's Reckoning",
+     "K": 82.24465411845037,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Hammer of Wrath",
+     "K": 72.33173707478404,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Glistening Radiance",
+     "K": 65.24558639097476,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Judgment",
+     "K": 63.27783781820853,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Beacon of Light",
+     "K": 59.36982181098617,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Holy Shock",
+     "K": 59.34492873520483,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lightforged Blessing",
+     "K": 59.017368006668924,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Sacred Weapon",
+     "K": 56.91507908133134,
+     "hasted": false
+    },
+    {
+     "kind": "absorb",
+     "spell": "Beacon of the Savior",
+     "K": 43.03763284820343,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Word of Glory",
+     "K": 38.99763585820218,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Lesser Weapon",
+     "K": 38.89479976744068,
+     "hasted": false
+    },
+    {
+     "kind": "damage",
+     "spell": "Consecration",
+     "K": 37.178290956176106,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Flash of Light",
+     "K": 28.13860299845424,
+     "hasted": true
+    },
+    {
+     "kind": "damage",
+     "spell": "Sacred Weapon",
+     "K": 26.013299678047957,
+     "hasted": false
+    },
+    {
+     "kind": "damage",
+     "spell": "Melee",
+     "K": 23.162847350737454,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lesser Weapon",
+     "K": 17.53405012909556,
+     "hasted": false
+    },
+    {
+     "kind": "absorb",
+     "spell": "Lesser Bulwark",
+     "K": 16.331499414839076,
+     "hasted": false
+    },
+    {
+     "kind": "heal",
+     "spell": "Brought to Light",
+     "K": 14.324128018801792,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Armory of Light",
+     "K": 12.954615740414576,
+     "hasted": true
+    },
+    {
+     "kind": "absorb",
+     "spell": "Saved by the Light",
+     "K": 12.137735647322847,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Holy Shock",
+     "K": 10.160599278849404,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Lay on Hands",
+     "K": 7.378190801780308,
+     "hasted": true
+    },
+    {
+     "kind": "heal",
+     "spell": "Selfless Healer",
+     "K": 2.4856064486317684,
+     "hasted": true
+    }
+   ]
+  }
+ }
+}
