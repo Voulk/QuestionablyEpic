@@ -352,6 +352,9 @@ export default function ItemBar(props) {
     { label: "Heroic Raids", value: 321, gameType: "Retail", source: "Retail Raid", icon: "midnightRaidIcon" },
     { label: "Mythic Raids", value: 334, gameType: "Retail", source: "Retail Raid", icon: "midnightRaidIcon" },
     { label: "Mythic+", value: 334, gameType: "Retail", source: "Mythic+", icon: "retailDungeonIcon" },
+
+    { label: "Endgame Dungeons", value: -1, gameType: "Forever", source: "Dungeons", icon: "retailDungeonIcon" },
+    { label: "Endgame Quests", value: -1, gameType: "Forever", source: "Quests", icon: "celestialVendor" },
   ]
 
   return (

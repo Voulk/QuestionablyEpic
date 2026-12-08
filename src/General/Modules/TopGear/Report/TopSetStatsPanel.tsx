@@ -45,6 +45,7 @@ export default function TopSetStatsPanel(props) {
   const breakdown = props.statBreakdown;
   const { t } = useTranslation();
   const gameType = props.gameType;
+  console.log(gameType);
   const stats =
     gameType === "Retail"
       ? [

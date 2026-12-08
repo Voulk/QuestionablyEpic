@@ -156,7 +156,7 @@ export default function QEHeader(props) {
         <SimCraftInput
           colour="secondary"
           variant="contained"
-          buttonLabel={t("SimCInput.SimCHeaderButtonLabel" + gameType)}
+          buttonLabel={t("SimCInput.SimCHeaderButtonLabel")}
           player={props.player}
           simcSnack={props.simcSnack}
           allChars={props.allChars}

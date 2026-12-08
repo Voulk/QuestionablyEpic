@@ -168,6 +168,9 @@ export const translatedStat = {
   bonushealing: { // Classic
     en: "Healing"
   },
+  healingpower: { // Classic
+    en: "Healing"
+  },
   mp5: { // Classic
     en: "MP5"
   },

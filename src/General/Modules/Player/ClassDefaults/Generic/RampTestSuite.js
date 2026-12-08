@@ -406,6 +406,57 @@ export const buildStatWeights = (playerData, scoringFunction, testSettings ) => 
 
 }
 
+export const buildStatWeightsForever = (playerData, scoringFunction, testSettings ) => {
+    const stats = ['healingpower', 'intellect', 'crit', 'haste', 'spirit', 'mp5'];
+
+    const activeStats = {
+        healingpower: 715,
+        crit: 24,
+        intellect: 315,
+        haste: 0,
+        spirit: 250,
+        mp5: 40,
+        spellpower: 0,
+        critMult: 1.5,
+    };
+    
+        const iterations = 1;
+        let baseline = 0;
+        
+        for (let i = 0; i < iterations; i++) {
+
+            baseline += scoringFunction(activeStats, playerData, testSettings).healing;
+        }
+
+        baseline = baseline / iterations;
+       
+        const results = {};
+        stats.forEach(stat => {
+            let statHealing = 0;
+            let playerStats = JSON.parse(JSON.stringify(activeStats));
+            playerStats[stat] = playerStats[stat] + 30;
+            const newPlayerData = {...playerData, stats: playerStats};
+            for (let i = 0; i < iterations; i++) {
+
+                statHealing += scoringFunction(playerStats, newPlayerData, testSettings).healing;
+                
+            }
+            results[stat] = statHealing / iterations;
+
+        });
+        const weights = {}
+
+        stats.forEach(stat => {
+            weights[stat] = Math.round(1000*(results[stat] - baseline) / (results['healingpower'] - baseline))/1000;
+        });
+        console.log(weights); 
+        console.log(results);
+        console.log(baseline);
+
+    return weights;
+
+}
+
 export async function buildBestDistChart(scoreSet, playerData) {
     const totalPoints = 3000;
     const step = 40;

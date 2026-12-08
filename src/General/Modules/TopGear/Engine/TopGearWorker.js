@@ -32,6 +32,20 @@ self.onmessage = async function (e) {
   
         self.postMessage({ success: true, result });
       }
+      else if (gameType === "Forever") {
+        const { runTopGearForever } = await import("./TopGearEngineForever.ts");
+
+        const result = await runTopGearForever(
+          itemList,
+          wepCombos,
+          strippedPlayer,
+          playerSettings,
+          strippedCastModel,
+          advancedSelections
+        );
+  
+        self.postMessage({ success: true, result });
+      }
       else if (gameType === "Classic") {
         const { runTopGearClassic } = await import('./TopGearEngineClassic.js');
   

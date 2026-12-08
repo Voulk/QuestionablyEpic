@@ -6,6 +6,7 @@ import classicItemDB from "Databases/ClassicItemDB.json";
 import foreverItemDB from "Databases/Forever/ForeverItemDB.json";
 import { randPropPoints } from "../../Retail/Engine/RandPropPointsBylevel";
 import { randPropPointsClassic } from "../../Retail/Engine/RandPropPointsBylevelClassic";
+import randPropPointsForever from "Retail/Engine/RandPropPointsForever.json";
 import { combat_ratings_mult_by_ilvl, combat_ratings_mult_by_ilvl_jewl } from "../../Retail/Engine/CombatMultByLevel";
 import { getEffectValue } from "../../Retail/Engine/EffectFormulas/EffectEngine";
 import SPEC from "./SPECS";
@@ -21,6 +22,7 @@ import { classicGemDB } from "Databases/ClassicGemDB";
 import { ItemDamageTwoHand } from "Retail/Engine/ItemDamageTwoHand";
 import { ItemDamageOneHand } from "Retail/Engine/ItemDamageOneHand";
 import { setBounds } from "./CONSTRAINTS";
+import { Stats } from "globalTypes";
 
 
 
@@ -948,6 +950,47 @@ export function calcStatsAtLevel(itemLevel: number, slot: string, statAllocation
   return stats;
 }
 
+// Calculates the intellect and secondary stats an item should have at a given item level.
+// This uses the RandPropPointsByLevel and CombatMultByLevel tables and returns a dictionary object of stats.
+// Stat allocations are passed to the function from our Item Database.
+export function calcStatsAtLevelForever(itemLevel: number, slot: string, statAllocations: any, rarity: number) {
+  let combat_mult = 0;
+
+  let stats: Stats = {}; 
+
+  let rarityString = {
+    1: "GoodF",
+    2: "GoodF",
+    3: "SuperiorF",
+    4: "EpicF",
+    5: "EpicF",
+  }[rarity]
+
+  let rand_prop = randPropPointsForever[itemLevel.toString()][rarityString][getItemCat(slot)];
+  //if (slot == "Finger" || slot == "Neck") combat_mult = combat_ratings_mult_by_ilvl_jewl[itemLevel];
+  //else combat_mult = combat_ratings_mult_by_ilvl[itemLevel];
+
+  // These stats should be precise, and never off by one.
+  for (var key in statAllocations) {
+    let allocation = statAllocations[key];
+
+    if (["haste", "crit", "mp5", "spirit", "versatility", "spirit"].includes(key) && allocation > 0) {
+      //stats[key] = Math.floor(Math.floor(rand_prop * allocation * 0.0001 + 0.5) * combat_mult);
+      stats[key] = Math.round(rand_prop * allocation * 0.0001);
+    } 
+    else if (key === "leech") {
+      stats[key] = Math.round(rand_prop * allocation * 0.0001);
+    }
+    else if (key === "intellect") {
+      stats[key] = Math.round(rand_prop * allocation * 0.0001 * 1);
+    } else if (key === "stamina") {
+      // todo
+    }
+  }
+
+  return stats;
+}
+
 export function buildStatString(stats: Stats, effect: ItemEffect, lang: string = "en") {
   let statString = "";
   let statsList = [];
@@ -984,18 +1027,23 @@ export function buildStatString(stats: Stats, effect: ItemEffect, lang: string =
   return statString.slice(0, -3); // We slice here to remove excess slashes and white space from the end.
 }
 
-export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: string = "en") {
+export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: string = "en", gameType: gameTypes = "Retail") {
   let statString = "";
   let statsList = [];
-  const ignoreList = ["stamina", "bonus_stats", "strength", "agility", "intellect", "leech", "hit", "weaponSwingSpeed", "averageDamage"];
+  const ignoreList = gameType === "Forever" ? ["spellpower","stamina", "bonus_stats", "strength", "agility", "leech", "hit", "weaponSwingSpeed", "averageDamage"] :
+                      ["stamina", "bonus_stats", "strength", "agility", "intellect", "leech", "hit", "weaponSwingSpeed", "averageDamage"];
 
   for (const [statkey, statvalue] of Object.entries(stats)) {
     if (!ignoreList.includes(statkey)) statsList.push({ key: statkey, val: statvalue });
   }
 
+  //if (statsList.some(stat => stat.key === "healingpower")) statsList = statsList.filter(stat => stat.key !== "spellpower");
+
   statsList = statsList.sort(function (a: any, b: any) {
     return b.val - a.val;
   });
+
+
 
   //if (stats.intellect) statString = stats.intellect + " Int / ";
 
@@ -1084,6 +1132,7 @@ function checkAutoAddLevelOk(item: any, itemLevelReq: number) {
 // It is useful to have some items to work with.
 export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: number, source: string = "", maxChecked = false) {
   let itemDB = getItemDB(gameType);
+
   //player.clearActiveItems();
   const acceptableArmorTypes = getValidArmorTypes(player.spec);
   const acceptableWeaponTypes = getValidWeaponTypesBySpec(player.spec);
@@ -1094,7 +1143,7 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
     (key: any) =>
       (!("classReq" in key) || key.classReq.includes(player.spec)) &&
       (!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&
-      (gameType === "Classic" || itemLevel > 70) &&
+      (gameType === "Classic" || gameType === "Forever" || itemLevel > 70) &&
       (key.slot === "Back" ||
         (key.itemClass === 4 && acceptableArmorTypes.includes(key.itemSubClass)) ||
         key.slot === "Holdable" ||
@@ -1124,8 +1173,12 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
       else if (source === "ClassicPVP" && sources)  sourceCheck = sources.instanceId === -30;
       else if (source === "AllRep" && sources) sourceCheck = [-12, -6].includes(sources.instanceId);
       else if (source === "Rep & Professions" && sources) sourceCheck = [-12, -6, -4].includes(sources.instanceId);
+      else if (gameType === "Forever" && source === "Dungeons" && sources) sourceCheck = (sources.sourceType === "dungeon" && item.itemLevel > 50);
+      else if (gameType === "Forever" && source === "Quests" && sources) sourceCheck = (sources.sourceType === "quest" && item.itemLevel > 50);
+
       else if (!sources) sourceCheck = false;
     }
+
      
     const slot = getItemProp(item.id, "slot", gameType);
     if (
@@ -1138,8 +1191,8 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
             if ([2883, 2895].includes(sources.encounterId) && itemLevel === 334) ilvlBoost = 10;
             else ilvlBoost = 0;
           }
-          
-          const newItem = new Item(item.id, item.name, slot, 0, "", 0, gameType === "Classic" ? (item.itemLevel + ilvlBoost) : (itemLevel + ilvlBoost), "", gameType);
+
+          const newItem = new Item(item.id, item.name, slot, 0, "", 0, gameType === "Classic" ? (item.itemLevel + ilvlBoost) : gameType === "Forever" ? (item.itemLevel) : (itemLevel + ilvlBoost), "", gameType);
          
           if (gameType === "Retail") newItem.quality = 4;
           

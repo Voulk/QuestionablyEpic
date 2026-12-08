@@ -76,10 +76,11 @@ const ALIAS_MAP: Record<string, string> = {
 
 export default function ClassIcon({ name, style }: ClassIconProps) {
   if (!name) return null;
-
+  
   const normalizedInput = name.toLowerCase().trim();
   const targetKey = ALIAS_MAP[normalizedInput] || normalizedInput;
   const icon = ICON_MAP[targetKey];
+
 
   if (!icon) return null;
 

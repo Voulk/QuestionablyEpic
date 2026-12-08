@@ -89,6 +89,7 @@ const smallClassIcon = (spec) => {
       return require("Images/Classes/Priest/icon-priest.png");
     case "Restoration Druid":
     case "Restoration Druid Classic":
+    case "Restoration Druid Forever":
       return require("Images/Classes/Druid/icon-druid.png");
     case "Preservation Evoker":
       return require("Images/Classes/Evoker/icon_dracthyr.png");
@@ -230,7 +231,7 @@ function displayReport(
 
     //reportError("", "Top Gear Report", "Top Gear Report accessed without Report")
   }
-  const gameType = player.spec.includes("Classic") ? "Classic" : "Retail";
+  const gameType = player.spec.includes("Classic") ? "Classic" : player.spec.includes("Forever") ? "Forever" : "Retail";
   const advice = getDynamicAdvice(result, player, result.contentType, gameType);
 
   topSet = result.itemSet;
@@ -589,13 +590,13 @@ function displayReport(
                     >
                       <Grid item xs={12} md={4} style={{ paddingBottom: 8 }}>
                         <Grid container justifyContent="flex-start" width="100%">
-                          <TopSetStatsPanel
+                          {/*<TopSetStatsPanel
                             statList={statList}
                             statBreakdown={topSet.statBreakdown}
                             spec={player.spec}
                             currentLanguage={currentLanguage}
                             gameType={gameType}
-                          />
+                          />*/}
                         </Grid>
                       </Grid>
                       <Grid

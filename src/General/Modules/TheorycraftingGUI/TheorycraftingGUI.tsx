@@ -7,7 +7,7 @@ import TCPanel from "./TCPanel";
 import StatScalingChart from "./StatScalingPanel";
 import { useSelector } from "react-redux";
 import { RootState } from "Redux/Reducers/RootReducer";
-import { buildBestDistChart, buildStatWeights, buildTCStatChart } from "General/Modules/Player/ClassDefaults/Generic/RampTestSuite"
+import { buildBestDistChart, buildStatWeights, buildStatWeightsForever, buildTCStatChart } from "General/Modules/Player/ClassDefaults/Generic/RampTestSuite"
 import SequenceDataTable from "../SequenceGenerator/SequenceDataTable";
 import ModelInformationTabs from "./ModelInformationTabs";
 import { TalentNodeData } from "./ForeverTalentPanel/ForeverTalentTypes";
@@ -89,7 +89,8 @@ export default function TheorycraftingGUI(props) {
         const statResults = buildTCStatChart(selectedProfile.runCastModel, playerData)
         setActiveResult(result);
         setStatChart(statResults);
-        setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))
+        if (gameType === "Forever") setCurrentWeights(buildStatWeightsForever(playerData, selectedProfile.runCastModel, {}))
+        else setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))
     }
 
     const rows: SpellRow[] = [];

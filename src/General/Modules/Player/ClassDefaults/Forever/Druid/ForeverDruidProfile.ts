@@ -1,9 +1,9 @@
 import { CastProfile, PlayerSettings, SpellData, Stats } from "globalTypes";
 import ForeverDruidTalentData from "./ForeverDruidTalentData.json";  
-import { applyRaidBuffs, runForeverSpell, runProfileSpellForever } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
+import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
 import { convertStatPercentagesForever } from "../../Generic/ProfileUtilitiesForever";
 import druidRawTalents from "./ForeverDruidTalentData.json";
-import { compileProfileReportingData, completeCastProfile } from "../../Generic/ProfileUtilities";
+import { compileProfileReportingData, completeCastProfile, getSpellEntry } from "../../Generic/ProfileUtilities";
 import specSpellDB from "./ForeverDruidSpellDB.json";
 
 export const foreverDruidProfile = {
@@ -14,16 +14,18 @@ export const foreverDruidProfile = {
         // Our stats we want to run through the profile. 
         // You can change and play with these as much as you want.
         // All user-facing operations will set their own anyway like in Top Gear.
-        intellect: 2500,
-        haste: 550,
-        crit: 550,
-        mastery: 550,
-        versatility: 550,
-        stamina: 19000,
-        critMult: 2,
+        healingpower: 715,
+        crit: 24,
+        intellect: 315,
+        haste: 0,
+        spirit: 250,
+        mp5: 40,
+        spellpower: 0,
+        critMult: 1.5,
     },
     defaultStatWeights: {
         // Used in the trinket chart and for Quick Compare. Not used in Top Gear.
+        healingpower: 1,
         intellect: 1,
         crit: 0.452,
         mastery: 0.2,
@@ -37,11 +39,13 @@ export const foreverDruidProfile = {
     defaultTalents: "dBX1BZeyW4fs0AAEHP", // ForeverDruidTalentData
 }
 
-export function scoreDruidSet(stats: Stats, playerData: any, settings: PlayerSettings = {}, reporting = false) {
-    const fightLength = 3;
+export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, tierList = [], reporting = false) {
+    const fightLength = 5;
     const spellDB = JSON.parse(JSON.stringify(specSpellDB));
+    const stats = JSON.parse(JSON.stringify(rawStats));
 
-    let initialState = {statBonuses: applyRaidBuffs(settings), talents: null, specSettings: {}};
+
+    let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};
     const reportingData: any = {};
 
     const damageBreakdown: Record<string, number> = {};
@@ -53,7 +57,10 @@ export function scoreDruidSet(stats: Stats, playerData: any, settings: PlayerSet
 
 
     // Apply Stats
+    console.log(stats);
     const state = { fightLength: 6, spec: "Restoration Druid Forever", statPercentages: convertStatPercentagesForever(stats, initialState.statBonuses, "Restoration Druid Forever"), settings: settings, talents: druidTalents};
+
+    console.log(state.statPercentages);
 
     // Cast Profile
     // Maybe use manaOverride instead of freeCast
@@ -65,8 +72,18 @@ export function scoreDruidSet(stats: Stats, playerData: any, settings: PlayerSet
 
     completeCastProfile(castProfile, spellDB, state.statPercentages);
 
-    const manaPool = 250000;
-    const regen = manaPool * 0.04 * 12;
+    const manaPool = getManaPool(state.statPercentages, state.spec);
+    const rawSpiritRegen = getRawSpiritRegen(state.statPercentages, state.spec);
+    const regen = rawSpiritRegen * 0.5 + state.statPercentages.mp5;
+    const innervateRegen = ((rawSpiritRegen * 5) - rawSpiritRegen * 0.5) * (20 / 5)
+
+    const totalManaPool = manaPool + innervateRegen + regen * 12 * fightLength;
+
+    console.log(manaPool, regen, totalManaPool)
+
+    // Filler casts
+    const fillerCost = spellDB["Regrowth Rank 9"][0].cost
+    getSpellEntry(castProfile, "Regrowth Rank 9").cpm += (totalManaPool / fillerCost);
 
     // Run Spells
     castProfile.forEach(spellProfile => {

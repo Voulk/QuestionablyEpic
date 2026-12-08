@@ -195,11 +195,12 @@ export default function ItemCard(props: ItemCardProps) {
   const itemKey: number = props.itemKey;
   const item: Item = props.item;
   const itemLevel: number = item.level;
-  let statString: string = buildStatStringSlim(item.stats, item.effect, currentLanguage);
+
+  const gameType: gameTypes = useSelector((state: any) => state.gameType);
+  let statString: string = buildStatStringSlim(item.stats, item.effect, currentLanguage, gameType);
   if (item.flags.includes("DelveBelt")) {
     //statString = getTitanDiscName(item.selectedOptions[0]);
   }
-  const gameType: gameTypes = useSelector((state: any) => state.gameType);
   const itemQuality = item.getQualityColor();
   const deleteActive = item.offhandID === 0;
   

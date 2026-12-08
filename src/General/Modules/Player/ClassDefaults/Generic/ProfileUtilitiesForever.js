@@ -1,5 +1,5 @@
 import { getTrinketValue, getTrinketParam } from "Retail/Engine/EffectFormulas/Generic/Trinkets/TrinketEffectFormulas"
-import { getCritPercentage, getManaPool, getManaRegen, getAdditionalManaEffects, getMastery, getEnemyArmor } from "General/Modules/Player/ClassDefaults/Generic/ClassicBase";
+import { getCritPercentage, getManaRegen, getAdditionalManaEffects, getMastery, getEnemyArmor } from "General/Modules/Player/ClassDefaults/Generic/ClassicBase";
 import { getHaste } from "General/Modules/Player/ClassDefaults/Generic/RampBase";
 import { STATCONVERSIONCLASSIC } from "General/Engine/STAT"
 import { getSetting } from "Retail/Engine/EffectFormulas/EffectUtilities";
@@ -12,10 +12,10 @@ export const getHasteClassic = (stats, hasteBuff = 1.05) => {
     return (1 + stats.haste / 425 / 100) * hasteBuff;
 }
 
-export const applyRaidBuffs = (settings) => {
+export const applyRaidBuffs = (stats) => {
     const statBonuses = {};
     // Arcane Int
-    statBonuses.intellect = 0.03
+    stats.intellect += 31;
 
     // Phys damage
 
@@ -25,7 +25,15 @@ export const applyRaidBuffs = (settings) => {
     // Versatility
     statBonuses.versatility = 0.03
 
-    // Vantus?
+    // Mark of the Wild
+    stats.intellect += 16;
+    stats.spirit += 16;
+
+    // Wisdom
+    stats.mp5 += 40
+
+    // Kings
+    
 
     return statBonuses;
 }
@@ -52,16 +60,26 @@ export const splitSpellCPM = (castProfile, spellName, splitPerc) => {
     castProfile.push(clone);
 }
 
+export const getManaPool = (stats, spec) => {
+    return stats.intellect * 15
+}
+
+// Converts Spirit to MP5
+export const getRawSpiritRegen = (stats, spec) => {
+    return stats.spirit * 0.64 + 40;
+}
+
 export const convertStatPercentagesForever = (statProfile, statBonuses, race = "") => {
     const isTwoHander = statProfile.isTwoHanded ?? false;
 
     const stats = {
         spellpower: (statProfile.spellpower || 0) + (statBonuses.spellpower || 0), // The first 10 intellect points don't convert to spellpower.
         healingpower: (statProfile.healingpower || 0) + (statBonuses.healingpower || 0),
-        crit: 1 + (statBonuses.crit || 0),// + getCritPercentage(statProfile, spec),
+        crit: 1 + (statProfile.crit / 14 / 100 || 0) + (statProfile.intellect / 59 / 100),// + getCritPercentage(statProfile, spec),
         haste: 1, //getHasteClassic({statProfile, haste: statProfile.haste}, hasteBuff),
         intellect: statProfile.intellect,
         spirit: statProfile.spirit,
+        mp5: statProfile.mp5,
         weaponDamage: 0,//statProfile.averageDamage / statProfile.weaponSwingSpeed * (isTwoHander ? 0.5 : (0.898882 * 0.75)),
         weaponDamageMelee: 0,// statProfile.averageDamage / statProfile.weaponSwingSpeed * (isTwoHander ? 1 : 1),
         weaponSwingSpeed: 0,// statProfile.weaponSwingSpeed,

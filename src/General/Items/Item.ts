@@ -1,4 +1,4 @@
-import { calcStatsAtLevel, calcStatsAtLevelClassic, getItemAllocations, getItemDB, getItemProp } from "../Engine/ItemUtilities";
+import { calcStatsAtLevel, calcStatsAtLevelClassic, calcStatsAtLevelForever, getItemAllocations, getItemDB, getItemProp } from "../Engine/ItemUtilities";
 import { CONSTRAINTS, setBounds } from "../Engine/CONSTRAINTS";
 import { CONSTANTS } from "General/Engine/CONSTANTS";
 
@@ -67,6 +67,7 @@ export class Item {
   constructor(id: number, name: string, slot: string, socket: number, tertiary: string, softScore: number = 0, level: number, bonusIDS: string, gameType: gameTypes = "Retail", catalyzedID = 0) {
     this.id = id;
     this.name = name;
+
     this.level = setBounds(level, CONSTRAINTS.Retail.minItemLevel, CONSTRAINTS.Retail.maxItemLevel); //Math.max(1, Math.min(300, level));
     this.slot = slot;
     this.socket = socket;
@@ -104,7 +105,8 @@ export class Item {
     else if (gameType === "Forever") {
       this.quality = getItemProp(id, "quality", gameType);
       this.name = getItemProp(id, "name", gameType);
-      this.stats = getItemProp(id, "stats", gameType);
+      this.stats = calcStatsAtLevelForever(this.level, getItemProp(id, "slot", gameType), getItemAllocations(id, [], gameType), this.quality);
+
     }
     else if (gameType === "Retail") {
       if (this.id === 228411) this.primGems = [228639, 228638, 228640];
