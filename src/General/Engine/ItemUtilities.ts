@@ -974,7 +974,7 @@ export function calcStatsAtLevelForever(itemLevel: number, slot: string, statAll
   for (var key in statAllocations) {
     let allocation = statAllocations[key];
 
-    if (["haste", "crit", "mp5", "spirit", "versatility", "spirit"].includes(key) && allocation > 0) {
+    if (["haste", "crit", "mp5", "spirit", "versatility", "spirit", "spellpower", "healingpower"].includes(key) && allocation > 0) {
       //stats[key] = Math.floor(Math.floor(rand_prop * allocation * 0.0001 + 0.5) * combat_mult);
       stats[key] = Math.round(rand_prop * allocation * 0.0001);
     } 
@@ -1136,8 +1136,13 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
   //player.clearActiveItems();
   const acceptableArmorTypes = getValidArmorTypes(player.spec);
   const acceptableWeaponTypes = getValidWeaponTypesBySpec(player.spec);
+  const foreverExclusionList: number[] = [276877, 12604, 18691, 11782, 13374, 12968, 22330, 11677, 18450, 287018, 13395, 18693,
+    13181, 13956, 11662, 22342, 280009, 11812, 16683, 287029, 11929, 13369, 18735, 18307, 12556, 18345, 280015, 
+  ]
   const itemExclusionList: number[] = [71393, 71398, 71578, 62458, 59514, 68711, 62472, 56465, 65008, 56466, 56354, 56327, 71576, 71395, 71581, 69198, 71390, 242398, 242399, 242401, 242404, 242403, 242396,
-          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543]
+          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
+  
+
 
   itemDB = itemDB.filter(
     (key: any) =>
@@ -1176,14 +1181,23 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
       else if (gameType === "Forever" && source === "Dungeons" && sources) sourceCheck = (sources.sourceType === "dungeon" && item.itemLevel > 50);
       else if (gameType === "Forever" && source === "Quests" && sources) sourceCheck = (sources.sourceType === "quest" && item.itemLevel > 50);
 
+      else if (source === "Pix" && sources) sourceCheck = (sources.sourceName === "Pix Xizzix"); 
+
       else if (!sources) sourceCheck = false;
     }
 
-     
     const slot = getItemProp(item.id, "slot", gameType);
-    if (
-        ((slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem) || 
-        (slot !== 'Trinket' && item.stats.intellect && !item.stats.hit) ||
+    const trinketChecks = (gameType === "Forever" || (slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem))
+     
+    const foreverStatCheck = (gameType !== "Forever" || 
+                            ['intellect', 'spellpower', 'healingpower', 'spirit'].some(stat => Object.hasOwn(item.stats, stat) &&
+                            (!item.stats['healingpower'] || (item.stats['healingpower'] > item.stats['spellpower']))
+                          )
+    )
+
+    if (foreverStatCheck && 
+        ((trinketChecks) || 
+        (slot !== 'Trinket' && (item.stats.intellect || gameType === "Forever") && !item.stats.hit) ||
         (gameType === "Retail" && ["Finger", "Neck"].includes(slot))) && 
         (!(itemExclusionList.includes(item.id))) && sourceCheck) { 
           let ilvlBoost = (maxChecked && gameType === "Classic" && ["T16", "T16+"].includes(source) && item.maxUpgrades) ? item.maxUpgrades : 0;

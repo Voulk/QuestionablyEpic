@@ -2428,7 +2428,7 @@
         "itemLevel": 44,
         "stats": {
             "spirit": 8333,
-            "healingpower": 2778,
+            "healingpower": 8333,
             "spellpower": 2778
         }
     },
@@ -2474,7 +2474,7 @@
         "stats": {
             "spirit": 4211,
             "stamina": 4211,
-            "healingpower": 5088,
+            "healingpower": 30526,
             "spellpower": 5088
         }
     },
@@ -2652,7 +2652,7 @@
         "stats": {
             "spirit": 5000,
             "intellect": 5000,
-            "healingpower": 4000,
+            "healingpower": 12000,
             "spellpower": 4000
         }
     },
@@ -2717,7 +2717,7 @@
         "itemLevel": 49,
         "stats": {
             "stamina": 6667,
-            "healingpower": 4889,
+            "healingpower": 14667,
             "spellpower": 4889
         }
     },
@@ -4449,7 +4449,7 @@
         "itemLevel": 58,
         "stats": {
             "spirit": 4000,
-            "healingpower": 6000,
+            "healingpower": 17600,
             "spellpower": 6000
         }
     },
@@ -4516,7 +4516,7 @@
         "stats": {
             "spirit": 4412,
             "intellect": 4412,
-            "healingpower": 3529,
+            "healingpower": 10294,
             "spellpower": 3529
         }
     },
@@ -4539,7 +4539,7 @@
         "itemLevel": 61,
         "stats": {
             "spirit": 3429,
-            "healingpower": 4190,
+            "healingpower": 8571,
             "spellpower": 4190
         }
     },
@@ -5616,7 +5616,7 @@
         "itemLevel": 58,
         "stats": {
             "spirit": 6364,
-            "healingpower": 3333,
+            "healingpower": 9394,
             "spellpower": 3333,
             "stamina": 3636
         }
@@ -5640,7 +5640,7 @@
         "itemLevel": 60,
         "stats": {
             "intellect": 5882,
-            "healingpower": 2647,
+            "healingpower": 7647,
             "spellpower": 2647,
             "spirit": 5588
         }
@@ -5663,7 +5663,7 @@
         "slot": "Shoulder",
         "itemLevel": 61,
         "stats": {
-            "healingpower": 5000,
+            "healingpower": 14231,
             "spellpower": 5000,
             "stamina": 3462,
             "spirit": 4231
@@ -5687,7 +5687,7 @@
         "slot": "Head",
         "itemLevel": 62,
         "stats": {
-            "healingpower": 4722,
+            "healingpower": 14167,
             "spellpower": 4722,
             "stamina": 3611,
             "spirit": 4167
@@ -5830,7 +5830,7 @@
         "itemLevel": 62,
         "stats": {
             "stamina": 3111,
-            "healingpower": 5556,
+            "healingpower": 16222,
             "spellpower": 5556,
             "spirit": 3556
         }
@@ -5898,7 +5898,7 @@
         "slot": "Legs",
         "itemLevel": 54,
         "stats": {
-            "healingpower": 5484,
+            "healingpower": 7097,
             "stamina": 3226,
             "spellpower": 5484
         }
@@ -5921,7 +5921,7 @@
         "slot": "Chest",
         "itemLevel": 61,
         "stats": {
-            "healingpower": 5428,
+            "healingpower": 16285,
             "spellpower": 5428
         }
     },
@@ -6160,7 +6160,7 @@
         "stats": {
             "spirit": 7353,
             "stamina": 2941,
-            "healingpower": 2647,
+            "healingpower": 7647,
             "spellpower": 2647
         }
     },
@@ -6184,7 +6184,7 @@
         "stats": {
             "spirit": 7576,
             "stamina": 2424,
-            "healingpower": 2727,
+            "healingpower": 7879,
             "spellpower": 2727
         }
     },
@@ -6208,7 +6208,7 @@
         "stats": {
             "spirit": 5652,
             "stamina": 3478,
-            "healingpower": 4347,
+            "healingpower": 13478,
             "spellpower": 4347
         }
     },
@@ -10608,7 +10608,7 @@
         "itemLevel": 62,
         "stats": {
             "intellect": 5926,
-            "healingpower": 4074,
+            "healingpower": 12222,
             "spellpower": 4074,
             "stamina": 3333
         }
@@ -10989,7 +10989,7 @@
         "itemLevel": 61,
         "stats": {
             "intellect": 7143,
-            "healingpower": 2571,
+            "healingpower": 7429,
             "spellpower": 2571,
             "stamina": 3429
         }
@@ -12132,7 +12132,7 @@
         "itemLevel": 58,
         "stats": {
             "intellect": 5600,
-            "healingpower": 4400,
+            "healingpower": 12400,
             "spellpower": 4400,
             "spirit": 3600
         }
@@ -12586,7 +12586,7 @@
         "itemLevel": 50,
         "stats": {
             "intellect": 6875,
-            "healingpower": 4375,
+            "healingpower": 13750,
             "spellpower": 4375
         }
     },
@@ -12775,7 +12775,7 @@
         "stats": {
             "intellect": 4138,
             "stamina": 3103,
-            "healingpower": 5172,
+            "healingpower": 15862,
             "spellpower": 5172
         }
     },
@@ -12929,7 +12929,7 @@
         "itemLevel": 70,
         "stats": {
             "intellect": 4211,
-            "healingpower": 5526,
+            "healingpower": 16316,
             "spellpower": 5526
         }
     },
@@ -13189,7 +13189,7 @@
         "slot": "Offhand",
         "itemLevel": 60,
         "stats": {
-            "healingpower": 4814,
+            "healingpower": 14814,
             "mp5": 1851,
             "spellpower": 4814,
             "stamina": 4444
@@ -13914,7 +13914,7 @@
         "stats": {
             "stamina": 5500,
             "spirit": 4000,
-            "healingpower": 4500,
+            "healingpower": 13000,
             "spellpower": 4500
         }
     },
@@ -13938,7 +13938,7 @@
         "stats": {
             "stamina": 5294,
             "spirit": 3529,
-            "healingpower": 4117,
+            "healingpower": 12941,
             "spellpower": 4117
         }
     },
@@ -13962,7 +13962,7 @@
         "stats": {
             "stamina": 5714,
             "spirit": 3571,
-            "healingpower": 4285,
+            "healingpower": 12857,
             "spellpower": 4285
         }
     },
@@ -13986,7 +13986,7 @@
         "stats": {
             "stamina": 5500,
             "spirit": 4000,
-            "healingpower": 4500,
+            "healingpower": 13000,
             "spellpower": 4500
         }
     },
@@ -14010,7 +14010,7 @@
         "stats": {
             "stamina": 5294,
             "spirit": 3529,
-            "healingpower": 4117,
+            "healingpower": 12941,
             "spellpower": 4117
         }
     },
@@ -14034,7 +14034,7 @@
         "stats": {
             "stamina": 5714,
             "spirit": 3571,
-            "healingpower": 4285,
+            "healingpower": 12857,
             "spellpower": 4285
         }
     },
@@ -16873,7 +16873,7 @@
         "itemLevel": 56,
         "stats": {
             "stamina": 2083,
-            "healingpower": 5833,
+            "healingpower": 16666,
             "spellpower": 5833
         }
     },
@@ -18523,7 +18523,7 @@
             "intellect": 2222,
             "stamina": 1852,
             "mp5": 2963,
-            "healingpower": 2962,
+            "healingpower": 8889,
             "spellpower": 2962
         }
     },
@@ -18674,7 +18674,7 @@
         "itemLevel": 63,
         "stats": {
             "stamina": 3611,
-            "healingpower": 2777,
+            "healingpower": 8056,
             "spellpower": 2777
         }
     },
@@ -18720,7 +18720,7 @@
         "itemLevel": 63,
         "stats": {
             "stamina": 3611,
-            "healingpower": 2777,
+            "healingpower": 8056,
             "spellpower": 2777
         }
     },
@@ -18815,7 +18815,7 @@
             "stamina": 1852,
             "intellect": 1852,
             "spirit": 1852,
-            "healingpower": 6296,
+            "healingpower": 18889,
             "spellpower": 6296
         }
     },
@@ -20160,7 +20160,7 @@
             "intellect": 5000,
             "stamina": 4286,
             "spirit": 3929,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         }
     },
@@ -21001,7 +21001,7 @@
         "stats": {
             "intellect": 4194,
             "stamina": 3226,
-            "healingpower": 3870,
+            "healingpower": 11290,
             "mp5": 1935,
             "spellpower": 3870
         }
@@ -21050,7 +21050,7 @@
         "stats": {
             "intellect": 4364,
             "stamina": 3273,
-            "healingpower": 3818,
+            "healingpower": 11636,
             "mp5": 2000,
             "spellpower": 3818
         }
@@ -21075,7 +21075,7 @@
         "stats": {
             "intellect": 4146,
             "stamina": 3171,
-            "healingpower": 2195,
+            "healingpower": 6341,
             "mp5": 2439,
             "spellpower": 2195
         }
@@ -21242,7 +21242,7 @@
         "stats": {
             "stamina": 3774,
             "intellect": 4151,
-            "healingpower": 4339,
+            "healingpower": 13208,
             "mp5": 1321,
             "spellpower": 4339
         }
@@ -24021,7 +24021,7 @@
             "spirit": 4800,
             "stamina": 4000,
             "intellect": 4400,
-            "healingpower": 2400,
+            "healingpower": 7200,
             "spellpower": 2400
         }
     },
@@ -24089,7 +24089,7 @@
         "stats": {
             "stamina": 4762,
             "intellect": 4762,
-            "healingpower": 3333,
+            "healingpower": 10476,
             "mp5": 1905,
             "spellpower": 3333
         }
@@ -26990,7 +26990,7 @@
         "stats": {
             "spirit": 5259,
             "stamina": 5259,
-            "healingpower": 3857,
+            "healingpower": 11570,
             "spellpower": 3857
         }
     },
@@ -28383,7 +28383,7 @@
         "slot": "Wrist",
         "itemLevel": 40,
         "stats": {
-            "healingpower": 4444,
+            "healingpower": 11111,
             "spellpower": 4444,
             "spirit": 5556
         }
@@ -28405,7 +28405,7 @@
         "slot": "Hands",
         "itemLevel": 40,
         "stats": {
-            "healingpower": 4706,
+            "healingpower": 12941,
             "spellpower": 4706,
             "intellect": 4118,
             "stamina": 5294
@@ -28533,7 +28533,7 @@
         "slot": "Shoulder",
         "itemLevel": 41,
         "stats": {
-            "healingpower": 5000,
+            "healingpower": 15000,
             "spellpower": 5000,
             "spirit": 6667
         }
@@ -28577,7 +28577,7 @@
         "slot": "Shoulder",
         "itemLevel": 47,
         "stats": {
-            "healingpower": 4500,
+            "healingpower": 13000,
             "spellpower": 4500,
             "intellect": 4000,
             "stamina": 4000,
@@ -28711,7 +28711,7 @@
         "slot": "Wrist",
         "itemLevel": 50,
         "stats": {
-            "healingpower": 4375,
+            "healingpower": 12500,
             "spellpower": 4375,
             "intellect": 4375,
             "stamina": 4375,
@@ -28867,7 +28867,7 @@
         "slot": "Hands",
         "itemLevel": 52,
         "stats": {
-            "healingpower": 5294,
+            "healingpower": 15294,
             "spellpower": 5294,
             "spirit": 6471
         }
@@ -28889,7 +28889,7 @@
         "slot": "Waist",
         "itemLevel": 52,
         "stats": {
-            "healingpower": 5294,
+            "healingpower": 15294,
             "spellpower": 5294,
             "spirit": 6471
         }
@@ -28911,7 +28911,7 @@
         "slot": "Waist",
         "itemLevel": 52,
         "stats": {
-            "healingpower": 4545,
+            "healingpower": 13182,
             "spellpower": 4545,
             "intellect": 4091,
             "stamina": 5455
@@ -29039,7 +29039,7 @@
         "slot": "Feet",
         "itemLevel": 54,
         "stats": {
-            "healingpower": 5294,
+            "healingpower": 15294,
             "spellpower": 5294,
             "spirit": 6471
         }
@@ -29061,7 +29061,7 @@
         "slot": "Feet",
         "itemLevel": 55,
         "stats": {
-            "healingpower": 4583,
+            "healingpower": 12917,
             "spellpower": 4583,
             "intellect": 3750,
             "stamina": 5417
@@ -29189,7 +29189,7 @@
         "slot": "Shoulder",
         "itemLevel": 57,
         "stats": {
-            "healingpower": 5000,
+            "healingpower": 14444,
             "spellpower": 5000,
             "spirit": 6667
         }
@@ -29211,7 +29211,7 @@
         "slot": "Chest",
         "itemLevel": 59,
         "stats": {
-            "healingpower": 5385,
+            "healingpower": 15385,
             "spellpower": 5385,
             "spirit": 6538
         }
@@ -29255,7 +29255,7 @@
         "slot": "Legs",
         "itemLevel": 58,
         "stats": {
-            "healingpower": 5200,
+            "healingpower": 14800,
             "spellpower": 5200,
             "spirit": 6400
         }
@@ -29321,7 +29321,7 @@
         "slot": "Wrist",
         "itemLevel": 60,
         "stats": {
-            "healingpower": 5333,
+            "healingpower": 14667,
             "spellpower": 5333,
             "spirit": 6667
         }
@@ -29365,7 +29365,7 @@
         "slot": "Head",
         "itemLevel": 61,
         "stats": {
-            "healingpower": 5185,
+            "healingpower": 14815,
             "spellpower": 5185,
             "spirit": 6667
         }
@@ -29648,7 +29648,7 @@
         "slot": "Head",
         "itemLevel": 56,
         "stats": {
-            "healingpower": 3857,
+            "healingpower": 11570,
             "spellpower": 3857,
             "intellect": 5259,
             "spirit": 5358
@@ -30561,7 +30561,7 @@
         "stats": {
             "intellect": 7500,
             "stamina": 4106,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -30585,7 +30585,7 @@
         "stats": {
             "intellect": 7500,
             "stamina": 4106,
-            "healingpower": 2333,
+            "healingpower": 7333,
             "spellpower": 2333
         }
     },
@@ -30788,7 +30788,7 @@
         "stats": {
             "intellect": 7500,
             "stamina": 4106,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -30812,7 +30812,7 @@
         "stats": {
             "intellect": 7500,
             "stamina": 4106,
-            "healingpower": 2333,
+            "healingpower": 7333,
             "spellpower": 2333
         }
     },
@@ -30858,7 +30858,7 @@
         "itemLevel": 43,
         "stats": {
             "spirit": 7150,
-            "healingpower": 4000,
+            "healingpower": 13000,
             "spellpower": 4000
         }
     },
@@ -30908,11 +30908,18 @@
         "itemSubClass": 1,
         "slot": "Waist",
         "itemLevel": 60,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "classRestriction": "Priest",
         "stats": {
             "spirit": 7266,
             "stamina": 4106,
-            "healingpower": 2341,
+            "healingpower": 7024,
             "spellpower": 2341
         }
     },
@@ -30933,11 +30940,18 @@
         "itemSubClass": 2,
         "slot": "Waist",
         "itemLevel": 60,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "classRestriction": "Druid",
         "stats": {
             "spirit": 7266,
             "stamina": 4106,
-            "healingpower": 2341,
+            "healingpower": 7024,
             "spellpower": 2341
         }
     },
@@ -30958,6 +30972,13 @@
         "itemSubClass": 3,
         "slot": "Waist",
         "itemLevel": 60,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "classRestriction": "Shaman",
         "stats": {
             "intellect": 7266,
@@ -31012,7 +31033,7 @@
         "stats": {
             "spirit": 7266,
             "stamina": 4106,
-            "healingpower": 2341,
+            "healingpower": 7024,
             "spellpower": 2341
         }
     },
@@ -31036,7 +31057,7 @@
         "classRestriction": "Paladin",
         "stats": {
             "stamina": 7266,
-            "healingpower": 2341,
+            "healingpower": 7024,
             "spellpower": 2341,
             "crit": 4242
         }
@@ -31096,6 +31117,13 @@
         "itemSubClass": 8,
         "slot": "Relics & Wands",
         "itemLevel": 65,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {}
     },
     {
@@ -31421,7 +31449,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -31447,7 +31475,7 @@
             "stamina": 7307,
             "intellect": 3846,
             "spirit": 2692,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -32490,7 +32518,7 @@
         "classRestriction": "Priest",
         "stats": {
             "stamina": 7692,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307,
             "intellect": 3461
         }
@@ -32516,7 +32544,7 @@
         "stats": {
             "stamina": 7647,
             "intellect": 2647,
-            "healingpower": 3235,
+            "healingpower": 9705,
             "spellpower": 3235,
             "spirit": 2058
         }
@@ -32543,7 +32571,7 @@
             "stamina": 7647,
             "intellect": 2647,
             "spirit": 1764,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -32594,7 +32622,7 @@
             "stamina": 7352,
             "intellect": 2941,
             "spirit": 2941,
-            "healingpower": 2058,
+            "healingpower": 5882,
             "spellpower": 2058
         }
     },
@@ -32670,7 +32698,7 @@
             "stamina": 7352,
             "intellect": 2941,
             "spirit": 2941,
-            "healingpower": 2058,
+            "healingpower": 5882,
             "spellpower": 2058
         }
     },
@@ -33576,7 +33604,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -33838,7 +33866,7 @@
             "stamina": 7647,
             "intellect": 2058,
             "mp5": 1176,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -33864,7 +33892,7 @@
             "stamina": 7352,
             "intellect": 2647,
             "mp5": 1176,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -33964,7 +33992,7 @@
             "stamina": 7222,
             "intellect": 3055,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -33989,7 +34017,7 @@
         "stats": {
             "stamina": 7407,
             "intellect": 4444,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -34014,7 +34042,7 @@
         "stats": {
             "stamina": 7777,
             "intellect": 3333,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -34040,7 +34068,7 @@
             "stamina": 7021,
             "intellect": 2765,
             "mp5": 980,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -34066,7 +34094,7 @@
             "stamina": 7234,
             "intellect": 3191,
             "mp5": 980,
-            "healingpower": 2127,
+            "healingpower": 6170,
             "spellpower": 2127
         }
     },
@@ -34219,7 +34247,7 @@
             "stamina": 7222,
             "intellect": 2777,
             "spirit": 3055,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -34245,7 +34273,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -34269,7 +34297,7 @@
         "classRestriction": "Shaman",
         "stats": {
             "stamina": 7407,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "intellect": 4444,
             "spellpower": 2222
         }
@@ -34295,7 +34323,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 2978,
-            "healingpower": 2127,
+            "healingpower": 6595,
             "spellpower": 2127,
             "crit": 2979
         }
@@ -34322,7 +34350,7 @@
             "stamina": 7872,
             "intellect": 2340,
             "spirit": 2127,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -34373,7 +34401,7 @@
             "stamina": 7647,
             "intellect": 2352,
             "spirit": 2222,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -34399,7 +34427,7 @@
             "stamina": 7352,
             "intellect": 3235,
             "crit": 2058,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -34424,7 +34452,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 2692,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923,
             "spirit": 2307
         }
@@ -34450,7 +34478,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -34476,7 +34504,7 @@
             "stamina": 7307,
             "intellect": 3076,
             "spirit": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -34501,7 +34529,7 @@
         "stats": {
             "stamina": 7692,
             "intellect": 3461,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307
         }
     },
@@ -34526,7 +34554,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -34552,7 +34580,7 @@
             "stamina": 7307,
             "intellect": 2692,
             "mp5": 1538,
-            "healingpower": 1538,
+            "healingpower": 5000,
             "spellpower": 1538
         }
     },
@@ -34578,7 +34606,7 @@
             "intellect": 3846,
             "stamina": 7307,
             "spirit": 3076,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -34705,7 +34733,7 @@
             "stamina": 7647,
             "intellect": 2647,
             "spirit": 1764,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -34731,7 +34759,7 @@
             "stamina": 7307,
             "intellect": 3846,
             "spirit": 2692,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -34757,7 +34785,7 @@
             "intellect": 3846,
             "stamina": 7307,
             "spirit": 3077,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -34782,7 +34810,7 @@
         "stats": {
             "stamina": 7647,
             "intellect": 2647,
-            "healingpower": 3235,
+            "healingpower": 9705,
             "spellpower": 3235,
             "spirit": 2058
         }
@@ -35059,7 +35087,7 @@
         "stats": {
             "intellect": 4444,
             "stamina": 7407,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -35085,7 +35113,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3333,
-            "healingpower": 1666,
+            "healingpower": 5000,
             "spellpower": 1666
         }
     },
@@ -35111,7 +35139,7 @@
             "stamina": 7222,
             "intellect": 3888,
             "spirit": 2222,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -35137,7 +35165,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 2765,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -35163,7 +35191,7 @@
             "stamina": 7234,
             "intellect": 2553,
             "spirit": 1702,
-            "healingpower": 3191,
+            "healingpower": 9361,
             "spellpower": 3191
         }
     },
@@ -35314,7 +35342,7 @@
             "stamina": 7234,
             "intellect": 2553,
             "spirit": 1702,
-            "healingpower": 3191,
+            "healingpower": 9361,
             "spellpower": 3191
         }
     },
@@ -35340,7 +35368,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 2765,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -35365,7 +35393,7 @@
         "stats": {
             "intellect": 4444,
             "stamina": 7407,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -35391,7 +35419,7 @@
             "stamina": 7222,
             "intellect": 3888,
             "spirit": 2222,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -35417,7 +35445,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3333,
-            "healingpower": 1666,
+            "healingpower": 5000,
             "spellpower": 1666
         }
     },
@@ -35443,7 +35471,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 2765,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -35467,7 +35495,7 @@
         "classRestriction": "Priest",
         "stats": {
             "intellect": 4444,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "stamina": 7407,
             "spellpower": 2222
         }
@@ -35493,7 +35521,7 @@
         "stats": {
             "stamina": 7777,
             "intellect": 3421,
-            "healingpower": 2500,
+            "healingpower": 7222,
             "spellpower": 2500
         }
     },
@@ -35519,7 +35547,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -35543,7 +35571,7 @@
         "classRestriction": "Priest",
         "stats": {
             "intellect": 4444,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "stamina": 7407,
             "spellpower": 2222
         }
@@ -35569,7 +35597,7 @@
         "stats": {
             "stamina": 7777,
             "intellect": 3421,
-            "healingpower": 2500,
+            "healingpower": 7222,
             "spellpower": 2500
         }
     },
@@ -35595,7 +35623,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -35621,7 +35649,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 2765,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -35645,7 +35673,7 @@
         "classRestriction": "Priest",
         "stats": {
             "stamina": 7368,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "intellect": 4736,
             "spellpower": 2105
         }
@@ -35670,7 +35698,7 @@
         "classRestriction": "Priest",
         "stats": {
             "stamina": 7692,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307,
             "intellect": 3461
         }
@@ -35697,7 +35725,7 @@
             "spirit": 3076,
             "intellect": 3076,
             "stamina": 7307,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307
         }
     },
@@ -35721,7 +35749,7 @@
         "classRestriction": "Priest",
         "stats": {
             "stamina": 7368,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "intellect": 4736,
             "spellpower": 2105
         }
@@ -36010,7 +36038,7 @@
             "stamina": 7222,
             "intellect": 2777,
             "spirit": 3055,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -36036,7 +36064,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -36060,7 +36088,7 @@
         "classRestriction": "Shaman",
         "stats": {
             "stamina": 7407,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "intellect": 4444,
             "spellpower": 2222
         }
@@ -36086,7 +36114,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 2978,
-            "healingpower": 2127,
+            "healingpower": 6595,
             "spellpower": 2127,
             "crit": 2979
         }
@@ -36113,7 +36141,7 @@
             "stamina": 7872,
             "intellect": 2340,
             "spirit": 2127,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -36164,7 +36192,7 @@
             "stamina": 7647,
             "intellect": 2352,
             "spirit": 2222,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -36189,7 +36217,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 3235,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058,
             "crit": 2058
         }
@@ -36215,7 +36243,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 2692,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923,
             "spirit": 2307
         }
@@ -36241,7 +36269,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -36267,7 +36295,7 @@
             "stamina": 7307,
             "intellect": 3076,
             "spirit": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -36318,7 +36346,7 @@
             "stamina": 7647,
             "intellect": 2058,
             "mp5": 1176,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -36344,7 +36372,7 @@
             "stamina": 7352,
             "intellect": 2647,
             "mp5": 1176,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -36369,7 +36397,7 @@
         "stats": {
             "stamina": 7407,
             "intellect": 4444,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -36395,7 +36423,7 @@
             "stamina": 7222,
             "intellect": 3055,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -36420,7 +36448,7 @@
         "stats": {
             "stamina": 7777,
             "intellect": 3333,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -36446,7 +36474,7 @@
             "stamina": 7021,
             "intellect": 2765,
             "mp5": 980,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -36472,7 +36500,7 @@
             "stamina": 7234,
             "intellect": 3191,
             "mp5": 980,
-            "healingpower": 2127,
+            "healingpower": 6170,
             "spellpower": 2127
         }
     },
@@ -36497,7 +36525,7 @@
         "stats": {
             "stamina": 7692,
             "intellect": 3461,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307
         }
     },
@@ -36522,7 +36550,7 @@
         "stats": {
             "stamina": 7368,
             "intellect": 4736,
-            "healingpower": 2105,
+            "healingpower": 5789,
             "spellpower": 2105
         }
     },
@@ -36548,7 +36576,7 @@
             "stamina": 7307,
             "intellect": 2692,
             "mp5": 1538,
-            "healingpower": 1538,
+            "healingpower": 5000,
             "spellpower": 1538
         }
     },
@@ -36661,7 +36689,7 @@
         "itemLevel": 57,
         "stats": {
             "intellect": 7368,
-            "healingpower": 3888,
+            "healingpower": 11578,
             "spellpower": 3888
         }
     },
@@ -36683,7 +36711,7 @@
         "itemLevel": 45,
         "stats": {
             "intellect": 8017,
-            "healingpower": 3165,
+            "healingpower": 9495,
             "spellpower": 3165
         }
     },
@@ -37089,7 +37117,7 @@
         "itemLevel": 46,
         "stats": {
             "stamina": 8181,
-            "healingpower": 3636,
+            "healingpower": 10000,
             "spellpower": 3636
         }
     },
@@ -37133,7 +37161,7 @@
         "itemLevel": 46,
         "stats": {
             "stamina": 8181,
-            "healingpower": 3636,
+            "healingpower": 10000,
             "spellpower": 3636
         }
     },
@@ -37319,7 +37347,7 @@
             "spirit": 3076,
             "intellect": 3076,
             "stamina": 7307,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307
         }
     },
@@ -37405,7 +37433,7 @@
         "itemLevel": 58,
         "stats": {
             "spirit": 8017,
-            "healingpower": 2109,
+            "healingpower": 6329,
             "spellpower": 2109
         }
     },
@@ -37427,7 +37455,7 @@
         "itemLevel": 58,
         "stats": {
             "stamina": 8400,
-            "healingpower": 2116,
+            "healingpower": 6349,
             "spellpower": 2116
         }
     },
@@ -37449,7 +37477,7 @@
         "itemLevel": 58,
         "stats": {
             "stamina": 4000,
-            "healingpower": 5699,
+            "healingpower": 17096,
             "spellpower": 5699
         }
     },
@@ -37535,7 +37563,7 @@
         "itemLevel": 58,
         "stats": {
             "stamina": 8400,
-            "healingpower": 2116,
+            "healingpower": 6349,
             "spellpower": 2116
         }
     },
@@ -37557,7 +37585,7 @@
         "itemLevel": 58,
         "stats": {
             "stamina": 4000,
-            "healingpower": 5699,
+            "healingpower": 17096,
             "spellpower": 5699
         }
     },
@@ -37756,7 +37784,7 @@
         "slot": "Back",
         "itemLevel": 61,
         "stats": {
-            "healingpower": 4000,
+            "healingpower": 11000,
             "spellpower": 4000,
             "stamina": 5000
         }
@@ -37801,7 +37829,7 @@
         "itemLevel": 61,
         "stats": {
             "spirit": 7000,
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333
         }
     },
@@ -37891,7 +37919,7 @@
         "slot": "Waist",
         "itemLevel": 56,
         "stats": {
-            "healingpower": 3888,
+            "healingpower": 12222,
             "spellpower": 3888,
             "spirit": 5263
         }
@@ -38004,7 +38032,7 @@
         "slot": "Finger",
         "itemLevel": 60,
         "stats": {
-            "healingpower": 4400,
+            "healingpower": 13200,
             "spirit": 5000,
             "stamina": 4000,
             "spellpower": 4400
@@ -38225,7 +38253,7 @@
         "slot": "Offhand",
         "itemLevel": 60,
         "stats": {
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333,
             "spirit": 8000
         }
@@ -38294,7 +38322,7 @@
         "itemLevel": 55,
         "stats": {
             "stamina": 6666,
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333,
             "mp5": 1666
         }
@@ -38487,7 +38515,7 @@
         "slot": "Hands",
         "itemLevel": 58,
         "stats": {
-            "healingpower": 2105,
+            "healingpower": 6842,
             "stamina": 8947,
             "spellpower": 2105
         }
@@ -38849,7 +38877,7 @@
         "itemLevel": 45,
         "stats": {
             "spirit": 8425,
-            "healingpower": 2857,
+            "healingpower": 7857,
             "spellpower": 2857
         }
     },
@@ -39073,7 +39101,7 @@
         "slot": "1H Weapon",
         "itemLevel": 65,
         "stats": {
-            "healingpower": 3715,
+            "healingpower": 11145,
             "spellpower": 3715,
             "spirit": 7601,
             "averageDamage": 0,
@@ -39193,7 +39221,7 @@
         "stats": {
             "stamina": 5777,
             "spirit": 5066,
-            "healingpower": 2824,
+            "healingpower": 8472,
             "spellpower": 2824
         }
     },
@@ -39217,7 +39245,7 @@
         "stats": {
             "stamina": 5777,
             "spirit": 5066,
-            "healingpower": 2824,
+            "healingpower": 8472,
             "spellpower": 2824
         }
     },
@@ -39241,7 +39269,7 @@
         "stats": {
             "stamina": 5777,
             "spirit": 5066,
-            "healingpower": 2824,
+            "healingpower": 8472,
             "spellpower": 2824
         }
     },
@@ -39264,7 +39292,7 @@
         "stats": {
             "stamina": 5777,
             "crit": 5066,
-            "healingpower": 2824,
+            "healingpower": 8472,
             "spellpower": 2824
         }
     },
@@ -41029,7 +41057,7 @@
         "itemLevel": 58,
         "stats": {
             "spirit": 8017,
-            "healingpower": 2109,
+            "healingpower": 6329,
             "spellpower": 2109
         }
     },
@@ -41751,7 +41779,7 @@
         "slot": "Finger",
         "itemLevel": 68,
         "stats": {
-            "healingpower": 4000,
+            "healingpower": 11999,
             "spirit": 5000,
             "stamina": 4545,
             "spellpower": 4000
@@ -41842,7 +41870,7 @@
         "slot": "Finger",
         "itemLevel": 63,
         "stats": {
-            "healingpower": 3667,
+            "healingpower": 11000,
             "spirit": 5000,
             "stamina": 5000,
             "spellpower": 3667
@@ -41912,7 +41940,7 @@
         "slot": "Finger",
         "itemLevel": 65,
         "stats": {
-            "healingpower": 4617,
+            "healingpower": 13851,
             "spirit": 5185,
             "stamina": 3703,
             "spellpower": 4617
@@ -42270,7 +42298,7 @@
             "spirit": 5263,
             "intellect": 3157,
             "stamina": 3684,
-            "healingpower": 3684,
+            "healingpower": 11579,
             "spellpower": 3684
         },
         "sources": [
@@ -42328,7 +42356,7 @@
         "slot": "Offhand",
         "itemLevel": 58,
         "stats": {
-            "healingpower": 1578,
+            "healingpower": 4736,
             "stamina": 3684,
             "spellpower": 1578
         },
@@ -42528,7 +42556,7 @@
         "stats": {
             "spirit": 7317,
             "intellect": 2439,
-            "healingpower": 2682,
+            "healingpower": 8048,
             "spellpower": 2682
         }
     },
@@ -42551,7 +42579,7 @@
         "itemLevel": 51,
         "stats": {
             "intellect": 4483,
-            "healingpower": 3103,
+            "healingpower": 8965,
             "stamina": 4483,
             "spellpower": 3103
         },
@@ -42767,7 +42795,7 @@
         "stats": {
             "spirit": 3333,
             "stamina": 2593,
-            "healingpower": 5555,
+            "healingpower": 16296,
             "spellpower": 5555
         }
     },
@@ -42953,7 +42981,7 @@
         "stats": {
             "spirit": 7143,
             "stamina": 2857,
-            "healingpower": 2571,
+            "healingpower": 7429,
             "spellpower": 2571
         },
         "sources": [
@@ -42985,7 +43013,7 @@
             "stamina": 5385,
             "intellect": 3846,
             "mp5": 1538,
-            "healingpower": 2692,
+            "healingpower": 8461,
             "spellpower": 2692
         },
         "sources": [
@@ -43071,7 +43099,7 @@
         "stats": {
             "intellect": 5200,
             "spirit": 5200,
-            "healingpower": 3600,
+            "healingpower": 10400,
             "spellpower": 3600
         },
         "sources": [
@@ -43134,7 +43162,7 @@
         "stats": {
             "spirit": 6944,
             "intellect": 2222,
-            "healingpower": 3611,
+            "healingpower": 11111,
             "spellpower": 3611
         },
         "sources": [
@@ -43222,7 +43250,7 @@
         "stats": {
             "stamina": 3636,
             "intellect": 3030,
-            "healingpower": 1515,
+            "healingpower": 4545,
             "mp5": 3030,
             "spellpower": 1515
         },
@@ -45405,7 +45433,7 @@
         "itemLevel": 44,
         "stats": {
             "intellect": 8571,
-            "healingpower": 2619,
+            "healingpower": 7857,
             "spellpower": 2619
         }
     },
@@ -45540,7 +45568,7 @@
         "itemLevel": 50,
         "stats": {
             "stamina": 6250,
-            "healingpower": 5000,
+            "healingpower": 15000,
             "spellpower": 5000
         }
     },
@@ -47310,7 +47338,7 @@
         "itemLevel": 52,
         "stats": {
             "spirit": 9166,
-            "healingpower": 1666,
+            "healingpower": 5833,
             "spellpower": 1666
         }
     },
@@ -47335,7 +47363,7 @@
             "spirit": 5806,
             "intellect": 5806,
             "stamina": 2903,
-            "healingpower": 967,
+            "healingpower": 2903,
             "spellpower": 967
         },
         "sources": [
@@ -47426,7 +47454,7 @@
         "slot": "Legs",
         "itemLevel": 55,
         "stats": {
-            "healingpower": 1935,
+            "healingpower": 5806,
             "spirit": 8387,
             "stamina": 2258,
             "spellpower": 1935
@@ -47457,7 +47485,7 @@
         "slot": "Offhand",
         "itemLevel": 44,
         "stats": {
-            "healingpower": 4285,
+            "healingpower": 12857,
             "spellpower": 4285,
             "intellect": 7142
         },
@@ -47765,7 +47793,7 @@
             "spirit": 5806,
             "stamina": 2581,
             "intellect": 2258,
-            "healingpower": 3870,
+            "healingpower": 11935,
             "spellpower": 3870
         },
         "sources": [
@@ -47837,7 +47865,7 @@
         "slot": "Offhand",
         "itemLevel": 55,
         "stats": {
-            "healingpower": 4889,
+            "healingpower": 14666,
             "spirit": 6666,
             "spellpower": 4889
         }
@@ -47862,7 +47890,7 @@
         "stats": {
             "spirit": 6666,
             "stamina": 4705,
-            "healingpower": 3529,
+            "healingpower": 8823,
             "spellpower": 3529
         },
         "sources": [
@@ -48160,7 +48188,7 @@
         "slot": "Shoulder",
         "itemLevel": 65,
         "stats": {
-            "healingpower": 3333,
+            "healingpower": 10277,
             "spellpower": 3333,
             "stamina": 6666,
             "crit": 3889
@@ -48325,7 +48353,7 @@
         "slot": "Shoulder",
         "itemLevel": 65,
         "stats": {
-            "healingpower": 3333,
+            "healingpower": 10277,
             "spellpower": 3333,
             "stamina": 6666,
             "crit": 3888
@@ -48348,8 +48376,15 @@
         "itemSubClass": 1,
         "slot": "Back",
         "itemLevel": 65,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {
-            "healingpower": 4888,
+            "healingpower": 14665,
             "spellpower": 4888,
             "mp5": 1904,
             "stamina": 3809
@@ -48858,7 +48893,7 @@
             "stamina": 4667,
             "intellect": 4667,
             "spirit": 4667,
-            "healingpower": 3333,
+            "healingpower": 10333,
             "spellpower": 3333
         }
     },
@@ -48903,7 +48938,7 @@
         "slot": "Legs",
         "itemLevel": 44,
         "stats": {
-            "healingpower": 3600,
+            "healingpower": 10526,
             "spellpower": 3600,
             "spirit": 5263
         }
@@ -49005,7 +49040,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 3846,
-            "healingpower": 2692,
+            "healingpower": 8461,
             "spellpower": 2692
         }
     },
@@ -49031,7 +49066,7 @@
             "stamina": 7222,
             "intellect": 3333,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -49056,7 +49091,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 3829,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340,
             "crit": 1489
         }
@@ -49083,7 +49118,7 @@
             "stamina": 7222,
             "intellect": 3055,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -49134,7 +49169,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 4117,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -49160,7 +49195,7 @@
             "stamina": 7307,
             "intellect": 3333,
             "spirit": 2307,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -49185,7 +49220,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 3235,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058,
             "crit": 2058
         }
@@ -49211,7 +49246,7 @@
         "stats": {
             "stamina": 6538,
             "intellect": 3704,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -49237,7 +49272,7 @@
             "stamina": 7222,
             "intellect": 3611,
             "spirit": 2500,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49262,7 +49297,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 2978,
-            "healingpower": 2127,
+            "healingpower": 6595,
             "spellpower": 2127,
             "crit": 2979
         }
@@ -49288,7 +49323,7 @@
         "stats": {
             "stamina": 5833,
             "intellect": 3888,
-            "healingpower": 2777,
+            "healingpower": 8611,
             "spellpower": 2777
         }
     },
@@ -49467,7 +49502,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 2941,
-            "healingpower": 2647,
+            "healingpower": 7647,
             "spellpower": 2647,
             "spirit": 1764
         }
@@ -49493,7 +49528,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 4117,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -49518,7 +49553,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 3846,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923,
             "spirit": 3846
         }
@@ -49545,7 +49580,7 @@
             "stamina": 7234,
             "intellect": 3617,
             "spirit": 1702,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -49571,7 +49606,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 1914,
-            "healingpower": 2765,
+            "healingpower": 8510,
             "spellpower": 2765
         }
     },
@@ -49597,7 +49632,7 @@
             "stamina": 7222,
             "intellect": 2777,
             "spirit": 2777,
-            "healingpower": 2500,
+            "healingpower": 7222,
             "spellpower": 2500
         }
     },
@@ -49623,7 +49658,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49649,7 +49684,7 @@
             "intellect": 3333,
             "stamina": 7222,
             "spirit": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49675,7 +49710,7 @@
             "stamina": 7234,
             "intellect": 2978,
             "spirit": 1914,
-            "healingpower": 2765,
+            "healingpower": 8510,
             "spellpower": 2765
         }
     },
@@ -49701,7 +49736,7 @@
             "stamina": 7222,
             "intellect": 2777,
             "spirit": 2777,
-            "healingpower": 2500,
+            "healingpower": 7222,
             "spellpower": 2500
         }
     },
@@ -49727,7 +49762,7 @@
             "stamina": 7234,
             "intellect": 3617,
             "spirit": 1702,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -49753,7 +49788,7 @@
             "stamina": 7222,
             "intellect": 3888,
             "spirit": 2222,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49779,7 +49814,7 @@
             "stamina": 7872,
             "spirit": 1063,
             "intellect": 2978,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -49805,7 +49840,7 @@
             "stamina": 7777,
             "spirit": 1944,
             "intellect": 2777,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49907,7 +49942,7 @@
             "stamina": 7222,
             "intellect": 3888,
             "spirit": 2222,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -49933,7 +49968,7 @@
             "stamina": 7872,
             "spirit": 1063,
             "intellect": 2978,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340
         }
     },
@@ -49959,7 +49994,7 @@
             "stamina": 7777,
             "spirit": 1944,
             "intellect": 2777,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -50136,7 +50171,7 @@
             "stamina": 7307,
             "intellect": 4615,
             "spirit": 1538,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -50162,7 +50197,7 @@
             "stamina": 7692,
             "spirit": 1538,
             "intellect": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -50188,7 +50223,7 @@
             "stamina": 7647,
             "spirit": 1176,
             "intellect": 3529,
-            "healingpower": 2058,
+            "healingpower": 5882,
             "spellpower": 2058
         }
     },
@@ -50238,7 +50273,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 3846,
-            "healingpower": 2692,
+            "healingpower": 8461,
             "spellpower": 2692
         }
     },
@@ -50264,7 +50299,7 @@
             "stamina": 7307,
             "intellect": 3333,
             "spirit": 2307,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -50289,7 +50324,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 3235,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058,
             "crit": 2058
         }
@@ -50315,7 +50350,7 @@
         "stats": {
             "stamina": 6538,
             "intellect": 3704,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -50341,7 +50376,7 @@
             "stamina": 7222,
             "intellect": 3611,
             "spirit": 2500,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "spellpower": 1944
         }
     },
@@ -50366,7 +50401,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 2978,
-            "healingpower": 2127,
+            "healingpower": 6595,
             "spellpower": 2127,
             "crit": 2979
         }
@@ -50392,7 +50427,7 @@
         "stats": {
             "stamina": 5833,
             "intellect": 3888,
-            "healingpower": 2777,
+            "healingpower": 8611,
             "spellpower": 2777
         }
     },
@@ -50495,7 +50530,7 @@
             "stamina": 7222,
             "intellect": 3333,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         }
     },
@@ -50520,7 +50555,7 @@
         "stats": {
             "stamina": 7234,
             "intellect": 3829,
-            "healingpower": 2340,
+            "healingpower": 7021,
             "spellpower": 2340,
             "crit": 1489
         }
@@ -50547,7 +50582,7 @@
             "stamina": 7222,
             "intellect": 3055,
             "mp5": 1111,
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spellpower": 2222
         }
     },
@@ -50573,7 +50608,7 @@
             "stamina": 7307,
             "intellect": 1538,
             "mp5": 1538,
-            "healingpower": 2307,
+            "healingpower": 6923,
             "spellpower": 2307
         }
     },
@@ -50598,7 +50633,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 4117,
-            "healingpower": 2058,
+            "healingpower": 6470,
             "spellpower": 2058
         }
     },
@@ -51252,7 +51287,7 @@
             "stamina": 4667,
             "intellect": 4667,
             "spirit": 4667,
-            "healingpower": 3333,
+            "healingpower": 10333,
             "spellpower": 3333
         }
     },
@@ -51327,7 +51362,7 @@
             "stamina": 7307,
             "intellect": 3076,
             "spirit": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -51377,7 +51412,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 4117,
-            "healingpower": 2352,
+            "healingpower": 7058,
             "spellpower": 2352
         }
     },
@@ -51454,7 +51489,7 @@
             "stamina": 7307,
             "intellect": 3076,
             "spirit": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -51505,7 +51540,7 @@
             "stamina": 7692,
             "spirit": 1538,
             "intellect": 3076,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923
         }
     },
@@ -51556,7 +51591,7 @@
         "stats": {
             "stamina": 7352,
             "intellect": 2941,
-            "healingpower": 2647,
+            "healingpower": 7647,
             "spellpower": 2647,
             "spirit": 1764
         }
@@ -51608,7 +51643,7 @@
             "stamina": 7647,
             "spirit": 1176,
             "intellect": 3529,
-            "healingpower": 2058,
+            "healingpower": 5882,
             "spellpower": 2058
         }
     },
@@ -51633,7 +51668,7 @@
         "stats": {
             "stamina": 7307,
             "intellect": 3846,
-            "healingpower": 1923,
+            "healingpower": 5769,
             "spellpower": 1923,
             "spirit": 3846
         }
@@ -51660,7 +51695,7 @@
             "stamina": 7307,
             "intellect": 4615,
             "spirit": 1538,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         }
     },
@@ -52391,7 +52426,7 @@
             "spirit": 2778,
             "stamina": 5556,
             "intellect": 5556,
-            "healingpower": 2222,
+            "healingpower": 6111,
             "spellpower": 2222
         },
         "sources": [
@@ -54510,7 +54545,7 @@
         "stats": {
             "intellect": 5833,
             "spirit": 5417,
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333
         }
     },
@@ -54534,7 +54569,7 @@
         "stats": {
             "intellect": 5500,
             "spirit": 5000,
-            "healingpower": 3500,
+            "healingpower": 11000,
             "spellpower": 3500
         },
         "sources": [
@@ -55365,7 +55400,7 @@
             "intellect": 6667,
             "spirit": 4167,
             "stamina": 3611,
-            "healingpower": 1944,
+            "healingpower": 5555,
             "spellpower": 1944
         },
         "sources": [
@@ -55397,7 +55432,7 @@
             "spirit": 6800,
             "intellect": 4000,
             "stamina": 3600,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -55429,7 +55464,7 @@
             "spirit": 6571,
             "intellect": 4286,
             "stamina": 3429,
-            "healingpower": 2285,
+            "healingpower": 6857,
             "spellpower": 2285
         },
         "sources": [
@@ -55461,7 +55496,7 @@
             "intellect": 8077,
             "spirit": 3462,
             "stamina": 1538,
-            "healingpower": 1538,
+            "healingpower": 4230,
             "spellpower": 1538
         },
         "sources": [
@@ -55618,7 +55653,7 @@
             "spirit": 6800,
             "stamina": 4000,
             "intellect": 3600,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -55650,7 +55685,7 @@
             "intellect": 6923,
             "stamina": 3462,
             "spirit": 3077,
-            "healingpower": 2692,
+            "healingpower": 7692,
             "spellpower": 2692
         },
         "sources": [
@@ -56747,7 +56782,7 @@
         "stats": {
             "intellect": 4090,
             "spirit": 4545,
-            "healingpower": 2727,
+            "healingpower": 8181,
             "spellpower": 2727
         },
         "sources": [
@@ -56861,7 +56896,7 @@
         "stats": {
             "intellect": 4000,
             "stamina": 3200,
-            "healingpower": 5600,
+            "healingpower": 16800,
             "spellpower": 5600
         }
     },
@@ -57107,7 +57142,7 @@
         "stats": {
             "intellect": 4000,
             "mp5": 3200,
-            "healingpower": 2400,
+            "healingpower": 7200,
             "spellpower": 2400
         }
     },
@@ -57437,7 +57472,7 @@
             "stamina": 4231,
             "intellect": 4615,
             "spirit": 4615,
-            "healingpower": 2692,
+            "healingpower": 7692,
             "spellpower": 2692
         },
         "sources": [
@@ -57500,7 +57535,7 @@
             "spirit": 3243,
             "stamina": 3784,
             "intellect": 5135,
-            "healingpower": 3513,
+            "healingpower": 10811,
             "spellpower": 3513
         }
     },
@@ -58566,7 +58601,7 @@
         "itemLevel": 42,
         "stats": {
             "stamina": 7000,
-            "healingpower": 4615,
+            "healingpower": 13846,
             "spellpower": 4615
         },
         "sources": [
@@ -58597,7 +58632,7 @@
         "stats": {
             "spirit": 6785,
             "intellect": 3571,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         },
         "sources": [
@@ -58656,7 +58691,7 @@
         "stats": {
             "intellect": 7083,
             "spirit": 3750,
-            "healingpower": 3333,
+            "healingpower": 9166,
             "spellpower": 3333
         },
         "sources": [
@@ -58745,7 +58780,7 @@
             "spirit": 5000,
             "stamina": 3913,
             "intellect": 3478,
-            "healingpower": 2916,
+            "healingpower": 8333,
             "spellpower": 2916
         },
         "sources": [
@@ -59630,7 +59665,7 @@
         "stats": {
             "intellect": 5714,
             "stamina": 3571,
-            "healingpower": 4285,
+            "healingpower": 12857,
             "spellpower": 4285
         },
         "sources": [
@@ -59725,7 +59760,7 @@
         "stats": {
             "spirit": 10416,
             "stamina": -6250,
-            "healingpower": 3333,
+            "healingpower": 9166,
             "spellpower": 3333
         },
         "sources": [
@@ -60427,7 +60462,7 @@
         "stats": {
             "stamina": 3529,
             "intellect": 4412,
-            "healingpower": 3235,
+            "healingpower": 9706,
             "spellpower": 3235
         },
         "sources": [
@@ -60619,7 +60654,7 @@
             "spirit": 4444,
             "intellect": 4444,
             "stamina": 3704,
-            "healingpower": 2962,
+            "healingpower": 8888,
             "spellpower": 2962
         },
         "sources": [
@@ -60817,7 +60852,7 @@
             "spirit": 6060,
             "stamina": 3333,
             "intellect": 3939,
-            "healingpower": 2121,
+            "healingpower": 6060,
             "spellpower": 2121,
             "mp5": 606
         }
@@ -60844,7 +60879,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2500,
+            "healingpower": 7857,
             "spellpower": 2500
         }
     },
@@ -60870,7 +60905,7 @@
             "stamina": 4054,
             "intellect": 4324,
             "spirit": 4865,
-            "healingpower": 2702,
+            "healingpower": 8378,
             "spellpower": 2702
         }
     },
@@ -61104,7 +61139,7 @@
             "intellect": 3636,
             "spirit": 3409,
             "stamina": 3636,
-            "healingpower": 2727,
+            "healingpower": 8409,
             "spellpower": 2727,
             "crit": 3181
         }
@@ -61131,7 +61166,7 @@
             "stamina": 4054,
             "intellect": 4286,
             "spirit": 4864,
-            "healingpower": 2702,
+            "healingpower": 8378,
             "spellpower": 2702
         }
     },
@@ -61157,7 +61192,7 @@
             "intellect": 4642,
             "spirit": 4286,
             "stamina": 4286,
-            "healingpower": 2500,
+            "healingpower": 7857,
             "spellpower": 2500
         }
     },
@@ -61183,7 +61218,7 @@
             "spirit": 6060,
             "intellect": 3939,
             "stamina": 3409,
-            "healingpower": 2121,
+            "healingpower": 6060,
             "spellpower": 2121,
             "mp5": 606
         }
@@ -61314,7 +61349,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2500,
+            "healingpower": 7857,
             "spellpower": 2500
         }
     },
@@ -61340,7 +61375,7 @@
             "stamina": 4054,
             "intellect": 4324,
             "spirit": 4864,
-            "healingpower": 2702,
+            "healingpower": 8378,
             "spellpower": 2702
         }
     },
@@ -61366,7 +61401,7 @@
             "stamina": 3333,
             "intellect": 3939,
             "spirit": 6060,
-            "healingpower": 2121,
+            "healingpower": 6060,
             "spellpower": 2121,
             "mp5": 606
         }
@@ -61472,7 +61507,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2500,
+            "healingpower": 7857,
             "spellpower": 2500
         }
     },
@@ -61498,7 +61533,7 @@
             "stamina": 4054,
             "intellect": 4324,
             "spirit": 4864,
-            "healingpower": 2702,
+            "healingpower": 8378,
             "spellpower": 2702
         }
     },
@@ -61524,7 +61559,7 @@
             "stamina": 3333,
             "intellect": 3939,
             "spirit": 6060,
-            "healingpower": 2121,
+            "healingpower": 6060,
             "spellpower": 2121,
             "mp5": 606
         }
@@ -61573,6 +61608,13 @@
             "type": "trinket",
             "name": "Weakness Analyzer"
         },
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {
             "spellpower": 6428,
             "healingpower": 6428
@@ -61599,8 +61641,15 @@
             "type": "trinket",
             "name": "Serenity Field"
         },
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -61646,7 +61695,7 @@
         "itemLevel": 58,
         "stats": {
             "stamina": 5259,
-            "healingpower": 3857,
+            "healingpower": 11570,
             "spirit": 5258,
             "spellpower": 3857
         }
@@ -61728,7 +61777,7 @@
         "slot": "Hands",
         "itemLevel": 55,
         "stats": {
-            "healingpower": 4167,
+            "healingpower": 12083,
             "spellpower": 4167,
             "intellect": 4167,
             "stamina": 3750,
@@ -61952,7 +62001,7 @@
         "slot": "Waist",
         "itemLevel": 45,
         "stats": {
-            "healingpower": 4211,
+            "healingpower": 11579,
             "spellpower": 4211,
             "intellect": 4211,
             "stamina": 4211,
@@ -62706,8 +62755,15 @@
         "itemSubClass": 0,
         "slot": "Finger",
         "itemLevel": 65,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {
-            "healingpower": 4888,
+            "healingpower": 14665,
             "spellpower": 4888,
             "stamina": 4761,
             "spirit": 3809
@@ -63269,7 +63325,7 @@
         "stats": {
             "stamina": 4242,
             "intellect": 3055,
-            "healingpower": 1944,
+            "healingpower": 6111,
             "crit": 4242,
             "spellpower": 1944
         }
@@ -63523,7 +63579,7 @@
             "stamina": 4444,
             "intellect": 3333,
             "spirit": 3888,
-            "healingpower": 3333,
+            "healingpower": 9722,
             "spellpower": 3333
         }
     },
@@ -63661,7 +63717,7 @@
             "stamina": 4523,
             "intellect": 4340,
             "spirit": 3700,
-            "healingpower": 2500,
+            "healingpower": 7222,
             "spellpower": 2500
         }
     },
@@ -64862,6 +64918,13 @@
         "itemSubClass": 1,
         "slot": "Waist",
         "itemLevel": 60,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "classRestriction": "Mage",
         "stats": {
             "intellect": 7266,
@@ -65017,6 +65080,13 @@
         "itemSubClass": 1,
         "slot": "Back",
         "itemLevel": 65,
+        "sources": [
+            {
+                "sourceType": "vendor",
+                "sourceName": "Pix Xizzix",
+                "sourceLabel": "Pix Xizzix"
+            }
+        ],
         "stats": {
             "spellpower": 7619,
             "healingpower": 7619,
@@ -65351,7 +65421,7 @@
         "itemLevel": 47,
         "stats": {
             "intellect": 6857,
-            "healingpower": 3142,
+            "healingpower": 9429,
             "spellpower": 3142
         }
     },
@@ -65570,7 +65640,7 @@
         "stats": {
             "intellect": 7200,
             "spirit": 4000,
-            "healingpower": 2400,
+            "healingpower": 7040,
             "spellpower": 2400
         }
     },
@@ -69137,7 +69207,7 @@
         "itemLevel": 42,
         "stats": {
             "spirit": 7692,
-            "healingpower": 3846,
+            "healingpower": 10000,
             "spellpower": 3846
         },
         "sources": [
@@ -69252,7 +69322,7 @@
             "stamina": 3704,
             "spirit": 5185,
             "intellect": 1852,
-            "healingpower": 3703,
+            "healingpower": 10740,
             "spellpower": 3703
         },
         "sources": [
@@ -69509,7 +69579,7 @@
         "stats": {
             "stamina": 3704,
             "spirit": 5925,
-            "healingpower": 4074,
+            "healingpower": 12222,
             "spellpower": 4074
         },
         "sources": [
@@ -69716,7 +69786,7 @@
         "slot": "Head",
         "itemLevel": 49,
         "stats": {
-            "healingpower": 3571,
+            "healingpower": 10357,
             "spirit": 7857,
             "spellpower": 3571
         },
@@ -73893,7 +73963,7 @@
             "intellect": 3478,
             "spirit": 5652,
             "stamina": 3478,
-            "healingpower": 2608,
+            "healingpower": 7826,
             "spellpower": 2608
         },
         "sources": [
@@ -74033,7 +74103,7 @@
         "itemLevel": 51,
         "stats": {
             "intellect": 8621,
-            "healingpower": 2068,
+            "healingpower": 6206,
             "spellpower": 2068
         }
     },
@@ -74057,7 +74127,7 @@
         "stats": {
             "spirit": 8125,
             "intellect": 2500,
-            "healingpower": 1875,
+            "healingpower": 5625,
             "spellpower": 1875
         }
     },
@@ -74160,7 +74230,7 @@
         "slot": "Head",
         "itemLevel": 54,
         "stats": {
-            "healingpower": 1290,
+            "healingpower": 4193,
             "intellect": 5484,
             "spirit": 5806,
             "stamina": 2903,
@@ -74252,7 +74322,7 @@
             "spirit": 6250,
             "intellect": 3600,
             "stamina": 1200,
-            "healingpower": 2916,
+            "healingpower": 8333,
             "spellpower": 2916
         },
         "sources": [
@@ -74370,7 +74440,7 @@
         "slot": "Neck",
         "itemLevel": 41,
         "stats": {
-            "healingpower": 5384,
+            "healingpower": 15384,
             "intellect": 6153,
             "spellpower": 5384
         },
@@ -74842,7 +74912,7 @@
         "itemLevel": 55,
         "stats": {
             "spirit": 8333,
-            "healingpower": 1666,
+            "healingpower": 5416,
             "stamina": 2500,
             "spellpower": 1666
         },
@@ -74923,7 +74993,7 @@
         "slot": "Neck",
         "itemLevel": 56,
         "stats": {
-            "healingpower": 2222,
+            "healingpower": 7222,
             "spirit": 8333,
             "spellpower": 2222
         },
@@ -74955,7 +75025,7 @@
         "stats": {
             "spirit": 3125,
             "intellect": 8438,
-            "healingpower": 1250,
+            "healingpower": 3437,
             "spellpower": 1250
         },
         "sources": [
@@ -75076,7 +75146,7 @@
         "stats": {
             "stamina": 2353,
             "spirit": 8824,
-            "healingpower": 1764,
+            "healingpower": 5294,
             "spellpower": 1764
         },
         "sources": [
@@ -75217,7 +75287,7 @@
             "name": "Uther's Strength"
         },
         "stats": {
-            "healingpower": 2727,
+            "healingpower": 8181,
             "spellpower": 2727
         }
     },
@@ -75409,7 +75479,7 @@
             "stamina": 6087,
             "intellect": 5652,
             "mp5": 1304,
-            "healingpower": 1739,
+            "healingpower": 4782,
             "spellpower": 1739
         },
         "sources": [
@@ -75783,7 +75853,7 @@
         "stats": {
             "intellect": 6666,
             "spirit": 2917,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         },
         "sources": [
@@ -76105,7 +76175,7 @@
             "name": "Second Wind"
         },
         "stats": {
-            "healingpower": 2000,
+            "healingpower": 6000,
             "spellpower": 2000
         },
         "sources": [
@@ -77573,7 +77643,7 @@
         "itemLevel": 58,
         "stats": {
             "spirit": 5000,
-            "healingpower": 3684,
+            "healingpower": 11578,
             "spellpower": 3684,
             "crit": 5000
         },
@@ -77749,7 +77819,7 @@
         "itemLevel": 53,
         "stats": {
             "intellect": 8261,
-            "healingpower": 2608,
+            "healingpower": 7826,
             "spellpower": 2608
         },
         "sources": [
@@ -77807,7 +77877,7 @@
         "slot": "Offhand",
         "itemLevel": 47,
         "stats": {
-            "healingpower": 4666,
+            "healingpower": 13333,
             "intellect": 4666,
             "stamina": 5333,
             "spellpower": 4666
@@ -78017,7 +78087,7 @@
         "itemLevel": 54,
         "stats": {
             "intellect": 8824,
-            "healingpower": 2352,
+            "healingpower": 6470,
             "spellpower": 2352
         },
         "sources": [
@@ -78049,7 +78119,7 @@
             "spirit": 3333,
             "intellect": 4167,
             "stamina": 5000,
-            "healingpower": 2916,
+            "healingpower": 9167,
             "spellpower": 2916
         },
         "sources": [
@@ -78139,7 +78209,7 @@
         "stats": {
             "intellect": 5200,
             "spirit": 4800,
-            "healingpower": 4000,
+            "healingpower": 12400,
             "spellpower": 4000
         },
         "sources": [
@@ -78435,7 +78505,7 @@
         "stats": {
             "stamina": 3684,
             "spirit": 7894,
-            "healingpower": 1578,
+            "healingpower": 4736,
             "spellpower": 1578
         },
         "sources": [
@@ -78522,7 +78592,7 @@
         "itemLevel": 59,
         "stats": {
             "intellect": 7368,
-            "healingpower": 3157,
+            "healingpower": 9473,
             "spellpower": 3157
         },
         "sources": [
@@ -79702,7 +79772,7 @@
         "stats": {
             "intellect": 5500,
             "mp5": 1500,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500,
             "stamina": 3500
         },
@@ -79872,7 +79942,7 @@
         "itemLevel": 60,
         "stats": {
             "mp5": 3157,
-            "healingpower": 4210,
+            "healingpower": 12631,
             "spellpower": 4210
         },
         "sources": [
@@ -79995,7 +80065,7 @@
             "spirit": 4231,
             "intellect": 4615,
             "stamina": 4231,
-            "healingpower": 2692,
+            "healingpower": 7692,
             "spellpower": 2692
         },
         "sources": [
@@ -80114,7 +80184,7 @@
         "stats": {
             "spirit": 7000,
             "intellect": 4500,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         },
         "sources": [
@@ -80232,7 +80302,7 @@
         "itemLevel": 61,
         "stats": {
             "intellect": 7407,
-            "healingpower": 1142,
+            "healingpower": 3714,
             "spellpower": 1142,
             "mp5": 2222
         },
@@ -80543,7 +80613,7 @@
         "slot": "Offhand",
         "itemLevel": 61,
         "stats": {
-            "healingpower": 4000,
+            "healingpower": 11000,
             "spellpower": 4000,
             "spirit": 3500
         },
@@ -81224,7 +81294,7 @@
             "spirit": 4000,
             "stamina": 3600,
             "intellect": 6800,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -81368,7 +81438,7 @@
         "itemLevel": 62,
         "stats": {
             "intellect": 4444,
-            "healingpower": 2222,
+            "healingpower": 6666,
             "spellpower": 2222
         },
         "sources": [
@@ -81716,7 +81786,7 @@
         "slot": "Feet",
         "itemLevel": 62,
         "stats": {
-            "healingpower": 4615,
+            "healingpower": 14230,
             "spellpower": 4615,
             "mp5": 1923
         },
@@ -81777,7 +81847,7 @@
         "itemLevel": 60,
         "stats": {
             "spirit": 7895,
-            "healingpower": 3684,
+            "healingpower": 10526,
             "spellpower": 3684
         },
         "sources": [
@@ -81808,7 +81878,7 @@
         "stats": {
             "spirit": 5000,
             "stamina": 5000,
-            "healingpower": 3500,
+            "healingpower": 11000,
             "spellpower": 3500
         },
         "sources": [
@@ -82018,7 +82088,7 @@
         "stats": {
             "intellect": 3500,
             "stamina": 3000,
-            "healingpower": 5000,
+            "healingpower": 14500,
             "spellpower": 5000,
             "mp5": 1500
         },
@@ -82138,7 +82208,7 @@
             "intellect": 4166,
             "spirit": 5556,
             "stamina": 2222,
-            "healingpower": 1388,
+            "healingpower": 4166,
             "spellpower": 1388
         },
         "sources": [
@@ -83655,7 +83725,7 @@
         "slot": "Shield",
         "itemLevel": 62,
         "stats": {
-            "healingpower": 2500,
+            "healingpower": 7500,
             "intellect": 6000,
             "stamina": 3500,
             "spellpower": 2500
@@ -83825,7 +83895,7 @@
         "stats": {
             "spirit": 4815,
             "stamina": 5555,
-            "healingpower": 3333,
+            "healingpower": 9629,
             "spellpower": 3333
         },
         "sources": [
@@ -83898,7 +83968,7 @@
         "stats": {
             "spirit": 3516,
             "stamina": 4118,
-            "healingpower": 5294,
+            "healingpower": 15588,
             "spellpower": 5294
         }
     },
@@ -90049,7 +90119,7 @@
         "itemLevel": 59,
         "stats": {
             "stamina": 8846,
-            "healingpower": 2058,
+            "healingpower": 5882,
             "spellpower": 2058
         },
         "sources": [
@@ -90139,7 +90209,7 @@
         "itemLevel": 59,
         "stats": {
             "spirit": 7600,
-            "healingpower": 3684,
+            "healingpower": 10400,
             "spellpower": 3684,
             "mp5": 800
         },
@@ -90285,7 +90355,7 @@
         "stats": {
             "intellect": 3000,
             "stamina": 2500,
-            "healingpower": 6000,
+            "healingpower": 18500,
             "spellpower": 6000
         }
     },
@@ -90531,7 +90601,7 @@
             "spirit": 6800,
             "intellect": 4000,
             "stamina": 3200,
-            "healingpower": 2000,
+            "healingpower": 6000,
             "spellpower": 2000
         },
         "sources": [
@@ -90563,7 +90633,7 @@
             "intellect": 6667,
             "spirit": 4167,
             "stamina": 3611,
-            "healingpower": 1944,
+            "healingpower": 5555,
             "spellpower": 1944
         },
         "sources": [
@@ -90595,7 +90665,7 @@
             "intellect": 8000,
             "spirit": 3600,
             "stamina": 1600,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -90627,7 +90697,7 @@
             "intellect": 4444,
             "spirit": 5556,
             "stamina": 3889,
-            "healingpower": 2222,
+            "healingpower": 6111,
             "spellpower": 2222
         },
         "sources": [
@@ -90786,7 +90856,7 @@
             "intellect": 5556,
             "spirit": 5556,
             "stamina": 3611,
-            "healingpower": 1111,
+            "healingpower": 3055,
             "spellpower": 1111
         },
         "sources": [
@@ -90818,7 +90888,7 @@
             "intellect": 6800,
             "spirit": 4000,
             "stamina": 3600,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -90849,7 +90919,7 @@
         "stats": {
             "spirit": 8400,
             "intellect": 3600,
-            "healingpower": 1600,
+            "healingpower": 4400,
             "spellpower": 1600
         },
         "sources": [
@@ -91057,7 +91127,7 @@
         "stats": {
             "stamina": 3333,
             "spirit": 6153,
-            "healingpower": 4615,
+            "healingpower": 13846,
             "spellpower": 4615
         },
         "sources": [
@@ -91117,7 +91187,7 @@
         "stats": {
             "intellect": 5294,
             "stamina": 5882,
-            "healingpower": 2941,
+            "healingpower": 8823,
             "spellpower": 2941
         },
         "sources": [
@@ -91265,7 +91335,7 @@
         "itemLevel": 53,
         "stats": {
             "intellect": 5882,
-            "healingpower": 2941,
+            "healingpower": 7647,
             "mp5": 2352,
             "spellpower": 2941
         },
@@ -91908,7 +91978,7 @@
         "slot": "Finger",
         "itemLevel": 62,
         "stats": {
-            "healingpower": 3500,
+            "healingpower": 11000,
             "stamina": 5000,
             "spirit": 4000,
             "spellpower": 3500
@@ -92032,7 +92102,7 @@
             "intellect": 3500,
             "mp5": 2000,
             "stamina": 5000,
-            "healingpower": 3000,
+            "healingpower": 9000,
             "spellpower": 3000
         },
         "sources": [
@@ -92185,7 +92255,7 @@
         "itemLevel": 58,
         "stats": {
             "intellect": 6800,
-            "healingpower": 3600,
+            "healingpower": 10400,
             "spellpower": 3600,
             "spirit": 3600
         }
@@ -92283,7 +92353,7 @@
         "stats": {
             "stamina": 5200,
             "intellect": 4800,
-            "healingpower": 4000,
+            "healingpower": 12400,
             "spellpower": 4000
         },
         "sources": [
@@ -92465,7 +92535,7 @@
             "intellect": 3157,
             "spirit": 3158,
             "crit": 7368,
-            "healingpower": 1052,
+            "healingpower": 3684,
             "spellpower": 1052
         },
         "sources": [
@@ -92496,7 +92566,7 @@
         "stats": {
             "intellect": 5600,
             "stamina": 5600,
-            "healingpower": 2800,
+            "healingpower": 8000,
             "spellpower": 2800
         },
         "sources": [
@@ -92616,7 +92686,7 @@
         "stats": {
             "intellect": 3600,
             "mp5": 2400,
-            "healingpower": 4000,
+            "healingpower": 11600,
             "spellpower": 4000
         },
         "sources": [
@@ -93014,7 +93084,7 @@
         "itemLevel": 60,
         "stats": {
             "stamina": 3846,
-            "healingpower": 2692,
+            "healingpower": 7692,
             "spirit": 3846,
             "crit": 5385,
             "spellpower": 2692
@@ -93256,7 +93326,7 @@
         "stats": {
             "intellect": 5714,
             "mp5": 2000,
-            "healingpower": 3428,
+            "healingpower": 10571,
             "spellpower": 3428
         },
         "sources": [
@@ -93346,7 +93416,7 @@
         "stats": {
             "intellect": 7000,
             "stamina": 3500,
-            "healingpower": 3500,
+            "healingpower": 10000,
             "spellpower": 3500
         },
         "sources": [
@@ -93376,7 +93446,7 @@
         "itemLevel": 61,
         "stats": {
             "spirit": 5428,
-            "healingpower": 2857,
+            "healingpower": 8285,
             "stamina": 3429,
             "crit": 4000,
             "spellpower": 2857
@@ -93409,7 +93479,7 @@
         "stats": {
             "intellect": 6666,
             "stamina": 3333,
-            "healingpower": 3703,
+            "healingpower": 11481,
             "spellpower": 3703
         },
         "sources": [
@@ -93469,7 +93539,7 @@
             "intellect": 6000,
             "spirit": 4000,
             "stamina": 3500,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         },
         "sources": [
@@ -93589,7 +93659,7 @@
         "stats": {
             "stamina": 6667,
             "intellect": 4074,
-            "healingpower": 2592,
+            "healingpower": 7407,
             "spellpower": 2592
         },
         "sources": [
@@ -93705,7 +93775,7 @@
         "itemLevel": 60,
         "stats": {
             "intellect": 6666,
-            "healingpower": 4666,
+            "healingpower": 14666,
             "spellpower": 4666
         },
         "sources": [
@@ -93897,7 +93967,7 @@
         },
         "classRestriction": "Priest",
         "stats": {
-            "healingpower": 2592,
+            "healingpower": 8148,
             "spellpower": 2592
         },
         "sources": [
@@ -93931,7 +94001,7 @@
         },
         "classRestriction": "Druid",
         "stats": {
-            "healingpower": 2592,
+            "healingpower": 8148,
             "spellpower": 2592
         },
         "sources": [
@@ -93996,7 +94066,7 @@
         },
         "classRestriction": "Paladin",
         "stats": {
-            "healingpower": 2592,
+            "healingpower": 8148,
             "spellpower": 2592
         },
         "sources": [
@@ -94119,7 +94189,7 @@
         "stats": {
             "intellect": 6538,
             "stamina": 3846,
-            "healingpower": 2692,
+            "healingpower": 8461,
             "spellpower": 2692
         },
         "sources": [
@@ -94241,7 +94311,7 @@
             "spirit": 2571,
             "stamina": 3429,
             "crit": 4000,
-            "healingpower": 2285,
+            "healingpower": 6857,
             "spellpower": 2285
         },
         "sources": [
@@ -94512,7 +94582,7 @@
             "intellect": 4444,
             "spirit": 4074,
             "stamina": 4444,
-            "healingpower": 3333,
+            "healingpower": 9630,
             "spellpower": 3333
         },
         "sources": [
@@ -94572,7 +94642,7 @@
         "itemLevel": 63,
         "stats": {
             "stamina": 7000,
-            "healingpower": 5000,
+            "healingpower": 14500,
             "spellpower": 5000
         },
         "sources": [
@@ -94604,7 +94674,7 @@
             "intellect": 5000,
             "stamina": 4000,
             "spirit": 2500,
-            "healingpower": 3500,
+            "healingpower": 11000,
             "spellpower": 3500
         },
         "sources": [
@@ -94667,7 +94737,7 @@
             "intellect": 3703,
             "spirit": 3703,
             "stamina": 3703,
-            "healingpower": 4074,
+            "healingpower": 12222,
             "spellpower": 4074
         },
         "sources": [
@@ -94761,7 +94831,7 @@
             "intellect": 3611,
             "stamina": 3333,
             "mp5": 2778,
-            "healingpower": 1944,
+            "healingpower": 5555,
             "spellpower": 1944
         },
         "sources": [
@@ -94823,7 +94893,7 @@
         "slot": "Shield",
         "itemLevel": 59,
         "stats": {
-            "healingpower": 2631,
+            "healingpower": 7894,
             "stamina": 3684,
             "spellpower": 2631
         },
@@ -95074,7 +95144,7 @@
             "stamina": 5714,
             "intellect": 2286,
             "spirit": 2571,
-            "healingpower": 4285,
+            "healingpower": 12571,
             "spellpower": 4285
         },
         "sources": [
@@ -95330,7 +95400,7 @@
         "stats": {
             "intellect": 5384,
             "stamina": 4230,
-            "healingpower": 4230,
+            "healingpower": 12692,
             "spellpower": 4230
         }
     },
@@ -95482,7 +95552,7 @@
         "stats": {
             "stamina": 4000,
             "spirit": 3500,
-            "healingpower": 5500,
+            "healingpower": 16500,
             "spellpower": 5500
         },
         "sources": [
@@ -95753,7 +95823,7 @@
         "stats": {
             "intellect": 6000,
             "spirit": 5500,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -95777,7 +95847,7 @@
         "stats": {
             "intellect": 3684,
             "mp5": 3157,
-            "healingpower": 1578,
+            "healingpower": 3684,
             "spellpower": 1578
         }
     },
@@ -95973,7 +96043,7 @@
         "itemLevel": 42,
         "stats": {
             "intellect": 7222,
-            "healingpower": 3888,
+            "healingpower": 12222,
             "spellpower": 3888
         },
         "sources": [
@@ -96115,7 +96185,7 @@
         },
         "classRestriction": "Priest",
         "stats": {
-            "healingpower": 1818,
+            "healingpower": 5000,
             "spellpower": 1818
         },
         "sources": [
@@ -96609,7 +96679,7 @@
         "stats": {
             "intellect": 4783,
             "stamina": 2174,
-            "healingpower": 3913,
+            "healingpower": 11304,
             "mp5": 1739,
             "spellpower": 3913
         },
@@ -96674,7 +96744,7 @@
             "intellect": 3750,
             "stamina": 3333,
             "spirit": 5833,
-            "healingpower": 2916,
+            "healingpower": 8333,
             "spellpower": 2916
         },
         "sources": [
@@ -96736,7 +96806,7 @@
         "stats": {
             "intellect": 6000,
             "mp5": 2000,
-            "healingpower": 3000,
+            "healingpower": 9000,
             "spellpower": 3000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
@@ -96802,7 +96872,7 @@
             "intellect": 4444,
             "stamina": 4444,
             "spirit": 3333,
-            "healingpower": 2777,
+            "healingpower": 8333,
             "spellpower": 2777
         },
         "sources": [
@@ -96956,7 +97026,7 @@
         "stats": {
             "intellect": 3000,
             "spirit": 2666,
-            "healingpower": 5000,
+            "healingpower": 14666,
             "spellpower": 5000,
             "mp5": 2000
         },
@@ -96988,7 +97058,7 @@
         "stats": {
             "intellect": 7500,
             "stamina": 3333,
-            "healingpower": 2916,
+            "healingpower": 8333,
             "spellpower": 2916
         },
         "sources": [
@@ -97189,7 +97259,7 @@
         "stats": {
             "intellect": 3000,
             "stamina": 3000,
-            "healingpower": 4500,
+            "healingpower": 13000,
             "mp5": 2000,
             "spellpower": 4500
         },
@@ -97313,7 +97383,7 @@
             "intellect": 5000,
             "stamina": 4500,
             "spirit": 4000,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         },
         "sources": [
@@ -97436,7 +97506,7 @@
             "stamina": 3500,
             "intellect": 3500,
             "spirit": 3000,
-            "healingpower": 5000,
+            "healingpower": 15500,
             "spellpower": 5000
         },
         "sources": [
@@ -100129,7 +100199,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2500,
+            "healingpower": 7142,
             "spellpower": 2500,
             "mp5": 714
         }
@@ -100156,7 +100226,7 @@
             "intellect": 4285,
             "spirit": 5238,
             "stamina": 3809,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         }
     },
@@ -100182,7 +100252,7 @@
             "intellect": 3636,
             "spirit": 3409,
             "stamina": 3636,
-            "healingpower": 2727,
+            "healingpower": 8409,
             "spellpower": 2727
         }
     },
@@ -100208,7 +100278,7 @@
             "spirit": 6000,
             "intellect": 3666,
             "stamina": 3333,
-            "healingpower": 2666,
+            "healingpower": 8000,
             "spellpower": 2666
         }
     },
@@ -100235,7 +100305,7 @@
             "stamina": 3636,
             "spirit": 3636,
             "crit": 3181,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -100468,7 +100538,7 @@
             "stamina": 3636,
             "spirit": 3636,
             "crit": 3181,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -100494,7 +100564,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2500,
+            "healingpower": 7142,
             "spellpower": 2500,
             "mp5": 714
         }
@@ -100521,7 +100591,7 @@
             "intellect": 4285,
             "spirit": 5238,
             "stamina": 3809,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         }
     },
@@ -100547,7 +100617,7 @@
             "spirit": 6000,
             "intellect": 3666,
             "stamina": 3333,
-            "healingpower": 2666,
+            "healingpower": 8000,
             "spellpower": 2666
         }
     },
@@ -100678,7 +100748,7 @@
             "intellect": 4285,
             "spirit": 5238,
             "stamina": 3809,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         }
     },
@@ -100704,7 +100774,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2142,
+            "healingpower": 6428,
             "spellpower": 2142,
             "crit": 2500
         }
@@ -100732,7 +100802,7 @@
             "stamina": 3636,
             "spirit": 3636,
             "crit": 3181,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -100758,7 +100828,7 @@
             "spirit": 6000,
             "intellect": 3666,
             "stamina": 3333,
-            "healingpower": 2666,
+            "healingpower": 8000,
             "spellpower": 2666
         }
     },
@@ -100784,7 +100854,7 @@
             "stamina": 5227,
             "intellect": 3636,
             "spirit": 3409,
-            "healingpower": 2727,
+            "healingpower": 8409,
             "spellpower": 2727
         }
     },
@@ -100940,7 +101010,7 @@
             "intellect": 4285,
             "spirit": 5238,
             "stamina": 3809,
-            "healingpower": 2857,
+            "healingpower": 8571,
             "spellpower": 2857
         }
     },
@@ -100966,7 +101036,7 @@
             "intellect": 4642,
             "spirit": 4285,
             "stamina": 4285,
-            "healingpower": 2142,
+            "healingpower": 6428,
             "spellpower": 2142,
             "crit": 2500
         }
@@ -100994,7 +101064,7 @@
             "stamina": 3636,
             "spirit": 3636,
             "crit": 3181,
-            "healingpower": 2500,
+            "healingpower": 7500,
             "spellpower": 2500
         }
     },
@@ -101020,7 +101090,7 @@
             "spirit": 6000,
             "intellect": 3666,
             "stamina": 3333,
-            "healingpower": 2666,
+            "healingpower": 8000,
             "spellpower": 2666
         }
     },
@@ -101046,7 +101116,7 @@
             "stamina": 3636,
             "intellect": 3636,
             "spirit": 3409,
-            "healingpower": 2727,
+            "healingpower": 8409,
             "spellpower": 2727,
             "crit": 3181
         }
@@ -111240,7 +111310,7 @@
         "slot": "Finger",
         "itemLevel": 42,
         "stats": {
-            "healingpower": 4615,
+            "healingpower": 13846,
             "spellpower": 4615
         },
         "sources": [
@@ -111485,7 +111555,7 @@
         "itemLevel": 40,
         "stats": {
             "intellect": 5294,
-            "healingpower": 5294,
+            "healingpower": 15294,
             "spellpower": 5294
         }
     },
@@ -111617,7 +111687,7 @@
         "stats": {
             "intellect": 7150,
             "mp5": 3422,
-            "healingpower": 3076,
+            "healingpower": 8461,
             "spellpower": 3076
         }
     },
@@ -111876,7 +111946,7 @@
         "slot": "2H Weapon",
         "itemLevel": 47,
         "stats": {
-            "healingpower": 5925,
+            "healingpower": 17407,
             "spellpower": 5925,
             "crit": 5185,
             "averageDamage": 0,
@@ -111963,7 +112033,7 @@
         "slot": "Waist",
         "itemLevel": 47,
         "stats": {
-            "healingpower": 3000,
+            "healingpower": 9000,
             "spellpower": 3000,
             "mp5": 3000,
             "stamina": 3500
@@ -112214,7 +112284,7 @@
         "slot": "Waist",
         "itemLevel": 45,
         "stats": {
-            "healingpower": 3571,
+            "healingpower": 9000,
             "spellpower": 3571,
             "spirit": 7857
         }
@@ -112313,7 +112383,7 @@
         "itemLevel": 61,
         "stats": {
             "spirit": 6000,
-            "healingpower": 3500,
+            "healingpower": 10000,
             "spellpower": 3500,
             "stamina": 4000
         }
@@ -112483,7 +112553,7 @@
         "stats": {
             "stamina": 5294,
             "mp5": 2058,
-            "healingpower": 3529,
+            "healingpower": 10294,
             "spellpower": 3529
         },
         "sources": [
@@ -112584,7 +112654,7 @@
         "stats": {
             "spirit": 5294,
             "stamina": 5588,
-            "healingpower": 2941,
+            "healingpower": 9117,
             "spellpower": 2941
         }
     },
@@ -112949,7 +113019,7 @@
         "stats": {
             "stamina": 6666,
             "spirit": 4444,
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333
         },
         "sources": [
@@ -112979,7 +113049,7 @@
         "itemLevel": 56,
         "stats": {
             "spirit": 7777,
-            "healingpower": 3888,
+            "healingpower": 11111,
             "spellpower": 3888
         }
     },
@@ -113584,7 +113654,7 @@
         "stats": {
             "stamina": 6667,
             "spirit": 4767,
-            "healingpower": 2777,
+            "healingpower": 8579,
             "spellpower": 2777
         },
         "sources": [
@@ -113613,7 +113683,7 @@
         "itemLevel": 57,
         "stats": {
             "intellect": 7222,
-            "healingpower": 3333,
+            "healingpower": 10000,
             "spellpower": 3333
         }
     },
@@ -113773,7 +113843,7 @@
         "stats": {
             "stamina": 4445,
             "intellect": 5291,
-            "healingpower": 2777,
+            "healingpower": 8055,
             "spellpower": 2777
         }
     },
@@ -113797,7 +113867,7 @@
         "stats": {
             "stamina": 4445,
             "intellect": 5291,
-            "healingpower": 2777,
+            "healingpower": 8055,
             "spellpower": 2777
         }
     },
@@ -113927,7 +113997,7 @@
         "slot": "Chest",
         "itemLevel": 63,
         "stats": {
-            "healingpower": 3611,
+            "healingpower": 11111,
             "mp5": 2143,
             "stamina": 4615,
             "spellpower": 3611
@@ -114118,7 +114188,7 @@
         "slot": "Chest",
         "itemLevel": 63,
         "stats": {
-            "healingpower": 3611,
+            "healingpower": 11111,
             "crit": 3888,
             "spirit": 5833,
             "spellpower": 3611
@@ -114906,7 +114976,7 @@
         "itemLevel": 52,
         "stats": {
             "stamina": 6961,
-            "healingpower": 4526,
+            "healingpower": 13578,
             "spellpower": 4526
         }
     },
@@ -115155,7 +115225,7 @@
         "slot": "Shield",
         "itemLevel": 64,
         "stats": {
-            "healingpower": 3750,
+            "healingpower": 11145,
             "spirit": 7601,
             "spellpower": 3750
         }
@@ -115226,7 +115296,7 @@
         "stats": {
             "spirit": 6667,
             "stamina": 5067,
-            "healingpower": 2380,
+            "healingpower": 7429,
             "spellpower": 2380
         }
     },
@@ -115660,7 +115730,7 @@
         "stats": {
             "spirit": 3571,
             "stamina": 4285,
-            "healingpower": 5000,
+            "healingpower": 15714,
             "spellpower": 5000
         },
         "sources": [
@@ -115796,7 +115866,7 @@
         "itemLevel": 60,
         "stats": {
             "spirit": 7150,
-            "healingpower": 4000,
+            "healingpower": 12870,
             "spellpower": 4000
         }
     },
@@ -116160,7 +116230,7 @@
         "stats": {
             "stamina": 6667,
             "mp5": 2027,
-            "healingpower": 2631,
+            "healingpower": 7429,
             "spellpower": 2631
         },
         "sources": [
@@ -116648,7 +116718,7 @@
         "itemLevel": 59,
         "stats": {
             "spirit": 6667,
-            "healingpower": 2800,
+            "healingpower": 8813,
             "spellpower": 2800
         }
     },
