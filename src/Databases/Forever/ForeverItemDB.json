@@ -372,6 +372,8 @@
         "stats": {
             "intellect": 4211,
             "spirit": 7895,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
         }
@@ -508,8 +510,8 @@
         "itemLevel": 40,
         "stats": {
             "stamina": 7601,
-            "spellpower": 5927,
-            "healingpower": 5927,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.3
         }
@@ -754,8 +756,8 @@
         "slot": "1H Weapon",
         "itemLevel": 40,
         "stats": {
-            "spellpower": 11700,
-            "healingpower": 11700,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.3
         }
@@ -1906,6 +1908,8 @@
         "itemLevel": 40,
         "stats": {
             "intellect": 3478,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -2168,6 +2172,8 @@
         "stats": {
             "stamina": 3333,
             "intellect": 8571,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.7
         }
@@ -3390,6 +3396,8 @@
         "stats": {
             "intellect": 2500,
             "spirit": 9000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -3638,6 +3646,8 @@
         "stats": {
             "stamina": 2105,
             "spirit": 8947,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -3682,8 +3692,8 @@
         "itemLevel": 46,
         "stats": {
             "intellect": 6666,
-            "spellpower": 7777,
-            "healingpower": 7777,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -7051,6 +7061,8 @@
         "itemLevel": 58,
         "stats": {
             "intellect": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         }
@@ -7186,6 +7198,8 @@
         "stats": {
             "intellect": 8000,
             "spirit": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         }
@@ -9036,6 +9050,8 @@
         "stats": {
             "stamina": 7407,
             "intellect": 5556,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.5
         }
@@ -11106,6 +11122,8 @@
             "intellect": 5962,
             "stamina": 1923,
             "spirit": 2308,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -11844,8 +11862,8 @@
             "stamina": 7736,
             "intellect": 4340,
             "spirit": 3208,
-            "spellpower": 13396,
-            "healingpower": 13396,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -11871,6 +11889,8 @@
             "stamina": 7736,
             "intellect": 4340,
             "spirit": 3208,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -12494,6 +12514,8 @@
         "stats": {
             "intellect": 6666,
             "stamina": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -15245,6 +15267,8 @@
             "stamina": 2128,
             "hit": 4255,
             "mp5": 2979,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
         }
@@ -15923,6 +15947,8 @@
             "intellect": 3409,
             "stamina": 4043,
             "crit": 6363,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
         }
@@ -15947,6 +15973,8 @@
         "stats": {
             "stamina": 4444,
             "crit": 7777,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
         }
@@ -16756,6 +16784,8 @@
         "stats": {
             "stamina": 4444,
             "crit": 7777,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
         }
@@ -16827,6 +16857,8 @@
             "intellect": 3409,
             "stamina": 4090,
             "crit": 6363,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
         }
@@ -18449,6 +18481,8 @@
         "stats": {
             "intellect": 2727,
             "mp5": 3636,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -18839,6 +18873,8 @@
         "stats": {
             "stamina": 4074,
             "intellect": 8148,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
         }
@@ -19190,8 +19226,8 @@
         "slot": "2H Weapon",
         "itemLevel": 66,
         "stats": {
-            "spellpower": 8511,
-            "healingpower": 8511,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "crit": 5957,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.5
@@ -19479,6 +19515,8 @@
             "stamina": 5926,
             "hit": 3704,
             "crit": 2593,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -19504,6 +19542,8 @@
             "intellect": 4444,
             "stamina": 4259,
             "mp5": 2778,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -20110,6 +20150,8 @@
             "intellect": 5238,
             "stamina": 4762,
             "mp5": 1905,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         }
@@ -20185,6 +20227,8 @@
             "intellect": 7619,
             "stamina": 3810,
             "hit": 4762,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
         }
@@ -20260,8 +20304,8 @@
         "stats": {
             "stamina": 4286,
             "intellect": 3333,
-            "spellpower": 28095,
-            "healingpower": 28095,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -20521,6 +20565,8 @@
             "stamina": 7727,
             "intellect": 4091,
             "spirit": 3182,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         }
@@ -20546,6 +20592,8 @@
             "intellect": 6364,
             "stamina": 4091,
             "spirit": 5909,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -21124,6 +21172,8 @@
             "intellect": 3043,
             "stamina": 6087,
             "crit": 6087,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
         }
@@ -22236,6 +22286,8 @@
         "itemLevel": 65,
         "stats": {
             "stamina": 8125,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -22259,6 +22311,8 @@
         "itemLevel": 65,
         "stats": {
             "intellect": 3750,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -22284,6 +22338,8 @@
             "stamina": 7000,
             "intellect": 3000,
             "hit": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -24114,6 +24170,8 @@
         "stats": {
             "stamina": 4375,
             "intellect": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -25968,6 +26026,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "crit": 6087,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -25993,6 +26053,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "mp5": 2609,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -26018,8 +26080,8 @@
             "stamina": 5283,
             "intellect": 5094,
             "mp5": 1321,
-            "spellpower": 5094,
-            "healingpower": 5094,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.8
         }
@@ -26069,6 +26131,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "mp5": 2609,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -26094,8 +26158,8 @@
             "stamina": 5283,
             "intellect": 5094,
             "mp5": 1321,
-            "spellpower": 5094,
-            "healingpower": 5094,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.8
         }
@@ -26121,6 +26185,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "crit": 6087,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -26737,8 +26803,8 @@
         "slot": "1H Weapon",
         "itemLevel": 42,
         "stats": {
-            "spellpower": 12000,
-            "healingpower": 12000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -26761,8 +26827,8 @@
         "slot": "1H Weapon",
         "itemLevel": 54,
         "stats": {
-            "spellpower": 11429,
-            "healingpower": 11429,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -26785,8 +26851,8 @@
         "slot": "1H Weapon",
         "itemLevel": 48,
         "stats": {
-            "spellpower": 11667,
-            "healingpower": 11667,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -26809,8 +26875,8 @@
         "slot": "1H Weapon",
         "itemLevel": 60,
         "stats": {
-            "spellpower": 11250,
-            "healingpower": 11250,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -26834,8 +26900,8 @@
         "itemLevel": 60,
         "stats": {
             "intellect": 6666,
-            "spellpower": 8182,
-            "healingpower": 8182,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.2
         }
@@ -26918,6 +26984,8 @@
         "stats": {
             "intellect": 6666,
             "stamina": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -26942,6 +27010,8 @@
         "stats": {
             "spirit": 6666,
             "stamina": 6666,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -29586,6 +29656,8 @@
         "stats": {
             "intellect": 6666,
             "stamina": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.5
         }
@@ -29856,6 +29928,8 @@
         "itemLevel": 41,
         "stats": {
             "intellect": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.9
         }
@@ -29879,6 +29953,8 @@
         "itemLevel": 40,
         "stats": {
             "spirit": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.9
         }
@@ -29945,8 +30021,8 @@
         "slot": "1H Weapon",
         "itemLevel": 43,
         "stats": {
-            "spellpower": 11700,
-            "healingpower": 11700,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         }
@@ -29970,6 +30046,8 @@
         "itemLevel": 45,
         "stats": {
             "intellect": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         }
@@ -30835,6 +30913,8 @@
         "stats": {
             "intellect": 5066,
             "stamina": 7601,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -32469,6 +32549,8 @@
         "stats": {
             "stamina": 7736,
             "intellect": 4340,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -32723,6 +32805,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "mp5": 2608,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -32748,6 +32832,8 @@
             "stamina": 4000,
             "intellect": 3478,
             "crit": 7000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -33840,6 +33926,8 @@
         "stats": {
             "stamina": 7736,
             "intellect": 4340,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -33917,6 +34005,8 @@
             "stamina": 4000,
             "intellect": 3478,
             "crit": 7000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -33942,6 +34032,8 @@
             "stamina": 6087,
             "intellect": 3478,
             "mp5": 2608,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -36666,6 +36758,8 @@
         "stats": {
             "intellect": 7061,
             "stamina": 5901,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.2
         }
@@ -36960,6 +37054,8 @@
         "itemLevel": 42,
         "stats": {
             "intellect": 10000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -37207,6 +37303,8 @@
             "intellect": 4800,
             "stamina": 5200,
             "spirit": 5600,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
         }
@@ -37230,6 +37328,8 @@
         "itemLevel": 58,
         "stats": {
             "intellect": 11818,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -37650,6 +37750,8 @@
         "itemLevel": 59,
         "stats": {
             "spirit": 3636,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         }
@@ -37674,6 +37776,8 @@
         "stats": {
             "spirit": 7307,
             "crit": 5385,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -37762,6 +37866,8 @@
         "itemLevel": 58,
         "stats": {
             "intellect": 10000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.5
         }
@@ -37965,6 +38071,8 @@
         "stats": {
             "spirit": 8000,
             "stamina": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -37987,8 +38095,8 @@
         "slot": "1H Weapon",
         "itemLevel": 58,
         "stats": {
-            "spellpower": 10000,
-            "healingpower": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -38786,6 +38894,8 @@
         "stats": {
             "intellect": 8425,
             "stamina": 3553,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
         }
@@ -39101,8 +39211,8 @@
         "slot": "1H Weapon",
         "itemLevel": 65,
         "stats": {
-            "healingpower": 11145,
-            "spellpower": 3715,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "spirit": 7601,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
@@ -39158,6 +39268,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_ability_totemicshaman_surgingtotem",
         "itemClass": 4,
         "itemSubClass": 9,
         "slot": "Relics & Wands",
@@ -39285,6 +39396,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_shield_1h_raidhyjalc60_d_01",
         "itemClass": 4,
         "itemSubClass": 6,
         "slot": "Shield",
@@ -39499,6 +39611,8 @@
         "itemLevel": 40,
         "stats": {
             "stamina": 5000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -39522,6 +39636,8 @@
         "itemLevel": 40,
         "stats": {
             "intellect": 6000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         }
@@ -39845,6 +39961,8 @@
             "stamina": 5600,
             "intellect": 6667,
             "spirit": 2399,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -40090,6 +40208,8 @@
             "intellect": 5000,
             "stamina": 6666,
             "spirit": 2500,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -40114,6 +40234,8 @@
             "intellect": 6000,
             "stamina": 3000,
             "spirit": 1000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }
@@ -40982,6 +41104,8 @@
         "stats": {
             "spirit": 3429,
             "mp5": 3428,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         },
@@ -41685,6 +41809,8 @@
             "intellect": 5962,
             "stamina": 1923,
             "spirit": 2308,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -41732,8 +41858,8 @@
         "slot": "2H Weapon",
         "itemLevel": 41,
         "stats": {
-            "spellpower": 11765,
-            "healingpower": 11765,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.2
         }
@@ -64807,6 +64933,8 @@
         "stats": {
             "intellect": 6666,
             "stamina": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -64829,8 +64957,8 @@
         "slot": "1H Weapon",
         "itemLevel": 44,
         "stats": {
-            "spellpower": 7500,
-            "healingpower": 7500,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
         },
@@ -64861,6 +64989,8 @@
         "itemLevel": 44,
         "stats": {
             "intellect": 4800,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.8
         },
@@ -65219,6 +65349,8 @@
             "intellect": 7250,
             "stamina": 3750,
             "spirit": 2250,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -65398,6 +65530,8 @@
             "intellect": 6667,
             "spirit": 3480,
             "hit": 5008,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.7
         }
@@ -66097,6 +66231,8 @@
         "stats": {
             "spirit": 5263,
             "intellect": 6842,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         }
@@ -67951,6 +68087,8 @@
         "stats": {
             "spirit": 7273,
             "stamina": 6363,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         },
@@ -69380,6 +69518,8 @@
         "slot": "1H Weapon",
         "itemLevel": 47,
         "stats": {
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         },
@@ -69764,6 +69904,8 @@
         "stats": {
             "stamina": 3158,
             "intellect": 8421,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         }
@@ -74381,8 +74523,8 @@
         "slot": "1H Weapon",
         "itemLevel": 42,
         "stats": {
-            "spellpower": 7500,
-            "healingpower": 7500,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         },
@@ -75177,6 +75319,8 @@
         "stats": {
             "spirit": 5161,
             "stamina": 5161,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
         },
@@ -75718,6 +75862,8 @@
             "stamina": 3333,
             "intellect": 4000,
             "crit": 4667,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         },
@@ -75885,6 +76031,8 @@
             "intellect": 3846,
             "stamina": 6153,
             "hit": 5384,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         },
@@ -76351,6 +76499,8 @@
         "itemLevel": 57,
         "stats": {
             "stamina": 8571,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -76380,6 +76530,8 @@
         "slot": "1H Weapon",
         "itemLevel": 57,
         "stats": {
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         },
@@ -76443,6 +76595,8 @@
             "spirit": 2941,
             "stamina": 3235,
             "mp5": 1764,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
         },
@@ -77997,6 +78151,8 @@
         "stats": {
             "stamina": 6250,
             "intellect": 5313,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
         },
@@ -79853,6 +80009,8 @@
             "intellect": 7143,
             "stamina": 3429,
             "mp5": 1714,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         },
@@ -80414,6 +80572,8 @@
             "intellect": 8333,
             "stamina": 1667,
             "spirit": 2778,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -80765,6 +80925,8 @@
             "spirit": 4666,
             "intellect": 6667,
             "stamina": 4000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -81667,6 +81829,8 @@
         "stats": {
             "stamina": 6667,
             "spirit": 4444,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         },
@@ -81697,8 +81861,8 @@
         "itemLevel": 62,
         "stats": {
             "intellect": 4545,
-            "spellpower": 10000,
-            "healingpower": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.9
         },
@@ -81967,6 +82131,8 @@
         "itemLevel": 62,
         "stats": {
             "intellect": 5333,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         },
@@ -90179,6 +90345,8 @@
         "stats": {
             "spirit": 8529,
             "intellect": 3529,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         },
@@ -91218,6 +91386,8 @@
         "stats": {
             "intellect": 8462,
             "mp5": 1538,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         },
@@ -91366,6 +91536,8 @@
         "itemLevel": 53,
         "stats": {
             "crit": 10769,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         },
@@ -91539,6 +91711,8 @@
         "itemLevel": 53,
         "stats": {
             "mp5": 3666,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.8
         },
@@ -91599,8 +91773,8 @@
         "itemLevel": 51,
         "stats": {
             "stamina": 5555,
-            "spellpower": 5555,
-            "healingpower": 5555,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         },
@@ -91918,8 +92092,8 @@
         "slot": "1H Weapon",
         "itemLevel": 54,
         "stats": {
-            "spellpower": 36470,
-            "healingpower": 36470,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -92039,6 +92213,8 @@
         "stats": {
             "hit": 6666,
             "stamina": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         },
@@ -92070,6 +92246,8 @@
         "stats": {
             "intellect": 3704,
             "stamina": 3704,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         },
@@ -92211,8 +92389,8 @@
         "slot": "1H Weapon",
         "itemLevel": 58,
         "stats": {
-            "spellpower": 8181,
-            "healingpower": 8181,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
         }
@@ -92386,6 +92564,8 @@
             "stamina": 2424,
             "spirit": 2424,
             "mp5": 2424,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.8
         },
@@ -92624,6 +92804,8 @@
         "itemLevel": 59,
         "stats": {
             "intellect": 3571,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
         },
@@ -92992,6 +93174,8 @@
         "stats": {
             "intellect": 6857,
             "crit": 4000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         },
@@ -93568,6 +93752,8 @@
         "slot": "1H Weapon",
         "itemLevel": 62,
         "stats": {
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         },
@@ -94344,6 +94530,8 @@
             "intellect": 4286,
             "stamina": 3571,
             "mp5": 2143,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -94864,6 +95052,8 @@
             "stamina": 3888,
             "spirit": 3055,
             "crit": 3889,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         },
@@ -95489,6 +95679,8 @@
             "intellect": 7222,
             "stamina": 2778,
             "spirit": 4722,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         },
@@ -96011,8 +96203,8 @@
         "itemLevel": 62,
         "stats": {
             "intellect": 6666,
-            "spellpower": 7777,
-            "healingpower": 7777,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         },
@@ -96272,6 +96464,8 @@
         "itemLevel": 52,
         "stats": {
             "intellect": 3077,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.3
         },
@@ -96806,8 +97000,8 @@
         "stats": {
             "intellect": 6000,
             "mp5": 2000,
-            "healingpower": 9000,
-            "spellpower": 3000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -97235,6 +97429,8 @@
         "stats": {
             "stamina": 3333,
             "mp5": 3333,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
         }
@@ -97443,6 +97639,8 @@
         "slot": "1H Weapon",
         "itemLevel": 62,
         "stats": {
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.5
         },
@@ -97474,6 +97672,8 @@
         "stats": {
             "intellect": 7222,
             "stamina": 5833,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         },
@@ -97538,6 +97738,8 @@
             "stamina": 5833,
             "intellect": 5833,
             "hit": 2778,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         },
@@ -97679,6 +97881,8 @@
             "intellect": 4167,
             "stamina": 4167,
             "spirit": 6111,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.1
         },
@@ -97926,8 +98130,8 @@
         "itemLevel": 63,
         "stats": {
             "stamina": 4545,
-            "spellpower": 10000,
-            "healingpower": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.3
         },
@@ -98023,6 +98227,8 @@
         "stats": {
             "mp5": 2666,
             "crit": 4667,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.7
         },
@@ -98173,6 +98379,8 @@
         "itemLevel": 42,
         "stats": {
             "hit": 10000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -103929,6 +104137,8 @@
             "stamina": 3611,
             "intellect": 7150,
             "mp5": 1629,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         }
@@ -106728,8 +106938,8 @@
             "stamina": 9444,
             "intellect": 4259,
             "crit": 5185,
-            "spellpower": 15000,
-            "healingpower": 15000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -106755,6 +106965,8 @@
             "stamina": 9130,
             "intellect": 3478,
             "crit": 6087,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -106780,6 +106992,8 @@
             "stamina": 9130,
             "intellect": 3478,
             "crit": 6087,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -107088,8 +107302,8 @@
             "stamina": 9444,
             "intellect": 4259,
             "crit": 5185,
-            "spellpower": 15000,
-            "healingpower": 15000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -107115,6 +107329,8 @@
             "stamina": 9130,
             "intellect": 3478,
             "crit": 6087,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -107140,6 +107356,8 @@
             "stamina": 9130,
             "intellect": 3478,
             "crit": 6087,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
         }
@@ -110432,6 +110650,8 @@
         "stats": {
             "spirit": 7307,
             "crit": 5384,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.5
         },
@@ -110718,6 +110938,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -110743,6 +110965,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -110768,6 +110992,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -110958,6 +111184,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -110983,6 +111211,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -111008,6 +111238,8 @@
             "intellect": 7601,
             "stamina": 5066,
             "spirit": 3431,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.4
         }
@@ -111430,6 +111662,8 @@
         "itemLevel": 49,
         "stats": {
             "stamina": 6785,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.2
         },
@@ -111580,6 +111814,8 @@
             "intellect": 4782,
             "stamina": 5259,
             "spirit": 5259,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
         }
@@ -111894,6 +112130,8 @@
         "slot": "1H Weapon",
         "itemLevel": 47,
         "stats": {
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
         },
@@ -111946,8 +112184,8 @@
         "slot": "2H Weapon",
         "itemLevel": 47,
         "stats": {
-            "healingpower": 17407,
-            "spellpower": 5925,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "crit": 5185,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.4
@@ -111979,8 +112217,8 @@
         "itemLevel": 48,
         "stats": {
             "mp5": 3333,
-            "spellpower": 4444,
-            "healingpower": 4444,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.9
         },
@@ -112011,6 +112249,8 @@
         "itemLevel": 47,
         "stats": {
             "stamina": 9090,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
         }
@@ -112116,6 +112356,8 @@
         "stats": {
             "intellect": 4545,
             "stamina": 7889,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         },
@@ -112360,6 +112602,8 @@
             "stamina": 4705,
             "intellect": 6176,
             "spirit": 3823,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
         }
@@ -112492,6 +112736,8 @@
             "crit": 4117,
             "stamina": 6470,
             "intellect": 4705,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.7
         },
@@ -112608,6 +112854,8 @@
         "stats": {
             "spirit": 6666,
             "stamina": 6363,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         }
@@ -112721,6 +112969,8 @@
         "itemLevel": 65,
         "stats": {
             "intellect": 2500,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
@@ -113624,6 +113874,8 @@
         "stats": {
             "stamina": 8400,
             "spirit": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.9
         },
@@ -113934,6 +114186,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_belt_24",
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Waist",
@@ -114130,6 +114383,8 @@
         "stats": {
             "intellect": 5277,
             "mp5": 1846,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.2
         },
@@ -114551,6 +114806,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_gauntlets_13",
         "itemClass": 2,
         "itemSubClass": 13,
         "slot": "1H Weapon",
@@ -114559,6 +114815,8 @@
             "spirit": 6666,
             "stamina": 4444,
             "hit": 4444,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
         },
@@ -114654,6 +114912,8 @@
             "intellect": 4444,
             "hit": 4444,
             "spirit": 6363,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.6
         }
@@ -114860,6 +115120,8 @@
         "stats": {
             "intellect": 6667,
             "spirit": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.0
         }
@@ -115513,6 +115775,8 @@
         "stats": {
             "stamina": 5850,
             "intellect": 7150,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.6
         }
@@ -115601,6 +115865,8 @@
         "stats": {
             "intellect": 5066,
             "stamina": 7601,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
         }
@@ -116569,6 +116835,8 @@
         "stats": {
             "stamina": 6667,
             "intellect": 6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
         },
@@ -116650,6 +116918,8 @@
             "stamina": 3882,
             "crit": 9333,
             "spirit": -6666,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.8
         }

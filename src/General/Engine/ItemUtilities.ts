@@ -67,7 +67,7 @@ export function getValidArmorTypes(spec: string) {
     case "Holy Paladin Forever":
       return [0, 1, 2, 3, 4, 6]; // Misc + Plate + Shields
     case "Restoration Druid Forever":
-      return [0, 1, 2]; // Misc + Leather
+      return [0, 1, 2, 8]; // Misc + Leather + Idols
     case "Restoration Shaman Forever":
       return [0, 1, 2, 3, 6]; // Misc + Mail + Shields
     default:
@@ -1137,7 +1137,8 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
   const acceptableArmorTypes = getValidArmorTypes(player.spec);
   const acceptableWeaponTypes = getValidWeaponTypesBySpec(player.spec);
   const foreverExclusionList: number[] = [276877, 12604, 18691, 11782, 13374, 12968, 22330, 11677, 18450, 287018, 13395, 18693,
-    13181, 13956, 11662, 22342, 280009, 11812, 16683, 287029, 11929, 13369, 18735, 18307, 12556, 18345, 280015, 
+    13181, 13956, 11662, 22342, 280009, 11812, 16683, 287029, 11929, 13369, 18735, 18307, 12556, 18345, 280015, 18425, 13261, 17737,
+    22266, 10838, 14538, 18757, 
   ]
   const itemExclusionList: number[] = [71393, 71398, 71578, 62458, 59514, 68711, 62472, 56465, 65008, 56466, 56354, 56327, 71576, 71395, 71581, 69198, 71390, 242398, 242399, 242401, 242404, 242403, 242396,
           185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
@@ -1189,8 +1190,8 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
     const slot = getItemProp(item.id, "slot", gameType);
     const trinketChecks = (gameType === "Forever" || (slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem))
      
-    const foreverStatCheck = (gameType !== "Forever" || 
-                            ['intellect', 'spellpower', 'healingpower', 'spirit'].some(stat => Object.hasOwn(item.stats, stat) &&
+    const foreverStatCheck = (gameType !== "Forever" || (slot == "Trinket" && item.stats['spellpower']) || 
+                            ['intellect', 'spellpower', 'healingpower', 'spirit', 'mp5'].some(stat => Object.hasOwn(item.stats, stat) &&
                             (!item.stats['healingpower'] || (item.stats['healingpower'] > item.stats['spellpower']))
                           )
     )

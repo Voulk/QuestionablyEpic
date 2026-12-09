@@ -13,6 +13,7 @@ import { getEmbellishmentEffect } from "./Generic/Embellishments/EmbellishmentDa
 // Classic
 import { getGenericEffectClassic } from "Classic/Engine/EffectFormulas/Generic/GenericEffectClassic"
 import { getTrinketEffectClassic} from "Classic/Engine/EffectFormulas/Generic/TrinketDataClassic"
+import { getTrinketEffectForever } from "Classic/Engine/EffectFormulas/Generic/TrinketDataForever"
 import { getGenericSet } from "Classic/Engine/EffectFormulas/Generic/GenericSets";
 
 
@@ -113,6 +114,12 @@ export function getEffectValue(effect, player, castModel, contentType, itemLevel
       bonus_stats = getGenericEffectClassic(effectName, player, itemLevel, additionalData);
     } 
   }
+  else if (gameType === "Forever") {
+    if (effectType === "trinket") {
+      bonus_stats = getTrinketEffectForever(effectName, player, itemLevel, additionalData);
+    }
+  }
+
   //console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));
   return bonus_stats;
 }
