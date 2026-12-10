@@ -410,11 +410,11 @@ export const buildStatWeightsForever = (playerData, scoringFunction, testSetting
     const stats = ['healingpower', 'intellect', 'crit', 'haste', 'spirit', 'mp5'];
 
     const activeStats = {
-        healingpower: 715,
+        healingpower: 700,
         crit: 24,
-        intellect: 315,
+        intellect: 250,
         haste: 0,
-        spirit: 250,
+        spirit: 300,
         mp5: 40,
         spellpower: 0,
         critMult: 1.5,

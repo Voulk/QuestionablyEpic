@@ -1,0 +1,374 @@
+{
+  "13921": {
+    "Description_lang": "Raid Unique (3)",
+    "Color": -11776
+  },
+  "13967": {
+    "Description_lang": "Blue",
+    "Color": 65280
+  },
+  "13968": {
+    "Description_lang": "Green",
+    "Color": 65280
+  },
+  "14120": {
+    "Description_lang": "White",
+    "Color": 65280
+  },
+  "14184": {
+    "Description_lang": "Molten",
+    "Color": -32704
+  },
+  "14193": {
+    "Description_lang": "Core Forged",
+    "Color": 16755712
+  },
+  "14194": {
+    "Description_lang": "Draconic",
+    "Color": 16711859
+  },
+  "14201": {
+    "Description_lang": "Bloodied",
+    "Color": 12852794
+  },
+  "14202": {
+    "Description_lang": "Shadowflame",
+    "Color": -11370241
+  },
+  "14219": {
+    "Description_lang": "Timeworn",
+    "Color": 13467442
+  },
+  "14221": {
+    "Description_lang": "Void-Touched",
+    "Color": 15356159
+  },
+  "14231": {
+    "Description_lang": "Sanctified",
+    "Color": 3472880
+  },
+  "14232": {
+    "Description_lang": "Rank 1",
+    "Color": 16178944
+  },
+  "14233": {
+    "Description_lang": "Rank 2",
+    "Color": 16178944
+  },
+  "14234": {
+    "Description_lang": "Rank 3",
+    "Color": 16178944
+  },
+  "14235": {
+    "Description_lang": "Rank 4",
+    "Color": 16178944
+  },
+  "14236": {
+    "Description_lang": "Rank 5",
+    "Color": 16178944
+  },
+  "14237": {
+    "Description_lang": "Rank 6",
+    "Color": 16178944
+  },
+  "14238": {
+    "Description_lang": "Rank 7",
+    "Color": 16178944
+  },
+  "14239": {
+    "Description_lang": "Rank 8",
+    "Color": 16178944
+  },
+  "14240": {
+    "Description_lang": "Rank 9",
+    "Color": 16178944
+  },
+  "14241": {
+    "Description_lang": "Rank 10",
+    "Color": 16178944
+  },
+  "14242": {
+    "Description_lang": "Soulfrost",
+    "Color": 886241
+  },
+  "14245": {
+    "Description_lang": "Grey",
+    "Color": 65280
+  },
+  "14248": {
+    "Description_lang": "Season of Discovery",
+    "Color": -12288
+  },
+  "14263": {
+    "Description_lang": "Scarlet Uniform",
+    "Color": 15491904
+  },
+  "14296": {
+    "Description_lang": "of Intellect",
+    "Color": -11776
+  },
+  "14297": {
+    "Description_lang": "of Spirit",
+    "Color": -11776
+  },
+  "14298": {
+    "Description_lang": "of Stamina",
+    "Color": -11776
+  },
+  "14299": {
+    "Description_lang": "of the Owl",
+    "Color": -11776
+  },
+  "14300": {
+    "Description_lang": "of the Eagle",
+    "Color": -11776
+  },
+  "14301": {
+    "Description_lang": "of the Whale",
+    "Color": -11776
+  },
+  "14302": {
+    "Description_lang": "of the Bear",
+    "Color": -11776
+  },
+  "14303": {
+    "Description_lang": "of the Gorilla",
+    "Color": -11776
+  },
+  "14304": {
+    "Description_lang": "of the Falcon",
+    "Color": -11776
+  },
+  "14305": {
+    "Description_lang": "of the Boar",
+    "Color": -11776
+  },
+  "14306": {
+    "Description_lang": "of the Wolf",
+    "Color": -11776
+  },
+  "14307": {
+    "Description_lang": "of the Tiger",
+    "Color": -11776
+  },
+  "14308": {
+    "Description_lang": "of Agility",
+    "Color": -11776
+  },
+  "14312": {
+    "Description_lang": "of Strength",
+    "Color": -11776
+  },
+  "14313": {
+    "Description_lang": "of Power",
+    "Color": -11776
+  },
+  "14314": {
+    "Description_lang": "of Magic",
+    "Color": -11776
+  },
+  "14315": {
+    "Description_lang": "of Healing",
+    "Color": -11776
+  },
+  "14316": {
+    "Description_lang": "of Defense",
+    "Color": -11776
+  },
+  "14317": {
+    "Description_lang": "of Regeneration",
+    "Color": -11776
+  },
+  "14318": {
+    "Description_lang": "of Concentration",
+    "Color": -11776
+  },
+  "14319": {
+    "Description_lang": "of Eluding",
+    "Color": -11776
+  },
+  "14320": {
+    "Description_lang": "of Arcane Protection",
+    "Color": -11776
+  },
+  "14321": {
+    "Description_lang": "of Fire Protection",
+    "Color": -11776
+  },
+  "14322": {
+    "Description_lang": "of Frost Protection",
+    "Color": -11776
+  },
+  "14323": {
+    "Description_lang": "of Nature Protection",
+    "Color": -11776
+  },
+  "14324": {
+    "Description_lang": "of Shadow Protection",
+    "Color": -11776
+  },
+  "14325": {
+    "Description_lang": "of the Sorcerer",
+    "Color": -11776
+  },
+  "14326": {
+    "Description_lang": "of the Elder",
+    "Color": -11776
+  },
+  "14327": {
+    "Description_lang": "of the Channeler",
+    "Color": -11776
+  },
+  "14328": {
+    "Description_lang": "of the Physician",
+    "Color": -11776
+  },
+  "14329": {
+    "Description_lang": "of the Hierophant",
+    "Color": -11776
+  },
+  "14330": {
+    "Description_lang": "of the Bandit",
+    "Color": -11776
+  },
+  "14331": {
+    "Description_lang": "of the Beast",
+    "Color": -11776
+  },
+  "14332": {
+    "Description_lang": "of the Champion",
+    "Color": -11776
+  },
+  "14333": {
+    "Description_lang": "of the Defender",
+    "Color": -11776
+  },
+  "14334": {
+    "Description_lang": "of the Knight",
+    "Color": -11776
+  },
+  "14335": {
+    "Description_lang": "of Arcane Wrath",
+    "Color": -11776
+  },
+  "14336": {
+    "Description_lang": "of Fiery Wrath",
+    "Color": -11776
+  },
+  "14337": {
+    "Description_lang": "of Frozen Wrath",
+    "Color": -11776
+  },
+  "14338": {
+    "Description_lang": "of Holy Wrath",
+    "Color": -11776
+  },
+  "14339": {
+    "Description_lang": "of Nature's Wrath",
+    "Color": -11776
+  },
+  "14340": {
+    "Description_lang": "of Shadow Wrath",
+    "Color": -11776
+  },
+  "14344": {
+    "Description_lang": "of Arcane Resistance",
+    "Color": -11776
+  },
+  "14345": {
+    "Description_lang": "of Fire Resistance",
+    "Color": -11776
+  },
+  "14346": {
+    "Description_lang": "of Frost Resistance",
+    "Color": -11776
+  },
+  "14347": {
+    "Description_lang": "of Nature Resistance",
+    "Color": -11776
+  },
+  "14348": {
+    "Description_lang": "of Shadow Resistance",
+    "Color": -11776
+  },
+  "14361": {
+    "Description_lang": "Charm",
+    "Color": -256
+  },
+  "14411": {
+    "Description_lang": "Vessel of Transmutation",
+    "Color": 434124
+  },
+  "14451": {
+    "Description_lang": "PTR Only",
+    "Color": -8206849
+  },
+  "14454": {
+    "Description_lang": "Test",
+    "Color": 0
+  },
+  "14455": {
+    "Description_lang": "of the Monkey",
+    "Color": 0
+  },
+  "14469": {
+    "Description_lang": "Rank 1",
+    "Color": 13304054
+  },
+  "14470": {
+    "Description_lang": "Rank 2",
+    "Color": 13304054
+  },
+  "14471": {
+    "Description_lang": "Rank 3",
+    "Color": 13304054
+  },
+  "14472": {
+    "Description_lang": "Max Rank",
+    "Color": 13304054
+  },
+  "14473": {
+    "Description_lang": "of the Prophet",
+    "Color": -11776
+  },
+  "14479": {
+    "Description_lang": "Apprentice",
+    "Color": 16116526
+  },
+  "14480": {
+    "Description_lang": "Journeyman",
+    "Color": 16116526
+  },
+  "14481": {
+    "Description_lang": "Expert",
+    "Color": 16116526
+  },
+  "14482": {
+    "Description_lang": "Artisan",
+    "Color": 16116526
+  },
+  "14483": {
+    "Description_lang": "Scarce",
+    "Color": -7885825
+  },
+  "14527": {
+    "Description_lang": "Crafted",
+    "Color": 8845040
+  },
+  "13965": {
+    "Description_lang": "Red",
+    "Color": 65280
+  },
+  "14309": {
+    "Description_lang": "of Intellect",
+    "Color": -11776
+  },
+  "14310": {
+    "Description_lang": "of Spirit",
+    "Color": -11776
+  },
+  "14311": {
+    "Description_lang": "of Stamina",
+    "Color": -11776
+  }
+}

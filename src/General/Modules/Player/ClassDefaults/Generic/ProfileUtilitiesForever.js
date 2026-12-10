@@ -12,18 +12,22 @@ export const getHasteClassic = (stats, hasteBuff = 1.05) => {
     return (1 + stats.haste / 425 / 100) * hasteBuff;
 }
 
+export const applyConsumables = (stats) => {
+    // Lesser Mana Oil
+    stats.mp5 += 10;
+    stats.healingpower += 24
+
+    // Food
+    stats.spirit += 20;
+    
+    
+}
+
 export const applyRaidBuffs = (stats) => {
     const statBonuses = {};
     // Arcane Int
     stats.intellect += 31;
 
-    // Phys damage
-
-    // Mastery
-    statBonuses.mastery = 0.02
-
-    // Versatility
-    statBonuses.versatility = 0.03
 
     // Mark of the Wild
     stats.intellect += 16;
@@ -33,6 +37,8 @@ export const applyRaidBuffs = (stats) => {
     stats.mp5 += 40
 
     // Kings
+    stats.spirit *= 1.1
+    stats.intellect *= 1.1
     
 
     return statBonuses;

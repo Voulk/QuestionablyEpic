@@ -1054,7 +1054,7 @@ export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: stri
 
     statString +=
       statsList[ind]["val"] > 0
-        ? statName +
+        ? statsList[ind]["val"] +statName +
           " / " 
         : "";
   }

@@ -6,6 +6,8 @@ import Player from "General/Modules/Player/Player";
 import { CONSTANTS } from "General/Engine/CONSTANTS";
 import { getTitanDiscName } from "Retail/Engine/EffectFormulas/Generic/PatchEffectItems/TitanDiscBeltData"
 import { contentTypes, PlayerChars, PlayerSettings } from "globalTypes";
+import foreverBonusIDs from "Retail/Engine/ForeverBonusIDs.json";
+import itemNameDescription from "Retail/Engine/ForeverItemNameDescription.json";
 
 /**
  * This entire page is a bit of a disaster, owing mostly to how bizarrely some things are implemented in game. 
@@ -13,11 +15,13 @@ import { contentTypes, PlayerChars, PlayerSettings } from "globalTypes";
  * 
  */
 
-const stat_ids: {[key: number]: string} = {
-  36: "haste",
-  32: "crit",
-  40: "versatility",
-  49: "mastery",
+const statIDs: {[key: number]: string} = {
+    5: "intellect",
+    6: "spirit",
+    32: "crit",
+    41: "healingpower",
+    42: "spellpower",
+    43: "mp5",
 };
 
 function getPlayerServerName(lines: string[]) {
@@ -33,6 +37,7 @@ function getPlayerServerName(lines: string[]) {
   })
   return serverName;
 }
+
 
 function getPlayerServerRegion(lines: string[]) {
   let serverRegion = ""
@@ -119,7 +124,7 @@ export function processAllLines(player: Player, contentType: contentTypes, lines
         //processToken(line, player, contentType, type);
       } else {
         try {
-          const item = processItem(line, player, contentType, type, playerSettings);
+          const item = processItem(line, player, playerSettings);
           if (item) player.addActiveItem(item);
         }
         catch (e) {
@@ -190,7 +195,7 @@ function checkSimCValid(simCHeader: string[], length: number, playerClass: strin
 
 
 
-export function processItem(line: string, player: Player, contentType: contentTypes, type: string, playerSettings: PlayerSettings) {
+export function processItem(line: string, player: Player, playerSettings: PlayerSettings) {
   // Split string.
   interface ProtoItem {
     id: number;
@@ -227,9 +232,10 @@ export function processItem(line: string, player: Player, contentType: contentTy
   let gemString: string = ""; // Gem string. Just used for tooltips.
   let bonusIDS = "";
   let enchantID = 0;
-  let itemSpecial = 0;
+  let itemSuffix = 0;
   let dropLevel = -1;
   let levelOverride = 0;
+  let bonusIDData = [];
 
   let specialAllocations: {[key: string]: number} = {};
   
@@ -249,7 +255,6 @@ export function processItem(line: string, player: Player, contentType: contentTy
     else if (info.includes("id=") && !(info.includes("gem_bonus_id="))) protoItem.id = parseInt(info.split("=")[1]);
     else if (info.includes("drop_level=")) dropLevel = parseInt(info.split("=")[1]);
     else if (info.includes("ilevel=") || info.includes("ilvl=")) levelOverride = parseInt(info.split("=")[1]);
-    
   }
 
   // Grab the items base level from our item database.
@@ -260,15 +265,24 @@ export function processItem(line: string, player: Player, contentType: contentTy
   // Process our bonus ID's so that we can establish the items level and sockets / tertiaries.
   for (var k = 0; k < itemBonusIDs.length; k++) {
     let bonus_id = itemBonusIDs[k].toString();
-    let idPayload = bonus_IDs[bonus_id];
+    let idPayload = foreverBonusIDs[bonus_id];
     if (idPayload !== undefined) {
-      if ("level" in idPayload) {
-        // Do nothing. Levels are handled in getItemLevel since it's very complicated now.
-      }
+
+      idPayload.forEach(entry => {
+        if (entry.Type === 5) { // Suffix
+          itemSuffix = itemNameDescription[entry.Value_0.toString()]?.Description_lang || "";
+        }
+        else if (entry.Type === 2) { // Increases stat allocation
+            const buffedStat = statIDs[entry.Value_0]
+            specialAllocations[buffedStat] = entry.Value_1
+        }
+        else if (entry.Type === 3) { // Sets item quality
+
+        }
+      })
     }
 
   }
-
 
   
   const acceptableArmorTypes = getValidArmorTypes(player.spec);
@@ -280,13 +294,15 @@ export function processItem(line: string, player: Player, contentType: contentTy
           itemData.slot === "Offhand" ||
           (itemData.itemClass === 2 && acceptableWeaponTypes.includes(itemData.itemSubClass)))
   
-    console.log("Processing item" + protoItem.id + "at level " + protoItem.level + " is suitable: " + isSuitable)
   
   // Add the new item to our characters item collection.
   // Note that we're also verifying that the item is at least level 50 and that it exists in our item database.
   if (protoItem.level > 40 && protoItem.id !== 0 && getItem(protoItem.id, "Forever") !== "" && isSuitable) {
-    console.log(protoItem.id + " is succeeding ")
-    const statSourceId = protoItem.id;
+
+
+
+    let itemAllocations = getItemProp(protoItem.id, "stats", "Forever");
+    itemAllocations = Object.keys(specialAllocations).length > 0 ? compileStats(itemAllocations, specialAllocations) : itemAllocations;
 
     let item = new Item(protoItem.id, "", protoItem.slot, 0, "", 0, protoItem.level, bonusIDS, "Forever", 0);
     // Make some further changes to our item based on where it's located and if it's equipped.
@@ -294,6 +310,10 @@ export function processItem(line: string, player: Player, contentType: contentTy
     item.isEquipped = protoItem.itemEquipped;
 
     item.active = protoItem.itemEquipped;
+
+
+    if (itemSuffix) item.suffix = itemSuffix;
+    item.stats = calcStatsAtLevelForever(item.level, protoItem.slot, itemAllocations, protoItem.quality);
 
     // Add stats to our item based on its item allocations.
     //item.stats = calcStatsAtLevelForever(item.level, protoItem.slot, itemAllocations, protoItem.rarity);
@@ -310,6 +330,3 @@ export function processItem(line: string, player: Player, contentType: contentTy
     return null;
   }
 }
-
-
-

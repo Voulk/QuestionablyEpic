@@ -1,6 +1,6 @@
 import { CastProfile, PlayerSettings, SpellData, Stats } from "globalTypes";
 import ForeverDruidTalentData from "./ForeverDruidTalentData.json";  
-import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
+import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever, applyConsumables } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
 import { convertStatPercentagesForever } from "../../Generic/ProfileUtilitiesForever";
 import druidRawTalents from "./ForeverDruidTalentData.json";
 import { compileProfileReportingData, completeCastProfile, getSpellEntry } from "../../Generic/ProfileUtilities";
@@ -44,6 +44,8 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const spellDB = JSON.parse(JSON.stringify(specSpellDB));
     const stats = JSON.parse(JSON.stringify(rawStats));
 
+    applyConsumables(stats);
+    console.log(stats);
 
     let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};
     const reportingData: any = {};
@@ -57,10 +59,8 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
 
     // Apply Stats
-    console.log(stats);
     const state = { fightLength: 6, spec: "Restoration Druid Forever", statPercentages: convertStatPercentagesForever(stats, initialState.statBonuses, "Restoration Druid Forever"), settings: settings, talents: druidTalents};
 
-    console.log(state.statPercentages);
 
     // Cast Profile
     // Maybe use manaOverride instead of freeCast
@@ -72,7 +72,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
     completeCastProfile(castProfile, spellDB, state.statPercentages);
 
-    const manaPool = getManaPool(state.statPercentages, state.spec);
+    const manaPool = getManaPool(state.statPercentages, state.spec) + 2000;
     const rawSpiritRegen = getRawSpiritRegen(state.statPercentages, state.spec);
     const regen = rawSpiritRegen * 0.5 + state.statPercentages.mp5;
     const innervateRegen = ((rawSpiritRegen * 5) - rawSpiritRegen * 0.5) * (20 / 5)

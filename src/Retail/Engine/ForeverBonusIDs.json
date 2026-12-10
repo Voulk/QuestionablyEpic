@@ -1,0 +1,10870 @@
+{
+  "11036": [
+    {
+      "ID": 23589,
+      "Value_0": 9,
+      "Value_1": -100,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 47,
+      "OrderIndex": 0
+    }
+  ],
+  "12672": [
+    {
+      "ID": 27013,
+      "Value_0": 212548,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    }
+  ],
+  "12688": [
+    {
+      "ID": 27044,
+      "Value_0": 5,
+      "Value_1": 6000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27045,
+      "Value_0": 14296,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12689": [
+    {
+      "ID": 27046,
+      "Value_0": 6,
+      "Value_1": 6000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27047,
+      "Value_0": 14297,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12690": [
+    {
+      "ID": 27048,
+      "Value_0": 7,
+      "Value_1": 6000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27049,
+      "Value_0": 14298,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12691": [
+    {
+      "ID": 27050,
+      "Value_0": 5,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27051,
+      "Value_0": 6,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27052,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12718": [
+    {
+      "ID": 27090,
+      "Value_0": 5,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27091,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27092,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12719": [
+    {
+      "ID": 27093,
+      "Value_0": 6,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27094,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27095,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12720": [
+    {
+      "ID": 27096,
+      "Value_0": 5,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27097,
+      "Value_0": 6,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27098,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12721": [
+    {
+      "ID": 27099,
+      "Value_0": 3,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27100,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27101,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12722": [
+    {
+      "ID": 27102,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27103,
+      "Value_0": 4,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27104,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12723": [
+    {
+      "ID": 27105,
+      "Value_0": 5,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27106,
+      "Value_0": 4,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27107,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12724": [
+    {
+      "ID": 27108,
+      "Value_0": 3,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27109,
+      "Value_0": 5,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27110,
+      "Value_0": 14304,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12725": [
+    {
+      "ID": 27111,
+      "Value_0": 6,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27112,
+      "Value_0": 4,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27113,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12726": [
+    {
+      "ID": 27114,
+      "Value_0": 3,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27115,
+      "Value_0": 6,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27116,
+      "Value_0": 14306,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12727": [
+    {
+      "ID": 27117,
+      "Value_0": 3,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27118,
+      "Value_0": 4,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27119,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12728": [
+    {
+      "ID": 27120,
+      "Value_0": 3,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27121,
+      "Value_0": 14308,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12729": [
+    {
+      "ID": 27122,
+      "Value_0": 5,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27123,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12730": [
+    {
+      "ID": 27124,
+      "Value_0": 6,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27125,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12731": [
+    {
+      "ID": 27126,
+      "Value_0": 7,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27127,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12732": [
+    {
+      "ID": 27128,
+      "Value_0": 4,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27129,
+      "Value_0": 14312,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12733": [
+    {
+      "ID": 27130,
+      "Value_0": 38,
+      "Value_1": 20000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27131,
+      "Value_0": 14313,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12734": [
+    {
+      "ID": 27132,
+      "Value_0": 45,
+      "Value_1": 11700,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27133,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12735": [
+    {
+      "ID": 27160,
+      "Value_0": 42,
+      "Value_1": 7333,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27134,
+      "Value_0": 41,
+      "Value_1": 22000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27135,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12736": [
+    {
+      "ID": 27136,
+      "Value_0": 12,
+      "Value_1": 6667,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27137,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12737": [
+    {
+      "ID": 27138,
+      "Value_0": 46,
+      "Value_1": 8000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27139,
+      "Value_0": 14317,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12738": [
+    {
+      "ID": 27140,
+      "Value_0": 43,
+      "Value_1": 4000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27141,
+      "Value_0": 14318,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12739": [
+    {
+      "ID": 27142,
+      "Value_0": 3,
+      "Value_1": 3333,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27143,
+      "Value_0": 213334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27144,
+      "Value_0": 14319,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12740": [
+    {
+      "ID": 27145,
+      "Value_0": 56,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27146,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27147,
+      "Value_0": 14320,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12741": [
+    {
+      "ID": 27148,
+      "Value_0": 51,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27149,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27150,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12742": [
+    {
+      "ID": 27151,
+      "Value_0": 52,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27152,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27153,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12743": [
+    {
+      "ID": 27154,
+      "Value_0": 55,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27155,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27156,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12744": [
+    {
+      "ID": 27157,
+      "Value_0": 54,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27158,
+      "Value_0": 7,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27159,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12745": [
+    {
+      "ID": 27161,
+      "Value_0": 5,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27162,
+      "Value_0": 7,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27163,
+      "Value_0": 45,
+      "Value_1": 3725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27164,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12746": [
+    {
+      "ID": 27165,
+      "Value_0": 5,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27167,
+      "Value_0": 45,
+      "Value_1": 3725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27166,
+      "Value_0": 6,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27168,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12747": [
+    {
+      "ID": 27171,
+      "Value_0": 45,
+      "Value_1": 3725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27169,
+      "Value_0": 6,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27170,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27172,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12748": [
+    {
+      "ID": 27176,
+      "Value_0": 42,
+      "Value_1": 2341,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27175,
+      "Value_0": 41,
+      "Value_1": 7024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27173,
+      "Value_0": 5,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27174,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27177,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12749": [
+    {
+      "ID": 27178,
+      "Value_0": 5,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27181,
+      "Value_0": 42,
+      "Value_1": 2341,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27180,
+      "Value_0": 41,
+      "Value_1": 7024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27179,
+      "Value_0": 6,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27182,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12750": [
+    {
+      "ID": 27186,
+      "Value_0": 42,
+      "Value_1": 2341,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27185,
+      "Value_0": 41,
+      "Value_1": 7024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27183,
+      "Value_0": 6,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27184,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27187,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12751": [
+    {
+      "ID": 27188,
+      "Value_0": 3,
+      "Value_1": 3193,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27189,
+      "Value_0": 38,
+      "Value_1": 8212,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27190,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27191,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12752": [
+    {
+      "ID": 27192,
+      "Value_0": 3,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27193,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27194,
+      "Value_0": 4,
+      "Value_1": 3193,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27195,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12753": [
+    {
+      "ID": 27196,
+      "Value_0": 12,
+      "Value_1": 2128,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27197,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27198,
+      "Value_0": 4,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27199,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12754": [
+    {
+      "ID": 27200,
+      "Value_0": 12,
+      "Value_1": 2737,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27201,
+      "Value_0": 45,
+      "Value_1": 3725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27202,
+      "Value_0": 7,
+      "Value_1": 7266,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27203,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12755": [
+    {
+      "ID": 27204,
+      "Value_0": 45,
+      "Value_1": 3725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27205,
+      "Value_0": 7,
+      "Value_1": 7366,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27206,
+      "Value_0": 4,
+      "Value_1": 4106,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27207,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12756": [
+    {
+      "ID": 27208,
+      "Value_0": 89,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27209,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12757": [
+    {
+      "ID": 27210,
+      "Value_0": 85,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27211,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12758": [
+    {
+      "ID": 27212,
+      "Value_0": 87,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27213,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12759": [
+    {
+      "ID": 27214,
+      "Value_0": 84,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27215,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12760": [
+    {
+      "ID": 27216,
+      "Value_0": 86,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27217,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12761": [
+    {
+      "ID": 27218,
+      "Value_0": 88,
+      "Value_1": 14300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27219,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12905": [
+    {
+      "ID": 27363,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27364,
+      "Value_0": 7,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27365,
+      "Value_0": 45,
+      "Value_1": 20000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27366,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31376,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12906": [
+    {
+      "ID": 27367,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27368,
+      "Value_0": 7,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27369,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27370,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31361,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12907": [
+    {
+      "ID": 27371,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27372,
+      "Value_0": 45,
+      "Value_1": 20000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27373,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27374,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31377,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12908": [
+    {
+      "ID": 27375,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27376,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27377,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27378,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31362,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12909": [
+    {
+      "ID": 27379,
+      "Value_0": 45,
+      "Value_1": 20000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27380,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27381,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27382,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31378,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12910": [
+    {
+      "ID": 27383,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27384,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27385,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27386,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31363,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12911": [
+    {
+      "ID": 27387,
+      "Value_0": 42,
+      "Value_1": 12533,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27388,
+      "Value_0": 41,
+      "Value_1": 37600,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27389,
+      "Value_0": 5,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27390,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27391,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31379,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12912": [
+    {
+      "ID": 27392,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27393,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27394,
+      "Value_0": 5,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27395,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27396,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31364,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12913": [
+    {
+      "ID": 27397,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27398,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27399,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27400,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27401,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31365,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12914": [
+    {
+      "ID": 27402,
+      "Value_0": 5,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27403,
+      "Value_0": 42,
+      "Value_1": 12533,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27404,
+      "Value_0": 41,
+      "Value_1": 37600,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27405,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27406,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31380,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12915": [
+    {
+      "ID": 27407,
+      "Value_0": 42,
+      "Value_1": 12533,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27408,
+      "Value_0": 41,
+      "Value_1": 37600,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27409,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27410,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27411,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31381,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12916": [
+    {
+      "ID": 27412,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27413,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27414,
+      "Value_0": 6,
+      "Value_1": 5066,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27415,
+      "Value_0": 7,
+      "Value_1": 7601,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 27416,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31366,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "12917": [
+    {
+      "ID": 27418,
+      "Value_0": 5,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27417,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27419,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 31367,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 3
+    }
+  ],
+  "12918": [
+    {
+      "ID": 27421,
+      "Value_0": 5,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27420,
+      "Value_0": 45,
+      "Value_1": 20000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27422,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 31382,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 3
+    }
+  ],
+  "12919": [
+    {
+      "ID": 27426,
+      "Value_0": 5,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27423,
+      "Value_0": 42,
+      "Value_1": 12533,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27424,
+      "Value_0": 41,
+      "Value_1": 37600,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27425,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31383,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12920": [
+    {
+      "ID": 27427,
+      "Value_0": 5,
+      "Value_1": 10000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 27428,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 27429,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 27430,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31368,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "12923": [
+    {
+      "ID": 28103,
+      "Value_0": 5,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28104,
+      "Value_0": 7,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28105,
+      "Value_0": 45,
+      "Value_1": 3228,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28106,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12924": [
+    {
+      "ID": 28107,
+      "Value_0": 5,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28108,
+      "Value_0": 45,
+      "Value_1": 3228,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28109,
+      "Value_0": 6,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28110,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12925": [
+    {
+      "ID": 28111,
+      "Value_0": 42,
+      "Value_1": 2029,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28112,
+      "Value_0": 41,
+      "Value_1": 6088,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28113,
+      "Value_0": 5,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28114,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28115,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12926": [
+    {
+      "ID": 28116,
+      "Value_0": 5,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28117,
+      "Value_0": 42,
+      "Value_1": 2029,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28118,
+      "Value_0": 41,
+      "Value_1": 6088,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28119,
+      "Value_0": 6,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28120,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12927": [
+    {
+      "ID": 28121,
+      "Value_0": 42,
+      "Value_1": 2029,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28122,
+      "Value_0": 41,
+      "Value_1": 6088,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28123,
+      "Value_0": 6,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28124,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28125,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12928": [
+    {
+      "ID": 28126,
+      "Value_0": 5,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28127,
+      "Value_0": 7,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28128,
+      "Value_0": 45,
+      "Value_1": 2690,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28129,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12929": [
+    {
+      "ID": 28130,
+      "Value_0": 45,
+      "Value_1": 3228,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28131,
+      "Value_0": 6,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28132,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28133,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12930": [
+    {
+      "ID": 28134,
+      "Value_0": 5,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28135,
+      "Value_0": 45,
+      "Value_1": 2690,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28136,
+      "Value_0": 6,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28137,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12931": [
+    {
+      "ID": 28138,
+      "Value_0": 45,
+      "Value_1": 2690,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28139,
+      "Value_0": 6,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28140,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28141,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12932": [
+    {
+      "ID": 28142,
+      "Value_0": 42,
+      "Value_1": 1691,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28143,
+      "Value_0": 41,
+      "Value_1": 5074,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28144,
+      "Value_0": 5,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28145,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28146,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12933": [
+    {
+      "ID": 28147,
+      "Value_0": 5,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28148,
+      "Value_0": 42,
+      "Value_1": 1691,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28149,
+      "Value_0": 41,
+      "Value_1": 5074,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28150,
+      "Value_0": 6,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28151,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12934": [
+    {
+      "ID": 28152,
+      "Value_0": 42,
+      "Value_1": 1691,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28153,
+      "Value_0": 41,
+      "Value_1": 5074,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28154,
+      "Value_0": 6,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28155,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28156,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12935": [
+    {
+      "ID": 28157,
+      "Value_0": 3,
+      "Value_1": 2767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28158,
+      "Value_0": 38,
+      "Value_1": 7117,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28159,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28160,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12936": [
+    {
+      "ID": 28161,
+      "Value_0": 3,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28162,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28163,
+      "Value_0": 4,
+      "Value_1": 2767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28164,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12937": [
+    {
+      "ID": 28165,
+      "Value_0": 12,
+      "Value_1": 1844,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28166,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28167,
+      "Value_0": 4,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28168,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12938": [
+    {
+      "ID": 28169,
+      "Value_0": 12,
+      "Value_1": 2372,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28170,
+      "Value_0": 45,
+      "Value_1": 3228,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28171,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28172,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12939": [
+    {
+      "ID": 28173,
+      "Value_0": 45,
+      "Value_1": 3228,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28174,
+      "Value_0": 7,
+      "Value_1": 6297,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28175,
+      "Value_0": 4,
+      "Value_1": 3558,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28176,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12940": [
+    {
+      "ID": 28177,
+      "Value_0": 3,
+      "Value_1": 2306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28178,
+      "Value_0": 38,
+      "Value_1": 5931,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28179,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28180,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12941": [
+    {
+      "ID": 28181,
+      "Value_0": 3,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28182,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28183,
+      "Value_0": 4,
+      "Value_1": 2306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28184,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12942": [
+    {
+      "ID": 28185,
+      "Value_0": 12,
+      "Value_1": 1537,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28186,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28187,
+      "Value_0": 4,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28188,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12943": [
+    {
+      "ID": 28189,
+      "Value_0": 12,
+      "Value_1": 1977,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28190,
+      "Value_0": 45,
+      "Value_1": 2690,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28191,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28192,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12944": [
+    {
+      "ID": 28193,
+      "Value_0": 45,
+      "Value_1": 2690,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28194,
+      "Value_0": 7,
+      "Value_1": 5248,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28195,
+      "Value_0": 4,
+      "Value_1": 2965,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28196,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12945": [
+    {
+      "ID": 28199,
+      "Value_0": 5,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28200,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28201,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12946": [
+    {
+      "ID": 28202,
+      "Value_0": 6,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28203,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28204,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12947": [
+    {
+      "ID": 28205,
+      "Value_0": 5,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28206,
+      "Value_0": 6,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28207,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12948": [
+    {
+      "ID": 28208,
+      "Value_0": 3,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28209,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28210,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12949": [
+    {
+      "ID": 28211,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28212,
+      "Value_0": 4,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28213,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12950": [
+    {
+      "ID": 28214,
+      "Value_0": 5,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28215,
+      "Value_0": 4,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28216,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12951": [
+    {
+      "ID": 28217,
+      "Value_0": 3,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28218,
+      "Value_0": 5,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28219,
+      "Value_0": 14304,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12952": [
+    {
+      "ID": 28220,
+      "Value_0": 6,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28221,
+      "Value_0": 4,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28222,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12953": [
+    {
+      "ID": 28223,
+      "Value_0": 3,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28224,
+      "Value_0": 6,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28225,
+      "Value_0": 14306,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12954": [
+    {
+      "ID": 28226,
+      "Value_0": 3,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28227,
+      "Value_0": 4,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28228,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12955": [
+    {
+      "ID": 28229,
+      "Value_0": 5,
+      "Value_1": 7200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28230,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12956": [
+    {
+      "ID": 28231,
+      "Value_0": 3,
+      "Value_1": 7200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28232,
+      "Value_0": 14308,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12957": [
+    {
+      "ID": 28233,
+      "Value_0": 6,
+      "Value_1": 7200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28234,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12958": [
+    {
+      "ID": 28235,
+      "Value_0": 7,
+      "Value_1": 7200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28236,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12959": [
+    {
+      "ID": 28237,
+      "Value_0": 4,
+      "Value_1": 7200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28238,
+      "Value_0": 14312,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12960": [
+    {
+      "ID": 28239,
+      "Value_0": 38,
+      "Value_1": 14400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28240,
+      "Value_0": 14313,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12961": [
+    {
+      "ID": 28241,
+      "Value_0": 45,
+      "Value_1": 8424,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28242,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12962": [
+    {
+      "ID": 28243,
+      "Value_0": 42,
+      "Value_1": 5280,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28244,
+      "Value_0": 41,
+      "Value_1": 15840,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28245,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12963": [
+    {
+      "ID": 28246,
+      "Value_0": 56,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28629,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28248,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12964": [
+    {
+      "ID": 28249,
+      "Value_0": 51,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28250,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28251,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12965": [
+    {
+      "ID": 28252,
+      "Value_0": 52,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28253,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28254,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12966": [
+    {
+      "ID": 28255,
+      "Value_0": 55,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28256,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28257,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12967": [
+    {
+      "ID": 28258,
+      "Value_0": 54,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28259,
+      "Value_0": 7,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28260,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "12968": [
+    {
+      "ID": 28261,
+      "Value_0": 84,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28262,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12969": [
+    {
+      "ID": 28263,
+      "Value_0": 42,
+      "Value_1": 1461,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28264,
+      "Value_0": 41,
+      "Value_1": 4383,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28265,
+      "Value_0": 5,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28266,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28267,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12970": [
+    {
+      "ID": 28268,
+      "Value_0": 5,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28269,
+      "Value_0": 42,
+      "Value_1": 1461,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28270,
+      "Value_0": 41,
+      "Value_1": 4383,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28271,
+      "Value_0": 6,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28272,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12971": [
+    {
+      "ID": 28273,
+      "Value_0": 42,
+      "Value_1": 1461,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28274,
+      "Value_0": 41,
+      "Value_1": 4383,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28275,
+      "Value_0": 6,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28276,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28277,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "12972": [
+    {
+      "ID": 28278,
+      "Value_0": 3,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28279,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28280,
+      "Value_0": 4,
+      "Value_1": 1992,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28281,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12973": [
+    {
+      "ID": 28282,
+      "Value_0": 45,
+      "Value_1": 2324,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28283,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28284,
+      "Value_0": 4,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28285,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12974": [
+    {
+      "ID": 28286,
+      "Value_0": 12,
+      "Value_1": 4800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28287,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12975": [
+    {
+      "ID": 28288,
+      "Value_0": 12,
+      "Value_1": 1328,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28289,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28290,
+      "Value_0": 4,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28291,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12976": [
+    {
+      "ID": 28292,
+      "Value_0": 12,
+      "Value_1": 1708,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28293,
+      "Value_0": 45,
+      "Value_1": 2324,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28294,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28295,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12977": [
+    {
+      "ID": 28296,
+      "Value_0": 89,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28297,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12978": [
+    {
+      "ID": 28298,
+      "Value_0": 85,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28299,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12979": [
+    {
+      "ID": 28300,
+      "Value_0": 87,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28301,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12980": [
+    {
+      "ID": 28302,
+      "Value_0": 88,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28303,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12981": [
+    {
+      "ID": 28304,
+      "Value_0": 5,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28305,
+      "Value_0": 7,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28306,
+      "Value_0": 45,
+      "Value_1": 2324,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28307,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12982": [
+    {
+      "ID": 28308,
+      "Value_0": 5,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28309,
+      "Value_0": 45,
+      "Value_1": 2324,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28310,
+      "Value_0": 6,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28311,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12983": [
+    {
+      "ID": 28312,
+      "Value_0": 45,
+      "Value_1": 2324,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28313,
+      "Value_0": 6,
+      "Value_1": 2562,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28314,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28315,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12984": [
+    {
+      "ID": 28316,
+      "Value_0": 86,
+      "Value_1": 10296,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28317,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12985": [
+    {
+      "ID": 28318,
+      "Value_0": 3,
+      "Value_1": 1992,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28319,
+      "Value_0": 38,
+      "Value_1": 5124,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28320,
+      "Value_0": 7,
+      "Value_1": 4534,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28321,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "12986": [
+    {
+      "ID": 28322,
+      "Value_0": 52,
+      "Value_1": 4400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28323,
+      "Value_0": 14346,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12987": [
+    {
+      "ID": 28324,
+      "Value_0": 55,
+      "Value_1": 4400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28325,
+      "Value_0": 14347,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12988": [
+    {
+      "ID": 28326,
+      "Value_0": 54,
+      "Value_1": 4400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28327,
+      "Value_0": 14348,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12989": [
+    {
+      "ID": 28328,
+      "Value_0": 51,
+      "Value_1": 4400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28329,
+      "Value_0": 14345,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12992": [
+    {
+      "ID": 28332,
+      "Value_0": 56,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28333,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12993": [
+    {
+      "ID": 28334,
+      "Value_0": 52,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28335,
+      "Value_0": 14346,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12994": [
+    {
+      "ID": 28336,
+      "Value_0": 55,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28337,
+      "Value_0": 14347,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12995": [
+    {
+      "ID": 28338,
+      "Value_0": 54,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28339,
+      "Value_0": 14348,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12996": [
+    {
+      "ID": 28340,
+      "Value_0": 51,
+      "Value_1": 6666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28341,
+      "Value_0": 14345,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12997": [
+    {
+      "ID": 28342,
+      "Value_0": 56,
+      "Value_1": 3800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28343,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12998": [
+    {
+      "ID": 28344,
+      "Value_0": 52,
+      "Value_1": 3800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28345,
+      "Value_0": 14346,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "12999": [
+    {
+      "ID": 28346,
+      "Value_0": 55,
+      "Value_1": 3800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28347,
+      "Value_0": 14347,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13000": [
+    {
+      "ID": 28348,
+      "Value_0": 54,
+      "Value_1": 3800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28349,
+      "Value_0": 14348,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13001": [
+    {
+      "ID": 28350,
+      "Value_0": 51,
+      "Value_1": 3800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28351,
+      "Value_0": 14345,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13002": [
+    {
+      "ID": 28352,
+      "Value_0": 56,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28353,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13003": [
+    {
+      "ID": 28354,
+      "Value_0": 52,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28355,
+      "Value_0": 14346,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13004": [
+    {
+      "ID": 28356,
+      "Value_0": 55,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28357,
+      "Value_0": 14347,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13005": [
+    {
+      "ID": 28358,
+      "Value_0": 54,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28359,
+      "Value_0": 14348,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13006": [
+    {
+      "ID": 28360,
+      "Value_0": 51,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28361,
+      "Value_0": 14345,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13007": [
+    {
+      "ID": 28362,
+      "Value_0": 56,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28363,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13008": [
+    {
+      "ID": 28364,
+      "Value_0": 52,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28365,
+      "Value_0": 14346,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13009": [
+    {
+      "ID": 28366,
+      "Value_0": 54,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28367,
+      "Value_0": 14348,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13010": [
+    {
+      "ID": 28368,
+      "Value_0": 55,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28369,
+      "Value_0": 14347,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13011": [
+    {
+      "ID": 28370,
+      "Value_0": 51,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28371,
+      "Value_0": 14345,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13012": [
+    {
+      "ID": 28372,
+      "Value_0": 5,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28373,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28374,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13013": [
+    {
+      "ID": 28375,
+      "Value_0": 6,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28376,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28377,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13014": [
+    {
+      "ID": 28378,
+      "Value_0": 3,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28379,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28380,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13015": [
+    {
+      "ID": 28381,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28382,
+      "Value_0": 4,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28383,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13016": [
+    {
+      "ID": 28384,
+      "Value_0": 6,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28385,
+      "Value_0": 4,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28386,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13017": [
+    {
+      "ID": 28387,
+      "Value_0": 3,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28388,
+      "Value_0": 6,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28389,
+      "Value_0": 14306,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13018": [
+    {
+      "ID": 28390,
+      "Value_0": 3,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28391,
+      "Value_0": 4,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28392,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13019": [
+    {
+      "ID": 28393,
+      "Value_0": 3,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28394,
+      "Value_0": 14308,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13020": [
+    {
+      "ID": 28395,
+      "Value_0": 7,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28396,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13021": [
+    {
+      "ID": 28397,
+      "Value_0": 4,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28398,
+      "Value_0": 14312,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13022": [
+    {
+      "ID": 28399,
+      "Value_0": 38,
+      "Value_1": 17000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28400,
+      "Value_0": 14313,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13023": [
+    {
+      "ID": 28401,
+      "Value_0": 3,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28402,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28403,
+      "Value_0": 4,
+      "Value_1": 2352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28404,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13024": [
+    {
+      "ID": 28405,
+      "Value_0": 3,
+      "Value_1": 2352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28406,
+      "Value_0": 38,
+      "Value_1": 6049,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28407,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28408,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13025": [
+    {
+      "ID": 28409,
+      "Value_0": 84,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28410,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13026": [
+    {
+      "ID": 28411,
+      "Value_0": 12,
+      "Value_1": 1568,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28412,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28413,
+      "Value_0": 4,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28414,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13027": [
+    {
+      "ID": 28415,
+      "Value_0": 12,
+      "Value_1": 2016,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28416,
+      "Value_0": 45,
+      "Value_1": 2744,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28417,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28418,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13028": [
+    {
+      "ID": 28419,
+      "Value_0": 5,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28420,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28421,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13029": [
+    {
+      "ID": 28422,
+      "Value_0": 6,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28423,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28424,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13030": [
+    {
+      "ID": 28425,
+      "Value_0": 3,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28426,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28427,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13031": [
+    {
+      "ID": 28428,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28429,
+      "Value_0": 4,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28430,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13032": [
+    {
+      "ID": 28431,
+      "Value_0": 6,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28432,
+      "Value_0": 4,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28433,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13033": [
+    {
+      "ID": 28434,
+      "Value_0": 3,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28435,
+      "Value_0": 6,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28436,
+      "Value_0": 14306,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13034": [
+    {
+      "ID": 28437,
+      "Value_0": 3,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28438,
+      "Value_0": 4,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28439,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13035": [
+    {
+      "ID": 28440,
+      "Value_0": 3,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28441,
+      "Value_0": 14308,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13036": [
+    {
+      "ID": 28442,
+      "Value_0": 7,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28443,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13037": [
+    {
+      "ID": 28444,
+      "Value_0": 4,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28445,
+      "Value_0": 14312,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13038": [
+    {
+      "ID": 28446,
+      "Value_0": 38,
+      "Value_1": 15000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28447,
+      "Value_0": 14313,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13039": [
+    {
+      "ID": 28448,
+      "Value_0": 3,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28449,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28450,
+      "Value_0": 4,
+      "Value_1": 2075,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28451,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13040": [
+    {
+      "ID": 28452,
+      "Value_0": 3,
+      "Value_1": 2075,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28453,
+      "Value_0": 38,
+      "Value_1": 5338,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28454,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28455,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13041": [
+    {
+      "ID": 28456,
+      "Value_0": 84,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28457,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13042": [
+    {
+      "ID": 28458,
+      "Value_0": 12,
+      "Value_1": 1383,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28459,
+      "Value_0": 7,
+      "Value_1": 3944,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28460,
+      "Value_0": 4,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28461,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13043": [
+    {
+      "ID": 28462,
+      "Value_0": 12,
+      "Value_1": 1779,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28463,
+      "Value_0": 45,
+      "Value_1": 2421,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28464,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28465,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13044": [
+    {
+      "ID": 28466,
+      "Value_0": 5,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28467,
+      "Value_0": 6,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28468,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13045": [
+    {
+      "ID": 28469,
+      "Value_0": 5,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28470,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13046": [
+    {
+      "ID": 28471,
+      "Value_0": 6,
+      "Value_1": 7500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28472,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13047": [
+    {
+      "ID": 28473,
+      "Value_0": 42,
+      "Value_1": 1522,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28474,
+      "Value_0": 41,
+      "Value_1": 4566,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28475,
+      "Value_0": 5,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28476,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28477,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13048": [
+    {
+      "ID": 28478,
+      "Value_0": 5,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28479,
+      "Value_0": 42,
+      "Value_1": 1522,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28480,
+      "Value_0": 41,
+      "Value_1": 4566,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28481,
+      "Value_0": 6,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28482,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13049": [
+    {
+      "ID": 28483,
+      "Value_0": 42,
+      "Value_1": 1522,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28484,
+      "Value_0": 41,
+      "Value_1": 4569,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28485,
+      "Value_0": 6,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28486,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28487,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13050": [
+    {
+      "ID": 28488,
+      "Value_0": 5,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28489,
+      "Value_0": 7,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28490,
+      "Value_0": 45,
+      "Value_1": 2421,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28491,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13051": [
+    {
+      "ID": 28492,
+      "Value_0": 5,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28493,
+      "Value_0": 45,
+      "Value_1": 2421,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28494,
+      "Value_0": 6,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28495,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13052": [
+    {
+      "ID": 28496,
+      "Value_0": 45,
+      "Value_1": 2421,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28497,
+      "Value_0": 6,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28498,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28499,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13053": [
+    {
+      "ID": 28500,
+      "Value_0": 45,
+      "Value_1": 8775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28501,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13054": [
+    {
+      "ID": 28502,
+      "Value_0": 42,
+      "Value_1": 5500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28503,
+      "Value_0": 41,
+      "Value_1": 16500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28504,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13055": [
+    {
+      "ID": 28505,
+      "Value_0": 45,
+      "Value_1": 9945,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28506,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13056": [
+    {
+      "ID": 28507,
+      "Value_0": 42,
+      "Value_1": 6233,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28508,
+      "Value_0": 41,
+      "Value_1": 18700,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28509,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13057": [
+    {
+      "ID": 28510,
+      "Value_0": 89,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28511,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13058": [
+    {
+      "ID": 28512,
+      "Value_0": 85,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28513,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13059": [
+    {
+      "ID": 28514,
+      "Value_0": 87,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28515,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13060": [
+    {
+      "ID": 28516,
+      "Value_0": 84,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28517,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13061": [
+    {
+      "ID": 28518,
+      "Value_0": 86,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28519,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13062": [
+    {
+      "ID": 28520,
+      "Value_0": 88,
+      "Value_1": 12155,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28521,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13063": [
+    {
+      "ID": 28522,
+      "Value_0": 46,
+      "Value_1": 6800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28523,
+      "Value_0": 14317,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13064": [
+    {
+      "ID": 28524,
+      "Value_0": 43,
+      "Value_1": 3400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28525,
+      "Value_0": 14318,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13065": [
+    {
+      "ID": 28526,
+      "Value_0": 5,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28527,
+      "Value_0": 7,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28528,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13066": [
+    {
+      "ID": 28529,
+      "Value_0": 6,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28530,
+      "Value_0": 7,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28531,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13067": [
+    {
+      "ID": 28532,
+      "Value_0": 5,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28533,
+      "Value_0": 6,
+      "Value_1": 4444,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28534,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13068": [
+    {
+      "ID": 28535,
+      "Value_0": 5,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28536,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13069": [
+    {
+      "ID": 28537,
+      "Value_0": 6,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28538,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13070": [
+    {
+      "ID": 28539,
+      "Value_0": 42,
+      "Value_1": 1339,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28540,
+      "Value_0": 41,
+      "Value_1": 4018,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28541,
+      "Value_0": 5,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28542,
+      "Value_0": 7,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28543,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13071": [
+    {
+      "ID": 28544,
+      "Value_0": 5,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28545,
+      "Value_0": 42,
+      "Value_1": 1339,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28546,
+      "Value_0": 41,
+      "Value_1": 4018,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28547,
+      "Value_0": 6,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28548,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13072": [
+    {
+      "ID": 28549,
+      "Value_0": 42,
+      "Value_1": 1339,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28550,
+      "Value_0": 41,
+      "Value_1": 4018,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28551,
+      "Value_0": 6,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28552,
+      "Value_0": 7,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28553,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13073": [
+    {
+      "ID": 28554,
+      "Value_0": 5,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28555,
+      "Value_0": 7,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28556,
+      "Value_0": 45,
+      "Value_1": 2130,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28557,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13074": [
+    {
+      "ID": 28558,
+      "Value_0": 5,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28559,
+      "Value_0": 45,
+      "Value_1": 2130,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28560,
+      "Value_0": 6,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28561,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13075": [
+    {
+      "ID": 28562,
+      "Value_0": 45,
+      "Value_1": 2130,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28563,
+      "Value_0": 6,
+      "Value_1": 2348,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28564,
+      "Value_0": 7,
+      "Value_1": 4156,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28565,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13076": [
+    {
+      "ID": 28566,
+      "Value_0": 45,
+      "Value_1": 7722,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28567,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13077": [
+    {
+      "ID": 28568,
+      "Value_0": 42,
+      "Value_1": 4840,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28569,
+      "Value_0": 41,
+      "Value_1": 14520,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28570,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13078": [
+    {
+      "ID": 28571,
+      "Value_0": 89,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28572,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13079": [
+    {
+      "ID": 28573,
+      "Value_0": 85,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28574,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13080": [
+    {
+      "ID": 28575,
+      "Value_0": 87,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28576,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13081": [
+    {
+      "ID": 28577,
+      "Value_0": 84,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28578,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13082": [
+    {
+      "ID": 28579,
+      "Value_0": 86,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28580,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13083": [
+    {
+      "ID": 28581,
+      "Value_0": 88,
+      "Value_1": 9438,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28582,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13084": [
+    {
+      "ID": 28583,
+      "Value_0": 89,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28584,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13085": [
+    {
+      "ID": 28585,
+      "Value_0": 85,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28586,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13086": [
+    {
+      "ID": 28587,
+      "Value_0": 87,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28588,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13087": [
+    {
+      "ID": 28589,
+      "Value_0": 86,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28590,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13088": [
+    {
+      "ID": 28591,
+      "Value_0": 88,
+      "Value_1": 10725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28592,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13089": [
+    {
+      "ID": 28593,
+      "Value_0": 5,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28594,
+      "Value_0": 6,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28595,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13090": [
+    {
+      "ID": 28596,
+      "Value_0": 6,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28597,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13091": [
+    {
+      "ID": 28598,
+      "Value_0": 5,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28599,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13092": [
+    {
+      "ID": 28600,
+      "Value_0": 5,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28601,
+      "Value_0": 7,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28602,
+      "Value_0": 45,
+      "Value_1": 2744,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28603,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13093": [
+    {
+      "ID": 28604,
+      "Value_0": 5,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28605,
+      "Value_0": 45,
+      "Value_1": 2744,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28606,
+      "Value_0": 6,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28607,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13094": [
+    {
+      "ID": 28608,
+      "Value_0": 45,
+      "Value_1": 2744,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28609,
+      "Value_0": 6,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28610,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28611,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13095": [
+    {
+      "ID": 28612,
+      "Value_0": 5,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28613,
+      "Value_0": 42,
+      "Value_1": 1725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28614,
+      "Value_0": 41,
+      "Value_1": 5175,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28615,
+      "Value_0": 6,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28616,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13096": [
+    {
+      "ID": 28617,
+      "Value_0": 42,
+      "Value_1": 1725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28618,
+      "Value_0": 41,
+      "Value_1": 5175,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28619,
+      "Value_0": 5,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28620,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28621,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13097": [
+    {
+      "ID": 28622,
+      "Value_0": 42,
+      "Value_1": 1725,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28623,
+      "Value_0": 41,
+      "Value_1": 5175,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28624,
+      "Value_0": 6,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28625,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28626,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13098": [
+    {
+      "ID": 28627,
+      "Value_0": 56,
+      "Value_1": 4400,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28628,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13099": [
+    {
+      "ID": 28630,
+      "Value_0": 5,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28631,
+      "Value_0": 4,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28632,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13100": [
+    {
+      "ID": 28633,
+      "Value_0": 3,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28634,
+      "Value_0": 5,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28635,
+      "Value_0": 14304,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13101": [
+    {
+      "ID": 28636,
+      "Value_0": 5,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28637,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28638,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 31369,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 3
+    }
+  ],
+  "13102": [
+    {
+      "ID": 28639,
+      "Value_0": 5,
+      "Value_1": 8500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28640,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28641,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28642,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31370,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "13103": [
+    {
+      "ID": 28643,
+      "Value_0": 12,
+      "Value_1": 5667,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28644,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13104": [
+    {
+      "ID": 28645,
+      "Value_0": 5,
+      "Value_1": 6460,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28646,
+      "Value_0": 7,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28647,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28648,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31371,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "13105": [
+    {
+      "ID": 28649,
+      "Value_0": 5,
+      "Value_1": 6460,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28650,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28651,
+      "Value_0": 6,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28652,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31372,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "13106": [
+    {
+      "ID": 28653,
+      "Value_0": 45,
+      "Value_1": 47500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28654,
+      "Value_0": 6,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28655,
+      "Value_0": 7,
+      "Value_1": 6460,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28656,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31360,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 4
+    }
+  ],
+  "13107": [
+    {
+      "ID": 28657,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28658,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28659,
+      "Value_0": 5,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28660,
+      "Value_0": 7,
+      "Value_1": 6460,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28661,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31373,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "13108": [
+    {
+      "ID": 28662,
+      "Value_0": 5,
+      "Value_1": 6460,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28663,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28664,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28665,
+      "Value_0": 6,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28666,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31374,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "13109": [
+    {
+      "ID": 28667,
+      "Value_0": 42,
+      "Value_1": 29767,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28668,
+      "Value_0": 41,
+      "Value_1": 89300,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28669,
+      "Value_0": 6,
+      "Value_1": 4306,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28670,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28671,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    },
+    {
+      "ID": 31375,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 5
+    }
+  ],
+  "13110": [
+    {
+      "ID": 28672,
+      "Value_0": 12,
+      "Value_1": 1641,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28673,
+      "Value_0": 7,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28674,
+      "Value_0": 4,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28675,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13111": [
+    {
+      "ID": 28676,
+      "Value_0": 12,
+      "Value_1": 2111,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28677,
+      "Value_0": 45,
+      "Value_1": 2873,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28678,
+      "Value_0": 7,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28679,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13112": [
+    {
+      "ID": 28680,
+      "Value_0": 12,
+      "Value_1": 5934,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28681,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13113": [
+    {
+      "ID": 28682,
+      "Value_0": 5,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28683,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28684,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13114": [
+    {
+      "ID": 28685,
+      "Value_0": 6,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28686,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28687,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13115": [
+    {
+      "ID": 28688,
+      "Value_0": 5,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28689,
+      "Value_0": 6,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28690,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13116": [
+    {
+      "ID": 28691,
+      "Value_0": 5,
+      "Value_1": 8900,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28692,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13117": [
+    {
+      "ID": 28693,
+      "Value_0": 6,
+      "Value_1": 8900,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28694,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13118": [
+    {
+      "ID": 28695,
+      "Value_0": 7,
+      "Value_1": 8900,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28696,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13119": [
+    {
+      "ID": 28697,
+      "Value_0": 56,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28698,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28699,
+      "Value_0": 14320,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13120": [
+    {
+      "ID": 28700,
+      "Value_0": 51,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28701,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28702,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13121": [
+    {
+      "ID": 28703,
+      "Value_0": 52,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28704,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28705,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13122": [
+    {
+      "ID": 28706,
+      "Value_0": 55,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28707,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28708,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13123": [
+    {
+      "ID": 28709,
+      "Value_0": 54,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28710,
+      "Value_0": 7,
+      "Value_1": 5933,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28711,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13124": [
+    {
+      "ID": 28712,
+      "Value_0": 42,
+      "Value_1": 1806,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28713,
+      "Value_0": 41,
+      "Value_1": 5418,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28714,
+      "Value_0": 5,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28715,
+      "Value_0": 7,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28716,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13125": [
+    {
+      "ID": 28717,
+      "Value_0": 5,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28718,
+      "Value_0": 42,
+      "Value_1": 1806,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28719,
+      "Value_0": 41,
+      "Value_1": 5418,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28720,
+      "Value_0": 6,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28721,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13126": [
+    {
+      "ID": 28722,
+      "Value_0": 42,
+      "Value_1": 1806,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28723,
+      "Value_0": 41,
+      "Value_1": 5418,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28724,
+      "Value_0": 6,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28725,
+      "Value_0": 7,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28726,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13127": [
+    {
+      "ID": 28727,
+      "Value_0": 5,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28728,
+      "Value_0": 7,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28729,
+      "Value_0": 45,
+      "Value_1": 2873,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28730,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13128": [
+    {
+      "ID": 28731,
+      "Value_0": 5,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28732,
+      "Value_0": 45,
+      "Value_1": 2873,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28733,
+      "Value_0": 6,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28734,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13129": [
+    {
+      "ID": 28735,
+      "Value_0": 45,
+      "Value_1": 2873,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28736,
+      "Value_0": 6,
+      "Value_1": 3167,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28737,
+      "Value_0": 7,
+      "Value_1": 5604,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28738,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13130": [
+    {
+      "ID": 28739,
+      "Value_0": 45,
+      "Value_1": 10413,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28740,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13131": [
+    {
+      "ID": 28741,
+      "Value_0": 42,
+      "Value_1": 6526,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28742,
+      "Value_0": 41,
+      "Value_1": 19580,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28743,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13132": [
+    {
+      "ID": 28744,
+      "Value_0": 89,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28745,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13133": [
+    {
+      "ID": 28746,
+      "Value_0": 85,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28747,
+      "Value_0": 14336,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13134": [
+    {
+      "ID": 28748,
+      "Value_0": 87,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28749,
+      "Value_0": 14337,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13135": [
+    {
+      "ID": 28750,
+      "Value_0": 84,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28751,
+      "Value_0": 14338,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13136": [
+    {
+      "ID": 28752,
+      "Value_0": 86,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28753,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13137": [
+    {
+      "ID": 28754,
+      "Value_0": 88,
+      "Value_1": 12727,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28755,
+      "Value_0": 14340,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13138": [
+    {
+      "ID": 28756,
+      "Value_0": 5,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28757,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28758,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13139": [
+    {
+      "ID": 28759,
+      "Value_0": 6,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28760,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28761,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13140": [
+    {
+      "ID": 28762,
+      "Value_0": 5,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28763,
+      "Value_0": 6,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28764,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13141": [
+    {
+      "ID": 28765,
+      "Value_0": 3,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28766,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28767,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13142": [
+    {
+      "ID": 28768,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28769,
+      "Value_0": 4,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28770,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13143": [
+    {
+      "ID": 28771,
+      "Value_0": 3,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28772,
+      "Value_0": 5,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28773,
+      "Value_0": 14304,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13144": [
+    {
+      "ID": 28774,
+      "Value_0": 5,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28775,
+      "Value_0": 4,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28776,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13145": [
+    {
+      "ID": 28777,
+      "Value_0": 6,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28778,
+      "Value_0": 4,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28779,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13146": [
+    {
+      "ID": 28780,
+      "Value_0": 3,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28781,
+      "Value_0": 6,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28782,
+      "Value_0": 14306,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13147": [
+    {
+      "ID": 28783,
+      "Value_0": 3,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28784,
+      "Value_0": 4,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28785,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13148": [
+    {
+      "ID": 28786,
+      "Value_0": 3,
+      "Value_1": 7800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28787,
+      "Value_0": 14308,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13149": [
+    {
+      "ID": 28788,
+      "Value_0": 5,
+      "Value_1": 7800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28789,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13150": [
+    {
+      "ID": 28790,
+      "Value_0": 6,
+      "Value_1": 7800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28791,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13151": [
+    {
+      "ID": 28792,
+      "Value_0": 7,
+      "Value_1": 7800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28793,
+      "Value_0": 14311,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13152": [
+    {
+      "ID": 28794,
+      "Value_0": 4,
+      "Value_1": 7800,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28795,
+      "Value_0": 14312,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13153": [
+    {
+      "ID": 28796,
+      "Value_0": 38,
+      "Value_1": 15600,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28797,
+      "Value_0": 14313,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13154": [
+    {
+      "ID": 28798,
+      "Value_0": 45,
+      "Value_1": 9126,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28799,
+      "Value_0": 14314,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13155": [
+    {
+      "ID": 28800,
+      "Value_0": 42,
+      "Value_1": 5720,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28801,
+      "Value_0": 41,
+      "Value_1": 17160,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28802,
+      "Value_0": 14315,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13156": [
+    {
+      "ID": 28803,
+      "Value_0": 12,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28804,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13157": [
+    {
+      "ID": 28805,
+      "Value_0": 56,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28806,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28807,
+      "Value_0": 14344,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13158": [
+    {
+      "ID": 28808,
+      "Value_0": 51,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28809,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28810,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13159": [
+    {
+      "ID": 28811,
+      "Value_0": 52,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28812,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28813,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13160": [
+    {
+      "ID": 28814,
+      "Value_0": 55,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28815,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28816,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13161": [
+    {
+      "ID": 28817,
+      "Value_0": 54,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28818,
+      "Value_0": 7,
+      "Value_1": 5200,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28819,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13162": [
+    {
+      "ID": 28820,
+      "Value_0": 89,
+      "Value_1": 11154,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28821,
+      "Value_0": 14335,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13163": [
+    {
+      "ID": 28822,
+      "Value_0": 86,
+      "Value_1": 11154,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28823,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13164": [
+    {
+      "ID": 28824,
+      "Value_0": 5,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28825,
+      "Value_0": 7,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28826,
+      "Value_0": 45,
+      "Value_1": 2518,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28827,
+      "Value_0": 14325,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13165": [
+    {
+      "ID": 28828,
+      "Value_0": 5,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28829,
+      "Value_0": 45,
+      "Value_1": 2518,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28830,
+      "Value_0": 6,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28831,
+      "Value_0": 14326,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13166": [
+    {
+      "ID": 28832,
+      "Value_0": 45,
+      "Value_1": 2518,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28833,
+      "Value_0": 6,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28834,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28835,
+      "Value_0": 14327,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13167": [
+    {
+      "ID": 28836,
+      "Value_0": 42,
+      "Value_1": 1582,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28837,
+      "Value_0": 41,
+      "Value_1": 4748,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28838,
+      "Value_0": 5,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28839,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28840,
+      "Value_0": 14328,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13168": [
+    {
+      "ID": 28841,
+      "Value_0": 5,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28842,
+      "Value_0": 42,
+      "Value_1": 1582,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28843,
+      "Value_0": 41,
+      "Value_1": 4748,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28844,
+      "Value_0": 6,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28845,
+      "Value_0": 14473,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13169": [
+    {
+      "ID": 28846,
+      "Value_0": 42,
+      "Value_1": 1582,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28847,
+      "Value_0": 41,
+      "Value_1": 4748,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28848,
+      "Value_0": 6,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28849,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 28850,
+      "Value_0": 14329,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 4
+    }
+  ],
+  "13170": [
+    {
+      "ID": 28851,
+      "Value_0": 3,
+      "Value_1": 2158,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28852,
+      "Value_0": 38,
+      "Value_1": 5551,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28853,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28854,
+      "Value_0": 14330,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13171": [
+    {
+      "ID": 28855,
+      "Value_0": 3,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28856,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28857,
+      "Value_0": 4,
+      "Value_1": 2158,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28858,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13172": [
+    {
+      "ID": 28859,
+      "Value_0": 12,
+      "Value_1": 1439,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28860,
+      "Value_0": 7,
+      "Value_1": 4912,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28861,
+      "Value_0": 4,
+      "Value_1": 2775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28862,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13177": [
+    {
+      "ID": 28875,
+      "Value_0": 56,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28876,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28877,
+      "Value_0": 14320,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13178": [
+    {
+      "ID": 28878,
+      "Value_0": 51,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28879,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28880,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13179": [
+    {
+      "ID": 28881,
+      "Value_0": 52,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28882,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28883,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13180": [
+    {
+      "ID": 28884,
+      "Value_0": 55,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28885,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28886,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13181": [
+    {
+      "ID": 28887,
+      "Value_0": 54,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28888,
+      "Value_0": 7,
+      "Value_1": 5666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28889,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13182": [
+    {
+      "ID": 28890,
+      "Value_0": 45,
+      "Value_1": 2744,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28891,
+      "Value_0": 7,
+      "Value_1": 5352,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28892,
+      "Value_0": 4,
+      "Value_1": 3024,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28893,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13188": [
+    {
+      "ID": 28901,
+      "Value_0": 5,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28902,
+      "Value_0": 7,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28903,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13189": [
+    {
+      "ID": 28904,
+      "Value_0": 6,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28905,
+      "Value_0": 7,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28906,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13190": [
+    {
+      "ID": 28907,
+      "Value_0": 3,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28908,
+      "Value_0": 7,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28909,
+      "Value_0": 14455,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13191": [
+    {
+      "ID": 28910,
+      "Value_0": 7,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28911,
+      "Value_0": 4,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28912,
+      "Value_0": 14302,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13192": [
+    {
+      "ID": 28913,
+      "Value_0": 5,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28914,
+      "Value_0": 4,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28915,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13193": [
+    {
+      "ID": 28916,
+      "Value_0": 6,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28917,
+      "Value_0": 4,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28918,
+      "Value_0": 14305,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13194": [
+    {
+      "ID": 28919,
+      "Value_0": 3,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28920,
+      "Value_0": 4,
+      "Value_1": 3666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28921,
+      "Value_0": 14307,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13195": [
+    {
+      "ID": 28922,
+      "Value_0": 3,
+      "Value_1": 1957,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28923,
+      "Value_0": 7,
+      "Value_1": 3463,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28924,
+      "Value_0": 4,
+      "Value_1": 1522,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28925,
+      "Value_0": 14331,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13196": [
+    {
+      "ID": 28926,
+      "Value_0": 45,
+      "Value_1": 1775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28927,
+      "Value_0": 7,
+      "Value_1": 3463,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28928,
+      "Value_0": 4,
+      "Value_1": 1957,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28929,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13197": [
+    {
+      "ID": 28930,
+      "Value_0": 12,
+      "Value_1": 3667,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28931,
+      "Value_0": 14316,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13198": [
+    {
+      "ID": 28932,
+      "Value_0": 12,
+      "Value_1": 1014,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28933,
+      "Value_0": 7,
+      "Value_1": 3463,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28934,
+      "Value_0": 4,
+      "Value_1": 1957,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28935,
+      "Value_0": 14332,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13199": [
+    {
+      "ID": 28936,
+      "Value_0": 12,
+      "Value_1": 1304,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28937,
+      "Value_0": 45,
+      "Value_1": 1775,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28938,
+      "Value_0": 7,
+      "Value_1": 3463,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 28939,
+      "Value_0": 14333,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13200": [
+    {
+      "ID": 28940,
+      "Value_0": 5,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28941,
+      "Value_0": 7,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28942,
+      "Value_0": 14300,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13201": [
+    {
+      "ID": 28943,
+      "Value_0": 6,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28944,
+      "Value_0": 7,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28945,
+      "Value_0": 14301,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13202": [
+    {
+      "ID": 28946,
+      "Value_0": 5,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28947,
+      "Value_0": 6,
+      "Value_1": 3000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28948,
+      "Value_0": 14299,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13203": [
+    {
+      "ID": 28949,
+      "Value_0": 5,
+      "Value_1": 4500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28950,
+      "Value_0": 14309,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13204": [
+    {
+      "ID": 28951,
+      "Value_0": 6,
+      "Value_1": 4500,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28952,
+      "Value_0": 14310,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13205": [
+    {
+      "ID": 28953,
+      "Value_0": 3,
+      "Value_1": 1666,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 28954,
+      "Value_0": 213334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 28955,
+      "Value_0": 14319,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13455": [
+    {
+      "ID": 29376,
+      "Value_0": 215386,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29377,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13456": [
+    {
+      "ID": 29378,
+      "Value_0": 215387,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29379,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13457": [
+    {
+      "ID": 29380,
+      "Value_0": 215388,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29381,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13458": [
+    {
+      "ID": 29382,
+      "Value_0": 215389,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29383,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13459": [
+    {
+      "ID": 29384,
+      "Value_0": 215390,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29385,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13460": [
+    {
+      "ID": 29386,
+      "Value_0": 215391,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29387,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13461": [
+    {
+      "ID": 29388,
+      "Value_0": 215392,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29389,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13462": [
+    {
+      "ID": 29390,
+      "Value_0": 215393,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29391,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13463": [
+    {
+      "ID": 29392,
+      "Value_0": 215394,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29393,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13464": [
+    {
+      "ID": 29394,
+      "Value_0": 215395,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29395,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13465": [
+    {
+      "ID": 29396,
+      "Value_0": 215396,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29397,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13466": [
+    {
+      "ID": 29398,
+      "Value_0": 215397,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 23,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 29399,
+      "Value_0": 695,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 35,
+      "OrderIndex": 1
+    }
+  ],
+  "13758": [
+    {
+      "ID": 31216,
+      "Value_0": 14454,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31217,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 0,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31218,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 31219,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 55,
+      "OrderIndex": 3
+    },
+    {
+      "ID": 31220,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 56,
+      "OrderIndex": 4
+    }
+  ],
+  "13777": [
+    {
+      "ID": 31250,
+      "Value_0": 5,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31251,
+      "Value_0": 4,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31252,
+      "Value_0": 14303,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13778": [
+    {
+      "ID": 31253,
+      "Value_0": 3,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31254,
+      "Value_0": 5,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31255,
+      "Value_0": 14304,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13779": [
+    {
+      "ID": 31256,
+      "Value_0": 51,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31257,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31258,
+      "Value_0": 14321,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13780": [
+    {
+      "ID": 31259,
+      "Value_0": 52,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31260,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31261,
+      "Value_0": 14322,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13781": [
+    {
+      "ID": 31262,
+      "Value_0": 55,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31263,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31264,
+      "Value_0": 14323,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13782": [
+    {
+      "ID": 31265,
+      "Value_0": 54,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31266,
+      "Value_0": 7,
+      "Value_1": 5000,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31267,
+      "Value_0": 14324,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 2
+    }
+  ],
+  "13783": [
+    {
+      "ID": 31268,
+      "Value_0": 86,
+      "Value_1": 10714,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31269,
+      "Value_0": 14339,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 1
+    }
+  ],
+  "13784": [
+    {
+      "ID": 31270,
+      "Value_0": 45,
+      "Value_1": 2421,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31271,
+      "Value_0": 7,
+      "Value_1": 4723,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 1
+    },
+    {
+      "ID": 31272,
+      "Value_0": 4,
+      "Value_1": 2669,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 2,
+      "OrderIndex": 2
+    },
+    {
+      "ID": 31273,
+      "Value_0": 14334,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 5,
+      "OrderIndex": 3
+    }
+  ],
+  "13899": [
+    {
+      "ID": 31587,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 0,
+      "OrderIndex": 0
+    }
+  ],
+  "13914": [
+    {
+      "ID": 31609,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 181,
+      "Value_3": 111038,
+      "Type": 13,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31611,
+      "Value_0": 111082,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 27,
+      "OrderIndex": 1
+    }
+  ],
+  "13915": [
+    {
+      "ID": 31612,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 181,
+      "Value_3": 111041,
+      "Type": 13,
+      "OrderIndex": 0
+    }
+  ],
+  "13930": [
+    {
+      "ID": 31632,
+      "Value_0": 1,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 3,
+      "OrderIndex": 0
+    }
+  ],
+  "13931": [
+    {
+      "ID": 31633,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31634,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 55,
+      "OrderIndex": 1
+    }
+  ],
+  "13932": [
+    {
+      "ID": 31635,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 54,
+      "OrderIndex": 0
+    },
+    {
+      "ID": 31636,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 56,
+      "OrderIndex": 1
+    }
+  ],
+  "3407": [
+    {
+      "ID": 5022,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 15,
+      "OrderIndex": 0
+    }
+  ],
+  "3524": [
+    {
+      "ID": 5429,
+      "Value_0": 0,
+      "Value_1": 0,
+      "Value_2": 0,
+      "Value_3": 0,
+      "Type": 0,
+      "OrderIndex": 0
+    }
+  ]
+}

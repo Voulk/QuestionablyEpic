@@ -19,8 +19,9 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
   17063: ({ state, spellDB, talentValues, points }) => {
 
   },
-  17056: ({ state, spellDB, talentValues, points }) => {
-  }, // Furor
+  17003: ({ state, spellDB, talentValues, points }) => {
+    addStatPerc(state.statBonuses, "intellect", (talentValues[0] / 5) * points)
+  }, // Heart of the Wild
   17118: ({ state, spellDB, talentValues, points }) => {
   }, // Subtlety
   17069: ({ state, spellDB, talentValues, points }) => {}, // Naturalist
@@ -29,14 +30,16 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
     addStatPerc(state.statBonuses, "genericHealingMult", talentValues[0] * points)
   }, // Gift of Nature
   17106: ({ state, spellDB, talentValues, points }) => {}, // Reflection
-  414673: ({ state, spellDB, talentValues, points }) => {}, // Gift of the Earthmother
+  414673: ({ state, spellDB, talentValues, points }) => {}, // Bloom
   18562: ({ state, spellDB, talentValues, points }) => {}, // Swiftmend
   17111: ({ state, spellDB, talentValues, points }) => {
     buffSpellPerc(getAllSpellRanks(spellDB, "Rejuvenation"), talentValues[0] || 0.03 * points)
   }, // Improved Rejuvenation
   24968: ({ state, spellDB, talentValues, points }) => {}, // Tranquil Spirit
   17123: ({ state, spellDB, talentValues, points }) => {}, // Improved Tranquility
-  1309631: ({ state, spellDB, talentValues, points }) => {}, // Living Spirit
+  1309631: ({ state, spellDB, talentValues, points }) => {
+    addStatPerc(state.statBonuses, "spirit", (talentValues[0] / 3) * points)
+  }, // Living Spirit
   17116: ({ state, spellDB, talentValues, points }) => {}, // Nature's Swiftness
   17074: ({ state, spellDB, talentValues, points }) => {
     buffSpellCritChance(getAllSpellRanks(spellDB, "Regrowth"), talentValues[0] * points)

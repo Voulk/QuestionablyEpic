@@ -258,6 +258,8 @@ export default function ItemCard(props: ItemCardProps) {
     itemName = getTranslatedItemName(item.id, currentLanguage, "", gameType);
   }
 
+  if (item.suffix) itemName += " " + item.suffix;
+
   return (
     <Grid item xs={12} sm={6} md={4} lg={4} xl={3}>
       <div style={{ position: "relative" }}>
