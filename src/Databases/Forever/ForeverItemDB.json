@@ -8433,6 +8433,31 @@
         }
     },
     {
+        "name": "Blood Guard's Mail Walkers",
+        "id": 16518,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Blood Guard's Mail Walkers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_07",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 63,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 5185,
+            "intellect": 3704,
+            "spellpower": 5185,
+            "healingpower": 5185
+        }
+    },
+    {
         "name": "Legionnaire's Mail Chestpiece",
         "id": 16522,
         "quality": 3,
@@ -40241,47 +40266,27 @@
         }
     },
     {
-        "name": "Horn of Ve'han",
-        "id": 275736,
-        "quality": 3,
+        "name": "Turtle Scale Breastplate",
+        "id": 8189,
+        "quality": 2,
         "names": {
             "cn": "",
-            "en": "Horn of Ve'han",
+            "en": "Turtle Scale Breastplate",
             "ru": "",
             "es": "",
             "fr": "",
             "de": ""
         },
-        "icon": "inv_misc_horn_03",
-        "itemClass": 4,
-        "itemSubClass": 0,
-        "slot": "Neck",
-        "itemLevel": 61,
-        "stats": {
-            "stamina": 5000,
-            "hit": 6666
-        }
-    },
-    {
-        "name": "Hermit's Pauldron",
-        "id": 275737,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Hermit's Pauldron",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_shoulder_11",
+        "icon": "inv_chest_chain_12",
         "itemClass": 4,
         "itemSubClass": 3,
-        "slot": "Shoulder",
-        "itemLevel": 61,
+        "slot": "Chest",
+        "itemLevel": 42,
         "stats": {
-            "spirit": 5000,
-            "hit": 5000
+            "stamina": 5294,
+            "spellpower": 5294,
+            "healingpower": 5294,
+            "intellect": 5294
         }
     },
     {
@@ -40309,27 +40314,47 @@
         }
     },
     {
-        "name": "Turtle Scale Breastplate",
-        "id": 8189,
-        "quality": 2,
+        "name": "Hermit's Pauldron",
+        "id": 275737,
+        "quality": 3,
         "names": {
             "cn": "",
-            "en": "Turtle Scale Breastplate",
+            "en": "Hermit's Pauldron",
             "ru": "",
             "es": "",
             "fr": "",
             "de": ""
         },
-        "icon": "inv_chest_chain_12",
+        "icon": "inv_shoulder_11",
         "itemClass": 4,
         "itemSubClass": 3,
-        "slot": "Chest",
-        "itemLevel": 42,
+        "slot": "Shoulder",
+        "itemLevel": 61,
         "stats": {
-            "stamina": 5294,
-            "spellpower": 5294,
-            "healingpower": 5294,
-            "intellect": 5294
+            "spirit": 5000,
+            "hit": 5000
+        }
+    },
+    {
+        "name": "Horn of Ve'han",
+        "id": 275736,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Horn of Ve'han",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_horn_03",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 61,
+        "stats": {
+            "stamina": 5000,
+            "hit": 6666
         }
     },
     {
@@ -41053,38 +41078,6 @@
         }
     },
     {
-        "name": "Shroud of the Nathrezim",
-        "id": 18720,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Shroud of the Nathrezim",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_shoulder_23",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Shoulder",
-        "itemLevel": 63,
-        "stats": {
-            "intellect": 5926,
-            "spirit": 2962,
-            "crit": 5185,
-            "spellpower": 2592,
-            "healingpower": 2592
-        },
-        "sources": [
-            {
-                "sourceType": "dungeon",
-                "sourceName": "Stratholme: Living",
-                "sourceLabel": "Balnazzar"
-            }
-        ]
-    },
-    {
         "name": "Redemption",
         "id": 22406,
         "quality": 3,
@@ -41114,6 +41107,38 @@
                 "sourceType": "dungeon",
                 "sourceName": "Stratholme: Living",
                 "sourceLabel": "Cannon Master Willey"
+            }
+        ]
+    },
+    {
+        "name": "Shroud of the Nathrezim",
+        "id": 18720,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Shroud of the Nathrezim",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_23",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 63,
+        "stats": {
+            "intellect": 5926,
+            "spirit": 2962,
+            "crit": 5185,
+            "spellpower": 2592,
+            "healingpower": 2592
+        },
+        "sources": [
+            {
+                "sourceType": "dungeon",
+                "sourceName": "Stratholme: Living",
+                "sourceLabel": "Balnazzar"
             }
         ]
     },
@@ -41471,6 +41496,65 @@
         ]
     },
     {
+        "name": "Wild Leather Leggings",
+        "id": 8212,
+        "quality": 2,
+        "names": {
+            "cn": "",
+            "en": "Wild Leather Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_14",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 50,
+        "stats": {}
+    },
+    {
+        "name": "Wild Leather Helmet",
+        "id": 8214,
+        "quality": 2,
+        "names": {
+            "cn": "",
+            "en": "Wild Leather Helmet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_10",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 45,
+        "stats": {}
+    },
+    {
+        "name": "Green Lens",
+        "id": 10504,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Green Lens",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_44",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 49,
+        "stats": {
+            "stamina": 3571
+        }
+    },
+    {
         "name": "Dark Iron Boots",
         "id": 20039,
         "quality": 4,
@@ -41528,25 +41612,6 @@
         "stats": {}
     },
     {
-        "name": "Wild Leather Leggings",
-        "id": 8212,
-        "quality": 2,
-        "names": {
-            "cn": "",
-            "en": "Wild Leather Leggings",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_pants_14",
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Legs",
-        "itemLevel": 50,
-        "stats": {}
-    },
-    {
         "name": "Wild Leather Boots",
         "id": 8213,
         "quality": 2,
@@ -41564,46 +41629,6 @@
         "slot": "Feet",
         "itemLevel": 49,
         "stats": {}
-    },
-    {
-        "name": "Wild Leather Helmet",
-        "id": 8214,
-        "quality": 2,
-        "names": {
-            "cn": "",
-            "en": "Wild Leather Helmet",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_helmet_10",
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Head",
-        "itemLevel": 45,
-        "stats": {}
-    },
-    {
-        "name": "Green Lens",
-        "id": 10504,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Green Lens",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_helmet_44",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Head",
-        "itemLevel": 49,
-        "stats": {
-            "stamina": 3571
-        }
     },
     {
         "name": "Wild Leather Cloak",
@@ -55162,31 +55187,6 @@
         }
     },
     {
-        "name": "Blood Guard's Mail Walkers",
-        "id": 16518,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Blood Guard's Mail Walkers",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_boots_07",
-        "itemClass": 4,
-        "itemSubClass": 3,
-        "slot": "Feet",
-        "itemLevel": 63,
-        "classRestriction": "Shaman",
-        "stats": {
-            "stamina": 5185,
-            "intellect": 3704,
-            "spellpower": 5185,
-            "healingpower": 5185
-        }
-    },
-    {
         "name": "General's Silk Trousers",
         "id": 16534,
         "quality": 4,
@@ -60657,48 +60657,6 @@
         ]
     },
     {
-        "name": "Ooze Rummagers",
-        "id": 285066,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Ooze Rummagers",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Hands",
-        "itemLevel": 59,
-        "stats": {
-            "stamina": 6667,
-            "spirit": 6666
-        }
-    },
-    {
-        "name": "Wintersaber Hide Lined Gloves",
-        "id": 284266,
-        "quality": 2,
-        "names": {
-            "cn": "",
-            "en": "Wintersaber Hide Lined Gloves",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_gauntlets_27",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Hands",
-        "itemLevel": 59,
-        "stats": {
-            "stamina": 3684
-        }
-    },
-    {
         "name": "Dragonrider Boots",
         "id": 18102,
         "quality": 3,
@@ -61691,6 +61649,48 @@
         }
     },
     {
+        "name": "Wintersaber Hide Lined Gloves",
+        "id": 284266,
+        "quality": 2,
+        "names": {
+            "cn": "",
+            "en": "Wintersaber Hide Lined Gloves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_27",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 59,
+        "stats": {
+            "stamina": 3684
+        }
+    },
+    {
+        "name": "Ooze Rummagers",
+        "id": 285066,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Ooze Rummagers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 59,
+        "stats": {
+            "stamina": 6667,
+            "spirit": 6666
+        }
+    },
+    {
         "name": "Adaptive Combat Assistant",
         "id": 272437,
         "quality": 3,
@@ -62284,6 +62284,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_gauntlets_29",
         "itemClass": 4,
         "itemSubClass": 2,
         "slot": "Hands",
@@ -62567,36 +62568,6 @@
         ]
     },
     {
-        "name": "Seal of the Dawn",
-        "id": 13209,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Seal of the Dawn",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_misc_armorkit_18",
-        "itemClass": 4,
-        "itemSubClass": 0,
-        "slot": "Trinket",
-        "itemLevel": 61,
-        "effect": {
-            "type": "trinket",
-            "name": "Seal of the Dawn"
-        },
-        "stats": {},
-        "sources": [
-            {
-                "sourceType": "quest",
-                "sourceName": "Stratholme: Undead",
-                "sourceLabel": "The Active Agent"
-            }
-        ]
-    },
-    {
         "name": "Rune of the Dawn",
         "id": 19812,
         "quality": 3,
@@ -62627,28 +62598,34 @@
         ]
     },
     {
-        "name": "Satyr's Touch",
-        "id": 287036,
+        "name": "Seal of the Dawn",
+        "id": 13209,
         "quality": 3,
         "names": {
             "cn": "",
-            "en": "Satyr's Touch",
+            "en": "Seal of the Dawn",
             "ru": "",
             "es": "",
             "fr": "",
             "de": ""
         },
-        "icon": "inv_wand_07",
-        "itemClass": 2,
-        "itemSubClass": 19,
-        "slot": "1H Weapon",
-        "itemLevel": 59,
-        "stats": {
-            "stamina": 8017,
-            "hit": 4316,
-            "averageDamage": 0,
-            "weaponSwingSpeed": 1.9
-        }
+        "icon": "inv_misc_armorkit_18",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 61,
+        "effect": {
+            "type": "trinket",
+            "name": "Seal of the Dawn"
+        },
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "quest",
+                "sourceName": "Stratholme: Undead",
+                "sourceLabel": "The Active Agent"
+            }
+        ]
     },
     {
         "name": "Touch of the Depths",
@@ -62678,6 +62655,30 @@
                 "sourceLabel": "Trash dungeons"
             }
         ]
+    },
+    {
+        "name": "Satyr's Touch",
+        "id": 287036,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Satyr's Touch",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_wand_07",
+        "itemClass": 2,
+        "itemSubClass": 19,
+        "slot": "1H Weapon",
+        "itemLevel": 59,
+        "stats": {
+            "stamina": 8017,
+            "hit": 4316,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.9
+        }
     },
     {
         "name": "Glimmering Mithril Insignia",
@@ -63002,7 +63003,7 @@
         "itemLevel": 60,
         "stats": {
             "stamina": 6667,
-            "spirit": 7601,
+            "spirit": 3157,
             "hit": 5066
         }
     },
@@ -63065,9 +63066,14 @@
         "itemClass": 4,
         "itemSubClass": 2,
         "slot": "Shoulder",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Druid",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 4722,
+            "spellpower": 3888,
+            "healingpower": 3888
+        }
     },
     {
         "name": "Grovekeeper Stompers",
@@ -63096,12 +63102,12 @@
         }
     },
     {
-        "name": "Grovekeeper Mitts",
-        "id": 273889,
+        "name": "Grovekeeper Kilt",
+        "id": 273888,
         "quality": 4,
         "names": {
             "cn": "",
-            "en": "Grovekeeper Mitts",
+            "en": "Grovekeeper Kilt",
             "ru": "",
             "es": "",
             "fr": "",
@@ -63109,7 +63115,7 @@
         },
         "itemClass": 4,
         "itemSubClass": 2,
-        "slot": "Hands",
+        "slot": "Legs",
         "itemLevel": 61,
         "classRestriction": "Druid",
         "stats": {}
@@ -63148,9 +63154,15 @@
         "itemClass": 4,
         "itemSubClass": 2,
         "slot": "Legs",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Druid",
-        "stats": {}
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 3700,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
     },
     {
         "name": "Grovekeeper Handguards",
@@ -63211,6 +63223,30 @@
         "itemClass": 4,
         "itemSubClass": 2,
         "slot": "Feet",
+        "itemLevel": 60,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Grovekeeper Gauntlets",
+        "id": 273897,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Gauntlets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
         "itemLevel": 61,
         "classRestriction": "Druid",
         "stats": {}
@@ -63230,25 +63266,6 @@
         "itemClass": 4,
         "itemSubClass": 3,
         "slot": "Legs",
-        "itemLevel": 61,
-        "classRestriction": "Hunter",
-        "stats": {}
-    },
-    {
-        "name": "Wildstalker's Gauntlets",
-        "id": 273901,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Wildstalker's Gauntlets",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 3,
-        "slot": "Hands",
         "itemLevel": 61,
         "classRestriction": "Hunter",
         "stats": {}
@@ -63287,9 +63304,15 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Legs",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Mage",
-        "stats": {}
+        "stats": {
+            "stamina": 3617,
+            "intellect": 4340,
+            "spellpower": 4468,
+            "healingpower": 4468,
+            "spirit": 2127
+        }
     },
     {
         "name": "Manaflare Gloves",
@@ -63351,9 +63374,14 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Feet",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Mage",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3333,
+            "spellpower": 7500,
+            "healingpower": 7500
+        }
     },
     {
         "name": "Justice Gauntlets",
@@ -63370,25 +63398,6 @@
         "itemClass": 4,
         "itemSubClass": 4,
         "slot": "Hands",
-        "itemLevel": 61,
-        "classRestriction": "Paladin",
-        "stats": {}
-    },
-    {
-        "name": "Justice Spaulders",
-        "id": 273910,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Justice Spaulders",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 4,
-        "slot": "Shoulder",
         "itemLevel": 61,
         "classRestriction": "Paladin",
         "stats": {}
@@ -63427,9 +63436,14 @@
         "itemClass": 4,
         "itemSubClass": 4,
         "slot": "Hands",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Paladin",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
     },
     {
         "name": "Justice Epaulets",
@@ -63490,9 +63504,15 @@
         "itemClass": 4,
         "itemSubClass": 4,
         "slot": "Legs",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Paladin",
-        "stats": {}
+        "stats": {
+            "stamina": 5319,
+            "intellect": 4680,
+            "hit": 2765,
+            "spellpower": 2553,
+            "healingpower": 2553
+        }
     },
     {
         "name": "Justice Handguards",
@@ -63552,9 +63572,14 @@
         "itemClass": 4,
         "itemSubClass": 4,
         "slot": "Feet",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Paladin",
-        "stats": {}
+        "stats": {
+            "stamina": 5744,
+            "intellect": 4042,
+            "spellpower": 3191,
+            "healingpower": 3191
+        }
     },
     {
         "name": "Pants of Conviction",
@@ -63616,9 +63641,15 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Shoulder",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Priest",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 5000,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2777
+        }
     },
     {
         "name": "Treads of Conviction",
@@ -63680,9 +63711,15 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Hands",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Priest",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "mp5": 1388,
+            "healingpower": 6111
+        }
     },
     {
         "name": "Pauldrons of Conviction",
@@ -63729,25 +63766,6 @@
         "stats": {}
     },
     {
-        "name": "Grimstitch Pants",
-        "id": 273928,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Grimstitch Pants",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Legs",
-        "itemLevel": 61,
-        "classRestriction": "Rogue",
-        "stats": {}
-    },
-    {
         "name": "Grimstitch Spaulders",
         "id": 273930,
         "quality": 4,
@@ -63767,22 +63785,21 @@
         "stats": {}
     },
     {
-        "name": "Grimstitch Boots",
-        "id": 273931,
+        "name": "Spiritcaller Grips",
+        "id": 273933,
         "quality": 4,
         "names": {
             "cn": "",
-            "en": "Grimstitch Boots",
+            "en": "Spiritcaller Grips",
             "ru": "",
             "es": "",
             "fr": "",
             "de": ""
         },
         "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Feet",
+        "itemSubClass": 3,
+        "slot": "Hands",
         "itemLevel": 61,
-        "classRestriction": "Rogue",
         "stats": {}
     },
     {
@@ -63818,9 +63835,14 @@
         "itemClass": 4,
         "itemSubClass": 3,
         "slot": "Hands",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Shaman",
-        "stats": {}
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
     },
     {
         "name": "Spiritcaller Epaulets",
@@ -63881,9 +63903,16 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Legs",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Warlock",
-        "stats": {}
+        "stats": {
+            "stamina": 3617,
+            "intellect": 4255,
+            "spirit": 2340,
+            "hit": 2553,
+            "spellpower": 4468,
+            "healingpower": 4468
+        }
     },
     {
         "name": "Demonheart Gloves",
@@ -63944,9 +63973,14 @@
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Feet",
-        "itemLevel": 61,
+        "itemLevel": 60,
         "classRestriction": "Warlock",
-        "stats": {}
+        "stats": {
+            "stamina": 5833,
+            "intellect": 4444,
+            "spellpower": 5000,
+            "healingpower": 5000
+        }
     },
     {
         "name": "Gauntlets of Glory",
@@ -63963,25 +63997,6 @@
         "itemClass": 4,
         "itemSubClass": 4,
         "slot": "Hands",
-        "itemLevel": 61,
-        "classRestriction": "Warrior",
-        "stats": {}
-    },
-    {
-        "name": "Shoulders of Glory",
-        "id": 273946,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Shoulders of Glory",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 4,
-        "slot": "Shoulder",
         "itemLevel": 61,
         "classRestriction": "Warrior",
         "stats": {}
@@ -64005,25 +64020,6 @@
         "stats": {}
     },
     {
-        "name": "Handguards of Glory",
-        "id": 273949,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Handguards of Glory",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 4,
-        "slot": "Hands",
-        "itemLevel": 61,
-        "classRestriction": "Warrior",
-        "stats": {}
-    },
-    {
         "name": "Sabatons of Glory",
         "id": 273951,
         "quality": 4,
@@ -64039,100 +64035,6 @@
         "itemSubClass": 4,
         "slot": "Feet",
         "itemLevel": 61,
-        "stats": {}
-    },
-    {
-        "name": "Grovekeeper Kilt",
-        "id": 273888,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Grovekeeper Kilt",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Legs",
-        "itemLevel": 61,
-        "classRestriction": "Druid",
-        "stats": {}
-    },
-    {
-        "name": "Grovekeeper Gauntlets",
-        "id": 273897,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Grovekeeper Gauntlets",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Hands",
-        "itemLevel": 61,
-        "classRestriction": "Druid",
-        "stats": {}
-    },
-    {
-        "name": "Grovekeeper Spaulders",
-        "id": 273898,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Grovekeeper Spaulders",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Shoulder",
-        "itemLevel": 61,
-        "classRestriction": "Druid",
-        "stats": {}
-    },
-    {
-        "name": "Spiritcaller Grips",
-        "id": 273933,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Spiritcaller Grips",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 3,
-        "slot": "Hands",
-        "itemLevel": 61,
-        "stats": {}
-    },
-    {
-        "name": "Spiritcaller Spaulders",
-        "id": 273934,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Spiritcaller Spaulders",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 3,
-        "slot": "Shoulder",
-        "itemLevel": 61,
-        "classRestriction": "Shaman",
         "stats": {}
     },
     {
@@ -64940,6 +64842,29 @@
         }
     },
     {
+        "name": "Seed of Renewal",
+        "id": 219326,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Seed of Renewal",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "ability_druid_giftoftheearthmother",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 50,
+        "effect": {
+            "type": "trinket",
+            "name": "Seed of Renewal"
+        },
+        "stats": {}
+    },
+    {
         "name": "White Obsidian Wand",
         "id": 274425,
         "quality": 3,
@@ -65261,6 +65186,36 @@
         "slot": "Neck",
         "itemLevel": 60,
         "stats": {}
+    },
+    {
+        "name": "Draconic Infused Emblem",
+        "id": 22268,
+        "quality": 3,
+        "names": {
+            "cn": "",
+            "en": "Draconic Infused Emblem",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_talisman_09",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 63,
+        "effect": {
+            "type": "trinket",
+            "name": "Draconic Infused Emblem"
+        },
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "dungeon",
+                "sourceName": "Upper Blackrock Spire",
+                "sourceLabel": "General Drakkisath"
+            }
+        ]
     },
     {
         "name": "Shortsword of Vengeance",
@@ -78865,6 +78820,54 @@
         ]
     },
     {
+        "name": "Cap of the Scarlet Savant",
+        "id": 12752,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cap of the Scarlet Savant",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_59",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 62,
+        "classRestriction": "Priest",
+        "stats": {
+            "intellect": 4444,
+            "stamina": 4666,
+            "crit": 6222
+        }
+    },
+    {
+        "name": "Leggings of Arcana",
+        "id": 12756,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Leggings of Arcana",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_05",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 62,
+        "stats": {
+            "spirit": 5777,
+            "intellect": 4444,
+            "spellpower": 6000,
+            "healingpower": 6000
+        }
+    },
+    {
         "name": "Barman Shanker",
         "id": 12791,
         "quality": 3,
@@ -91254,6 +91257,78 @@
         }
     },
     {
+        "name": "Shard of the Scale",
+        "id": 17064,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shard of the Scale",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_monsterscales_15",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Shard of the Scale"
+        },
+        "stats": {
+            "mp5": 2777
+        }
+    },
+    {
+        "name": "Ancient Cornerstone Grimoire",
+        "id": 17067,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Ancient Cornerstone Grimoire",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_book_07",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Offhand",
+        "itemLevel": 65,
+        "stats": {
+            "spirit": 2592,
+            "intellect": 5000,
+            "stamina": 2962,
+            "spellpower": 7407,
+            "healingpower": 7407
+        }
+    },
+    {
+        "name": "Deathbringer",
+        "id": 17068,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Deathbringer",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_axe_09",
+        "itemClass": 2,
+        "itemSubClass": 0,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.9
+        }
+    },
+    {
         "name": "Shadowstrike",
         "id": 17074,
         "quality": 4,
@@ -91273,6 +91348,53 @@
         "stats": {
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
+        }
+    },
+    {
+        "name": "Vis'kag the Bloodletter",
+        "id": 17075,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Vis'kag the Bloodletter",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_sword_18",
+        "itemClass": 2,
+        "itemSubClass": 7,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.6
+        }
+    },
+    {
+        "name": "Sapphiron Drape",
+        "id": 17078,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Sapphiron Drape",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_16",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4074,
+            "stamina": 3333,
+            "spellpower": 5925,
+            "healingpower": 5925,
+            "crit": 2592
         }
     },
     {
@@ -92319,6 +92441,73 @@
                 "sourceLabel": "Warchief Rend Blackhand"
             }
         ]
+    },
+    {
+        "name": "Eskhandar's Right Claw",
+        "id": 18203,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eskhandar's Right Claw",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_monsterclaw_04",
+        "itemClass": 2,
+        "itemSubClass": 13,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.5
+        }
+    },
+    {
+        "name": "Eskhandar's Pelt",
+        "id": 18204,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eskhandar's Pelt",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_07",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555,
+            "crit": 5185,
+            "hit": 3703
+        }
+    },
+    {
+        "name": "Eskhandar's Collar",
+        "id": 18205,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eskhandar's Collar",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_12",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5185,
+            "crit": 5185
+        }
     },
     {
         "name": "Barbed Thorn Necklace",
@@ -96217,6 +96406,25 @@
         ]
     },
     {
+        "name": "Ring of Binding",
+        "id": 18813,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Ring of Binding",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_13",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
         "name": "Inquisitor's Shawl",
         "id": 19507,
         "quality": 3,
@@ -97130,36 +97338,6 @@
             "healingpower": 9166,
             "hit": 2778
         },
-        "sources": [
-            {
-                "sourceType": "dungeon",
-                "sourceName": "Upper Blackrock Spire",
-                "sourceLabel": "General Drakkisath"
-            }
-        ]
-    },
-    {
-        "name": "Draconic Infused Emblem",
-        "id": 22268,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Draconic Infused Emblem",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_jewelry_talisman_09",
-        "itemClass": 4,
-        "itemSubClass": 0,
-        "slot": "Trinket",
-        "itemLevel": 63,
-        "effect": {
-            "type": "trinket",
-            "name": "Draconic Infused Emblem"
-        },
-        "stats": {},
         "sources": [
             {
                 "sourceType": "dungeon",
@@ -98384,29 +98562,6 @@
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
-    },
-    {
-        "name": "Seed of Renewal",
-        "id": 219326,
-        "quality": 3,
-        "names": {
-            "cn": "",
-            "en": "Seed of Renewal",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "ability_druid_giftoftheearthmother",
-        "itemClass": 4,
-        "itemSubClass": 0,
-        "slot": "Trinket",
-        "itemLevel": 50,
-        "effect": {
-            "type": "trinket",
-            "name": "Seed of Renewal"
-        },
-        "stats": {}
     },
     {
         "name": "Knight-Lieutenant's Imbued Pauldrons",
@@ -104141,6 +104296,75 @@
             "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
+        }
+    },
+    {
+        "name": "Deceit",
+        "id": 228162,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Deceit",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 15,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3500,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.6
+        }
+    },
+    {
+        "name": "Dragonslayer's Javelin",
+        "id": 228165,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dragonslayer's Javelin",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_spear_07",
+        "itemClass": 2,
+        "itemSubClass": 16,
+        "slot": "Thrown",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5333,
+            "crit": 4666
+        }
+    },
+    {
+        "name": "Key to the Kingdom",
+        "id": 228166,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Key to the Kingdom",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_key_15",
+        "itemClass": 2,
+        "itemSubClass": 10,
+        "slot": "2H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "spirit": 3617,
+            "stamina": 5744,
+            "intellect": 4255,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 3.3
         }
     },
     {
@@ -111351,7 +111575,7 @@
             "fr": "",
             "de": ""
         },
-        "icon": "inv_hammer_05",
+        "icon": "inv_hammer_16",
         "itemClass": 2,
         "itemSubClass": 4,
         "slot": "1H Weapon",
@@ -113375,6 +113599,2589 @@
         }
     },
     {
+        "name": "Moonwoven Leggings",
+        "id": 278203,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moonwoven Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_02",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4680,
+            "intellect": 3191,
+            "mp5": 2553
+        }
+    },
+    {
+        "name": "Wildkeeper's Cord",
+        "id": 278204,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wildkeeper's Cord",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_22",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "intellect": 3888,
+            "mp5": 1388,
+            "hit": 4166
+        }
+    },
+    {
+        "name": "Dreamcaller's Visage",
+        "id": 278206,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dreamcaller's Visage",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "ability_creature_disease_04",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5744,
+            "intellect": 2765,
+            "mp5": 1702,
+            "healingpower": 8510,
+            "spellpower": 2765
+        }
+    },
+    {
+        "name": "Seed of Eternity",
+        "id": 278208,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Seed of Eternity",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "spell_lifegivingseed",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Seed of Eternity"
+        },
+        "stats": {
+            "stamina": 2777
+        }
+    },
+    {
+        "name": "Bandalar's Grasp",
+        "id": 278209,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Bandalar's Grasp",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_hand_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 13,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5500,
+            "spirit": 5000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.6
+        }
+    },
+    {
+        "name": "Moonwake Bands",
+        "id": 278210,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moonwake Bands",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_07",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "intellect": 3703,
+            "spirit": 4444,
+            "spellpower": 5555,
+            "healingpower": 5555
+        }
+    },
+    {
+        "name": "Stormroot Bindings",
+        "id": 278213,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Stormroot Bindings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_02",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "spirit": 3703,
+            "spellpower": 7777,
+            "healingpower": 7777
+        }
+    },
+    {
+        "name": "Drape of the Black Thorn",
+        "id": 278215,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Drape of the Black Thorn",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_01",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666,
+            "crit": 5185
+        }
+    },
+    {
+        "name": "Bulwark of Lost Seasons",
+        "id": 278216,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Bulwark of Lost Seasons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shield_1h_raidhyjalc60_d_01",
+        "itemClass": 4,
+        "itemSubClass": 6,
+        "slot": "Shield",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Rumination",
+        "id": 278218,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Rumination",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_sword_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 7,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.5
+        }
+    },
+    {
+        "name": "Eventide Blade",
+        "id": 278221,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eventide Blade",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_sword_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 7,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "crit": 7000,
+            "stamina": 5000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.2
+        }
+    },
+    {
+        "name": "Beastbreaker",
+        "id": 278222,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Beastbreaker",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_mace_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 4,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3500,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.9
+        }
+    },
+    {
+        "name": "Fang of the Forlorn",
+        "id": 278223,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Fang of the Forlorn",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_weapon_shortblade_54",
+        "itemClass": 2,
+        "itemSubClass": 15,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6500,
+            "spirit": 6000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.7
+        }
+    },
+    {
+        "name": "Wand of Forgotten Wails",
+        "id": 278226,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wand of Forgotten Wails",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_wand_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 19,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "spellpower": 8666,
+            "healingpower": 8666,
+            "intellect": 4666,
+            "stamina": 3333,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.0
+        }
+    },
+    {
+        "name": "Soulrip Staff",
+        "id": 278229,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Soulrip Staff",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_staff_2h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 10,
+        "slot": "2H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4468,
+            "intellect": 3191,
+            "spirit": 6595,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 3.1
+        }
+    },
+    {
+        "name": "Robe of Withered Boughs",
+        "id": 278236,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Robe of Withered Boughs",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_42",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 3617,
+            "stamina": 4255,
+            "spellpower": 6382,
+            "healingpower": 6382
+        }
+    },
+    {
+        "name": "Thornrot Treads",
+        "id": 278238,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Thornrot Treads",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_04",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "healingpower": 5000,
+            "spellpower": 1666
+        }
+    },
+    {
+        "name": "Rootbound Girdle",
+        "id": 278240,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Rootbound Girdle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_35",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5833,
+            "spellpower": 5833,
+            "healingpower": 5833,
+            "hit": 2777
+        }
+    },
+    {
+        "name": "Hood of Twisted Renewal",
+        "id": 278247,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Hood of Twisted Renewal",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_06",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 0,
+            "spirit": 4468,
+            "crit": 5957,
+            "intellect": 4468
+        }
+    },
+    {
+        "name": "Leggings of Forgotten Duty",
+        "id": 278248,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Leggings of Forgotten Duty",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_09",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 7872
+        }
+    },
+    {
+        "name": "Sporebloom Bracers",
+        "id": 278250,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Sporebloom Bracers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_12",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4814,
+            "healingpower": 9629,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Blightbark Hauberk",
+        "id": 278251,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Blightbark Hauberk",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_chain_04",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5106,
+            "spellpower": 5744,
+            "healingpower": 5744,
+            "spirit": 4468
+        }
+    },
+    {
+        "name": "Fallen Grove Sabatons",
+        "id": 278253,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Fallen Grove Sabatons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_plate_05",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5833,
+            "spirit": 3611,
+            "spellpower": 2777,
+            "healingpower": 8055
+        }
+    },
+    {
+        "name": "Footwraps of the Fallen Watch",
+        "id": 278254,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Footwraps of the Fallen Watch",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_19",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555,
+            "spellpower": 5277,
+            "healingpower": 5277,
+            "spirit": 3888
+        }
+    },
+    {
+        "name": "Echoesworn Brigandine",
+        "id": 278255,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Echoesworn Brigandine",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_plate06",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5531,
+            "intellect": 4255,
+            "healingpower": 7872,
+            "spellpower": 2553,
+            "spirit": 3829
+        }
+    },
+    {
+        "name": "Spiritbound Wristguards",
+        "id": 278257,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritbound Wristguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_06",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "spirit": 6666,
+            "healingpower": 10740,
+            "spellpower": 3703
+        }
+    },
+    {
+        "name": "Wraithfang Knives",
+        "id": 278260,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wraithfang Knives",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_throwingknife_04",
+        "itemClass": 2,
+        "itemSubClass": 16,
+        "slot": "Thrown",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4666,
+            "hit": 6666
+        }
+    },
+    {
+        "name": "Spritewing Mantle",
+        "id": 278263,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spritewing Mantle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_05",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "crit": 3888,
+            "intellect": 3888,
+            "healingpower": 6666,
+            "spellpower": 2222,
+            "stamina": 6944
+        }
+    },
+    {
+        "name": "Legionstriders",
+        "id": 278266,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Legionstriders",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_chain_06",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666,
+            "intellect": 2777
+        }
+    },
+    {
+        "name": "Legguards of the Last Stand",
+        "id": 278267,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Legguards of the Last Stand",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_plate_15",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4468,
+            "stamina": 6595,
+            "spellpower": 2978,
+            "healingpower": 2978
+        }
+    },
+    {
+        "name": "Girdle of Living Granite",
+        "id": 278268,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Girdle of Living Granite",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "haste": 5555,
+            "intellect": 4166,
+            "healingpower": 10277,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Basaltus' Seal",
+        "id": 278269,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Basaltus' Seal",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_37",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666
+        }
+    },
+    {
+        "name": "Decayer's Drape",
+        "id": 278270,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Decayer's Drape",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "hit": 3703,
+            "stamina": 2962
+        }
+    },
+    {
+        "name": "Seed of Unreason",
+        "id": 278271,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Seed of Unreason",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_necklace_01",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 65,
+        "stats": {
+            "spirit": 3333,
+            "crit": 5185
+        }
+    },
+    {
+        "name": "Belt of Restorative Gales",
+        "id": 278272,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Belt of Restorative Gales",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 3888,
+            "healingpower": 15833,
+            "spellpower": 5277,
+            "spirit": 3888
+        }
+    },
+    {
+        "name": "Summitrider Footpads",
+        "id": 278274,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Summitrider Footpads",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_07",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6111,
+            "intellect": 3888,
+            "hit": 5000,
+            "spirit": 2777
+        }
+    },
+    {
+        "name": "Libram of the Wild Sky",
+        "id": 278278,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Libram of the Wild Sky",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_book_02",
+        "itemClass": 4,
+        "itemSubClass": 7,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Tempestwing Circlet",
+        "id": 278280,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Tempestwing Circlet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_32",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 5744,
+            "stamina": 4255,
+            "crit": 4468,
+            "spellpower": 1914,
+            "healingpower": 1914
+        }
+    },
+    {
+        "name": "Girdle of Soothing Winds",
+        "id": 278295,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Girdle of Soothing Winds",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_17",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "crit": 3888,
+            "intellect": 6666,
+            "healingpower": 4166,
+            "spellpower": 1388
+        }
+    },
+    {
+        "name": "Aerieguard Breastplate",
+        "id": 278296,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Aerieguard Breastplate",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_plate14",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4680,
+            "intellect": 6595,
+            "spirit": 3617,
+            "healingpower": 4680,
+            "spellpower": 1489
+        }
+    },
+    {
+        "name": "Robe of Veiled Stars",
+        "id": 278299,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Robe of Veiled Stars",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shirt_17",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4468,
+            "intellect": 2765,
+            "healingpower": 7872,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Astral Bindings",
+        "id": 278300,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Astral Bindings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_08",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666
+        }
+    },
+    {
+        "name": "Phasewalkers",
+        "id": 278301,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Phasewalkers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_14",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4722,
+            "spellpower": 7777,
+            "healingpower": 7777
+        }
+    },
+    {
+        "name": "Prism of Duality",
+        "id": 278304,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Prism of Duality",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "ability_druid_eclipse",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Prism of Duality"
+        },
+        "stats": {
+            "hit": 3333
+        }
+    },
+    {
+        "name": "Wand of Pale Light",
+        "id": 278305,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wand of Pale Light",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_wand_1h_raidhyjalc60_d_01",
+        "itemClass": 2,
+        "itemSubClass": 19,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "healingpower": 14666,
+            "spellpower": 4666,
+            "stamina": 6666,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.7
+        }
+    },
+    {
+        "name": "Moonstep Slippers",
+        "id": 278306,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moonstep Slippers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_03",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666,
+            "mp5": 1944,
+            "healingpower": 8611,
+            "spellpower": 2777
+        }
+    },
+    {
+        "name": "Starshaper Vestments",
+        "id": 278307,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Starshaper Vestments",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_14",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4468,
+            "intellect": 6595,
+            "crit": 2978,
+            "spellpower": 3829,
+            "healingpower": 3829
+        }
+    },
+    {
+        "name": "Starfall Leggings",
+        "id": 278309,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Starfall Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_leather_01",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4468,
+            "spirit": 4680,
+            "healingpower": 8510,
+            "spellpower": 2765
+        }
+    },
+    {
+        "name": "Gauntlets of Lunar Resolve",
+        "id": 278310,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gauntlets of Lunar Resolve",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_30",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "intellect": 3055,
+            "spirit": 4166,
+            "healingpower": 9722,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Frozen Shoulderpads",
+        "id": 278312,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Frozen Shoulderpads",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_25",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 3333,
+            "stamina": 4722
+        }
+    },
+    {
+        "name": "Cowl of Winter's Grace",
+        "id": 278313,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cowl of Winter's Grace",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_21",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 4468,
+            "crit": 2978,
+            "healingpower": 5106,
+            "spellpower": 1702
+        }
+    },
+    {
+        "name": "Froststride Sabatons",
+        "id": 278316,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Froststride Sabatons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_plate_07",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5833,
+            "intellect": 4166,
+            "healingpower": 8055,
+            "spellpower": 2777
+        }
+    },
+    {
+        "name": "Shroud of Vitality",
+        "id": 278317,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shroud of Vitality",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 2962,
+            "intellect": 2592,
+            "spirit": 5185,
+            "healingpower": 12962,
+            "spellpower": 4444
+        }
+    },
+    {
+        "name": "Headdress of Enduring Faith",
+        "id": 278318,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Headdress of Enduring Faith",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_23",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4680,
+            "spirit": 6170,
+            "healingpower": 6595,
+            "spellpower": 2127,
+            "intellect": 3191
+        }
+    },
+    {
+        "name": "Waistband of Ala'ro",
+        "id": 278320,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Waistband of Ala'ro",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_31",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "intellect": 3888,
+            "hit": 2777,
+            "spellpower": 5555,
+            "healingpower": 5555
+        }
+    },
+    {
+        "name": "Snowdrift Bindings",
+        "id": 278321,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Snowdrift Bindings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_18",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6666,
+            "intellect": 4444,
+            "healingpower": 6666,
+            "spellpower": 2222,
+            "crit": 2592
+        }
+    },
+    {
+        "name": "Wildweave Pants",
+        "id": 278389,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wildweave Pants",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_07",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3829,
+            "intellect": 4893,
+            "hit": 2127,
+            "spellpower": 5531,
+            "healingpower": 5531
+        }
+    },
+    {
+        "name": "Grovemender's Cinch",
+        "id": 278392,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovemender's Cinch",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_23",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 2777,
+            "intellect": 5000,
+            "crit": 3888,
+            "healingpower": 11111,
+            "spellpower": 3611
+        }
+    },
+    {
+        "name": "Band of the Bound Wyrm",
+        "id": 278395,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Band of the Bound Wyrm",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_41",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555,
+            "hit": 4444,
+            "spellpower": 5185,
+            "healingpower": 5185
+        }
+    },
+    {
+        "name": "Despair's End",
+        "id": 278405,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Despair's End",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "spell_nature_crystalball",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Offhand",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5185,
+            "healingpower": 12222,
+            "spellpower": 4074,
+            "intellect": 4814
+        }
+    },
+    {
+        "name": "Gloves of Flourishing Grace",
+        "id": 278407,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gloves of Flourishing Grace",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_06",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6388,
+            "intellect": 3611,
+            "crit": 3888,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Chaps of Faded Reverie",
+        "id": 278408,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Chaps of Faded Reverie",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_06",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4042,
+            "mp5": 2127,
+            "healingpower": 13191,
+            "spellpower": 4468
+        }
+    },
+    {
+        "name": "Mirewoven Mitts",
+        "id": 278413,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Mirewoven Mitts",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_16",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "intellect": 3333,
+            "spirit": 3333
+        }
+    },
+    {
+        "name": "Miststalker Leggings",
+        "id": 278414,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Miststalker Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_05",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 5531,
+            "spellpower": 7659,
+            "healingpower": 7659,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Helm of the Murkwatch",
+        "id": 278417,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Helm of the Murkwatch",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "ability_mount_whitedirewolf",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 3617,
+            "spellpower": 4893,
+            "healingpower": 4893,
+            "hit": 2127,
+            "spirit": 2553
+        }
+    },
+    {
+        "name": "Old Gloomlurker Eye",
+        "id": 278419,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Old Gloomlurker Eye",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_elemental_primal_life",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Old Gloomlurker Eye"
+        },
+        "stats": {}
+    },
+    {
+        "name": "Robe of Unseen Whispers",
+        "id": 278420,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Robe of Unseen Whispers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_39",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 3829,
+            "spirit": 4042,
+            "healingpower": 8510,
+            "spellpower": 2765
+        }
+    },
+    {
+        "name": "Gloomhide Chestguard",
+        "id": 278422,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gloomhide Chestguard",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_plate07",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 3191,
+            "spirit": 6595,
+            "healingpower": 9787,
+            "spellpower": 3191,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Patient Terror Pauldrons",
+        "id": 278425,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Patient Terror Pauldrons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_22",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5277,
+            "intellect": 3888,
+            "spirit": 4444,
+            "healingpower": 6666,
+            "spellpower": 2222
+        }
+    },
+    {
+        "name": "Cincture of Possession",
+        "id": 278428,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cincture of Possession",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "intellect": 3611,
+            "spellpower": 1944,
+            "healingpower": 1944
+        }
+    },
+    {
+        "name": "Rothide Handguards",
+        "id": 278430,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Rothide Handguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_15",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "intellect": 3888,
+            "healingpower": 10277,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Pauldrons of the Hollow God",
+        "id": 278431,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Pauldrons of the Hollow God",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_14",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "intellect": 5833,
+            "hit": 4166,
+            "spellpower": 3333,
+            "healingpower": 3333
+        }
+    },
+    {
+        "name": "Loop of Lingering Echoes",
+        "id": 278433,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Loop of Lingering Echoes",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_39",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "crit": 5185,
+            "intellect": 2962
+        }
+    },
+    {
+        "name": "Specterskin Bracers",
+        "id": 278434,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Specterskin Bracers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "spirit": 4814,
+            "healingpower": 9629,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Soulwake Gauntlets",
+        "id": 278438,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Soulwake Gauntlets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_desecrated_mailglove",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "spirit": 5000,
+            "healingpower": 6666,
+            "spellpower": 2222,
+            "crit": 3888
+        }
+    },
+    {
+        "name": "Totem of The Undergrove",
+        "id": 278440,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Totem of The Undergrove",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "spell_nature_diseasecleansingtotem",
+        "itemClass": 4,
+        "itemSubClass": 9,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Dreamless Sky Epaulets",
+        "id": 278441,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dreamless Sky Epaulets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_18",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3611,
+            "intellect": 5000,
+            "hit": 2777,
+            "spellpower": 5555,
+            "healingpower": 5555
+        }
+    },
+    {
+        "name": "Sunken Spaulders",
+        "id": 278442,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Sunken Spaulders",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_01",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "spirit": 5833,
+            "crit": 3888,
+            "healingpower": 6666,
+            "spellpower": 2222
+        }
+    },
+    {
+        "name": "Lucid Slumber Leggings",
+        "id": 278448,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Lucid Slumber Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_02",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4042,
+            "intellect": 3617,
+            "spirit": 5744,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Phantomspeaker Mask",
+        "id": 278450,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Phantomspeaker Mask",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_56",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3829,
+            "intellect": 4893,
+            "spirit": 4468,
+            "healingpower": 6595,
+            "spellpower": 2127
+        }
+    },
+    {
+        "name": "Crown of Vigilance",
+        "id": 278451,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Crown of Vigilance",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_19",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4042,
+            "intellect": 5744,
+            "spirit": 3617,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Whisperchain Amulet",
+        "id": 278453,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Whisperchain Amulet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_necklace_04",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "crit": 5185,
+            "healingpower": 7407,
+            "spellpower": 2592
+        }
+    },
+    {
+        "name": "Footwraps of Serenity",
+        "id": 278455,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Footwraps of Serenity",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_05",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5833,
+            "spirit": 4722,
+            "crit": 3888,
+            "healingpower": 5555,
+            "spellpower": 1944
+        }
+    },
+    {
+        "name": "Starsong Circlet",
+        "id": 278457,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Starsong Circlet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_55",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5319,
+            "intellect": 3404,
+            "spellpower": 5957,
+            "healingpower": 5957
+        }
+    },
+    {
+        "name": "Idol of the Wild Court",
+        "id": 278460,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Idol of the Wild Court",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_relics_idolofrejuvenation",
+        "itemClass": 4,
+        "itemSubClass": 8,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Secare'alas, Edge of Shattering Skies",
+        "id": 278461,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Secare'alas, Edge of Shattering Skies",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_weapon_shortblade_39",
+        "itemClass": 2,
+        "itemSubClass": 15,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "hit": 5000,
+            "stamina": 4000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.6
+        }
+    },
+    {
+        "name": "Shriekstep Slippers",
+        "id": 278463,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shriekstep Slippers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_10",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "spirit": 5000,
+            "hit": 3333
+        }
+    },
+    {
+        "name": "Legplates of Mourning",
+        "id": 278474,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Legplates of Mourning",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_plate_03",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4042,
+            "intellect": 5319,
+            "mp5": 1702,
+            "healingpower": 6595,
+            "spellpower": 2127
+        }
+    },
+    {
+        "name": "Bark of the Scale",
+        "id": 278476,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Bark of the Scale",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_herb_nightmareseed",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Bark of the Scale"
+        },
+        "stats": {}
+    },
+    {
+        "name": "Wild God's Favor",
+        "id": 278487,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wild God's Favor",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "icon_upgradestone_beast_legendary",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Wild God's Favor"
+        },
+        "stats": {}
+    },
+    {
+        "name": "Astraea's Promise",
+        "id": 278498,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Astraea's Promise",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_31",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 75,
+        "stats": {
+            "spirit": 6333,
+            "stamina": 3333,
+            "healingpower": 13333,
+            "spellpower": 4333
+        }
+    },
+    {
+        "name": "Blackthorne Boots",
+        "id": 278501,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Blackthorne Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_11",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 75,
+        "stats": {
+            "stamina": 3000,
+            "intellect": 3000,
+            "healingpower": 9250,
+            "spellpower": 3000,
+            "spirit": 2750
+        }
+    },
+    {
+        "name": "Gharalis' Nightmare",
+        "id": 278504,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gharalis' Nightmare",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "spell_shadow_evileye",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 75,
+        "stats": {}
+    },
+    {
+        "name": "Shackles of Lost Sisters",
+        "id": 278505,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shackles of Lost Sisters",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_11",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 75,
+        "stats": {
+            "stamina": 5000,
+            "spirit": 4333,
+            "healingpower": 14000,
+            "spellpower": 4666
+        }
+    },
+    {
+        "name": "Dream Prison Shackles",
+        "id": 278507,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dream Prison Shackles",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_15",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Wrist",
+        "itemLevel": 75,
+        "stats": {
+            "spellpower": 6666,
+            "healingpower": 6666,
+            "stamina": 5666,
+            "hit": 3000
+        }
+    },
+    {
+        "name": "Last Seer's Handwraps",
+        "id": 278508,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Last Seer's Handwraps",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_23",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "intellect": 5833,
+            "spirit": 2777,
+            "healingpower": 9166,
+            "spellpower": 3055
+        }
+    },
+    {
+        "name": "Thunderwake Handguards",
+        "id": 278510,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Thunderwake Handguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_09",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "intellect": 3888,
+            "hit": 2777,
+            "spellpower": 5555,
+            "healingpower": 5555
+        }
+    },
+    {
+        "name": "Votive Ring",
+        "id": 278519,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Votive Ring",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_56",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "intellect": 3703,
+            "spirit": 4074,
+            "healingpower": 12222,
+            "spellpower": 4074
+        }
+    },
+    {
+        "name": "Moonscribe Trousers",
+        "id": 278520,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moonscribe Trousers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_12",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3617,
+            "intellect": 6595,
+            "spirit": 2127,
+            "spellpower": 5531,
+            "healingpower": 5531
+        }
+    },
+    {
+        "name": "Moon Guard Warhelm",
+        "id": 278524,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moon Guard Warhelm",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_43",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4255,
+            "crit": 4468
+        }
+    },
+    {
+        "name": "Astral Veil",
+        "id": 278539,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Astral Veil",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3703,
+            "intellect": 3703,
+            "hit": 4074,
+            "spellpower": 6666,
+            "healingpower": 6666
+        }
+    },
+    {
+        "name": "Vest of Unshackled Beasts",
+        "id": 278541,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Vest of Unshackled Beasts",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_01",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 5319,
+            "spellpower": 3829,
+            "healingpower": 3829
+        }
+    },
+    {
+        "name": "Dreamsap Wristguards",
+        "id": 278542,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dreamsap Wristguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_09",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 2592,
+            "intellect": 3703,
+            "spirit": 4074,
+            "spellpower": 4444,
+            "healingpower": 4444,
+            "hit": 3703
+        }
+    },
+    {
+        "name": "Dawnbloom Bracers",
+        "id": 278545,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dawnbloom Bracers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_03",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "intellect": 5925
+        }
+    },
+    {
+        "name": "Shockseed Amulet",
+        "id": 278546,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shockseed Amulet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_necklace_16",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4814,
+            "intellect": 3703,
+            "crit": 5185
+        }
+    },
+    {
+        "name": "Sash of the Broodmother",
+        "id": 278548,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Sash of the Broodmother",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_30",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "spirit": 4166,
+            "healingpower": 11666,
+            "spellpower": 3888
+        }
+    },
+    {
+        "name": "Matron's Call",
+        "id": 278551,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Matron's Call",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 4,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5500,
+            "spirit": 5000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.3
+        }
+    },
+    {
+        "name": "Grips of Influence",
+        "id": 278552,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grips of Influence",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4722,
+            "intellect": 3888
+        }
+    },
+    {
+        "name": "Deepscar Knucklebreaker",
+        "id": 278555,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Deepscar Knucklebreaker",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 4,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 6500,
+            "crit": 3500,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.7
+        }
+    },
+    {
         "name": "Mardenholde Armbands",
         "id": 278570,
         "quality": 3,
@@ -113394,6 +116201,593 @@
         "stats": {
             "intellect": 5000,
             "stamina": 5000
+        }
+    },
+    {
+        "name": "Auroral Epaulets",
+        "id": 278607,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Auroral Epaulets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 5833,
+            "spellpower": 7222,
+            "healingpower": 7222,
+            "hit": 2777
+        }
+    },
+    {
+        "name": "Crown of the Hollow Queen",
+        "id": 278615,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Crown of the Hollow Queen",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_27",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 3829,
+            "spellpower": 6170,
+            "healingpower": 6170
+        }
+    },
+    {
+        "name": "Snowrunners",
+        "id": 278656,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Snowrunners",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_16",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "intellect": 3611
+        }
+    },
+    {
+        "name": "Deepwell Armguards",
+        "id": 278657,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Deepwell Armguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_desecrated_platebracer",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4814,
+            "intellect": 3703,
+            "mp5": 1481,
+            "healingpower": 9629,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Crystalline Rampart",
+        "id": 278658,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Crystalline Rampart",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 6,
+        "slot": "Shield",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5185,
+            "intellect": 4074,
+            "hit": 1851,
+            "spellpower": 6666,
+            "healingpower": 6666
+        }
+    },
+    {
+        "name": "Webwoven Sash",
+        "id": 278659,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Webwoven Sash",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_07",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "spirit": 6666,
+            "spellpower": 3611,
+            "healingpower": 3611,
+            "hit": 2777
+        }
+    },
+    {
+        "name": "Garb of Endless Gleam",
+        "id": 278662,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Garb of Endless Gleam",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_12",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5531,
+            "spirit": 3829,
+            "healingpower": 6170,
+            "spellpower": 2127,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Cabochon-Stitched Leggings",
+        "id": 278663,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cabochon-Stitched Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_leather_21",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 5106,
+            "crit": 2978,
+            "spellpower": 3191,
+            "healingpower": 3191
+        }
+    },
+    {
+        "name": "Gallowsbough",
+        "id": 278664,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gallowsbough",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 10,
+        "slot": "2H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4680,
+            "intellect": 6595,
+            "spirit": 4468,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 3.3
+        }
+    },
+    {
+        "name": "Sorrow's Reflection",
+        "id": 278667,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Sorrow's Reflection",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 19,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "healingpower": 14666,
+            "spellpower": 4666,
+            "crit": 4666,
+            "stamina": 2666,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.8
+        }
+    },
+    {
+        "name": "The Tangleclaw",
+        "id": 278668,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "The Tangleclaw",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_monsterclaw_03",
+        "itemClass": 2,
+        "itemSubClass": 13,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4000,
+            "stamina": 5000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 2.4
+        }
+    },
+    {
+        "name": "Crystalheart Skullcap",
+        "id": 278914,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Crystalheart Skullcap",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 5106,
+            "spirit": 4893,
+            "healingpower": 11702,
+            "spellpower": 3829
+        }
+    },
+    {
+        "name": "Purified Loop",
+        "id": 278927,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Purified Loop",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_29",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4814,
+            "intellect": 2962
+        }
+    },
+    {
+        "name": "Manaflow Bracers",
+        "id": 278928,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflow Bracers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_12",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4074,
+            "intellect": 3333,
+            "mp5": 1851
+        }
+    },
+    {
+        "name": "Moonmist Mask",
+        "id": 278929,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Moonmist Mask",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 2978,
+            "intellect": 4042,
+            "spirit": 5744,
+            "healingpower": 6170,
+            "spellpower": 2127
+        }
+    },
+    {
+        "name": "Breastplate of the Drowned Moon",
+        "id": 278931,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Breastplate of the Drowned Moon",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_chain_11",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4893,
+            "intellect": 4893,
+            "crit": 1489,
+            "spellpower": 5744,
+            "healingpower": 5744
+        }
+    },
+    {
+        "name": "Dreadspun Legwraps",
+        "id": 278934,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dreadspun Legwraps",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_13",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4255,
+            "spirit": 4255,
+            "spellpower": 4468,
+            "healingpower": 4468,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Venomclasp Gauntlets",
+        "id": 278938,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Venomclasp Gauntlets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_10",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5000,
+            "healingpower": 8611,
+            "spellpower": 2777,
+            "crit": 3888
+        }
+    },
+    {
+        "name": "The Hanging Thread",
+        "id": 278939,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "The Hanging Thread",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "spell_nature_web",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "The Hanging Thread"
+        },
+        "stats": {}
+    },
+    {
+        "name": "Gravesilk Mantle",
+        "id": 278942,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gravesilk Mantle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_bone_taurenskull_01",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555,
+            "intellect": 4166,
+            "mp5": 1111,
+            "healingpower": 9166,
+            "spellpower": 3055
+        }
+    },
+    {
+        "name": "Hands of the Ancestors",
+        "id": 278947,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Hands of the Ancestors",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_07",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4444,
+            "spirit": 4444,
+            "healingpower": 14722,
+            "spellpower": 5000
+        }
+    },
+    {
+        "name": "Skyhowl Spaulder",
+        "id": 278959,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Skyhowl Spaulder",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_11",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 4444,
+            "spellpower": 7777,
+            "healingpower": 7777
+        }
+    },
+    {
+        "name": "Totem of Elders",
+        "id": 278963,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Totem of Elders",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_relics_totemofrebirth",
+        "itemClass": 4,
+        "itemSubClass": 9,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Barrow Bastion",
+        "id": 278992,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Barrow Bastion",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 6,
+        "slot": "Shield",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555
+        }
+    },
+    {
+        "name": "Black Court Bindings",
+        "id": 279047,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Black Court Bindings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 75,
+        "stats": {
+            "stamina": 3333,
+            "hit": 3333
         }
     },
     {
@@ -113439,6 +116833,346 @@
             "spirit": 5344,
             "spellpower": 3356,
             "healingpower": 3356
+        }
+    },
+    {
+        "name": "Shawl of the Seventh Vision",
+        "id": 279484,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shawl of the Seventh Vision",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_38",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5531,
+            "spirit": 3191,
+            "hit": 2127
+        }
+    },
+    {
+        "name": "Gloves of Unbound Thought",
+        "id": 279485,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gloves of Unbound Thought",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_gauntlets_70",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3888,
+            "intellect": 7222,
+            "crit": 1944,
+            "spellpower": 3333,
+            "healingpower": 3333
+        }
+    },
+    {
+        "name": "Shoulders of the First Priestess",
+        "id": 279487,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Shoulders of the First Priestess",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_02",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "spirit": 6666,
+            "healingpower": 9722,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Starcaller Cord",
+        "id": 279489,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Starcaller Cord",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_15",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4722,
+            "intellect": 5555,
+            "spellpower": 5000,
+            "healingpower": 5000
+        }
+    },
+    {
+        "name": "Vanguard Greathelm",
+        "id": 279490,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Vanguard Greathelm",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_helmet_03",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Head",
+        "itemLevel": 65,
+        "stats": {
+            "spellpower": 5957,
+            "healingpower": 5957,
+            "stamina": 6808,
+            "intellect": 2127
+        }
+    },
+    {
+        "name": "Stagspeaker Sash",
+        "id": 279491,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Stagspeaker Sash",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_10",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "intellect": 3333,
+            "spirit": 5833,
+            "healingpower": 8055,
+            "spellpower": 2777
+        }
+    },
+    {
+        "name": "Boots of Gentle Rain",
+        "id": 279492,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Boots of Gentle Rain",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_01",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "intellect": 4444,
+            "mp5": 1666,
+            "healingpower": 9166,
+            "spellpower": 3055
+        }
+    },
+    {
+        "name": "Vambraces of Echoing Stone",
+        "id": 279494,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Vambraces of Echoing Stone",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_04",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Wrist",
+        "itemLevel": 75,
+        "stats": {
+            "stamina": 3666,
+            "intellect": 4000,
+            "spellpower": 5333,
+            "healingpower": 5333,
+            "crit": 4666
+        }
+    },
+    {
+        "name": "Leggings of Overwhelming Power",
+        "id": 279495,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Leggings of Overwhelming Power",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_18",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 75,
+        "stats": {
+            "intellect": 3461,
+            "stamina": 2884
+        }
+    },
+    {
+        "name": "Broodweaver's Sabatons",
+        "id": 279496,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Broodweaver's Sabatons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_plate_02",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Feet",
+        "itemLevel": 75,
+        "stats": {
+            "stamina": 3750,
+            "intellect": 3500,
+            "healingpower": 16500,
+            "spellpower": 5500
+        }
+    },
+    {
+        "name": "Rootsilk Cuffs",
+        "id": 279511,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Rootsilk Cuffs",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_bracer_13",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4814,
+            "intellect": 4444,
+            "healingpower": 8148,
+            "spellpower": 2592
+        }
+    },
+    {
+        "name": "Dream's Divide",
+        "id": 279513,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Dream's Divide",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_throwingknife_06",
+        "itemClass": 2,
+        "itemSubClass": 15,
+        "slot": "1H Weapon",
+        "itemLevel": 62,
+        "stats": {
+            "stamina": 5789,
+            "intellect": 3684,
+            "hit": 5263,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.8
+        }
+    },
+    {
+        "name": "Springtide Sash",
+        "id": 279514,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Springtide Sash",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_21",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "intellect": 6666,
+            "mp5": 1111,
+            "healingpower": 6666,
+            "spellpower": 2222
+        }
+    },
+    {
+        "name": "Overgrowth Leggings",
+        "id": 279516,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Overgrowth Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_leather_12",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5106,
+            "intellect": 4468,
+            "hit": 2127,
+            "spellpower": 5744,
+            "healingpower": 5744
         }
     },
     {
@@ -114970,6 +118704,1497 @@
         ]
     },
     {
+        "name": "Manaflare Robes",
+        "id": 280450,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Robes",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 3191,
+            "hit": 2340,
+            "spellpower": 4255,
+            "healingpower": 4255,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Manaflare Gloves",
+        "id": 280451,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Gloves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 3611,
+            "intellect": 4340,
+            "spirit": 3055,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2777
+        }
+    },
+    {
+        "name": "Manaflare Boots",
+        "id": 280452,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3333,
+            "spellpower": 7500,
+            "healingpower": 7500
+        }
+    },
+    {
+        "name": "Manaflare Pants",
+        "id": 280453,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Pants",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 3617,
+            "intellect": 4340,
+            "spellpower": 4468,
+            "healingpower": 4468,
+            "spirit": 2127
+        }
+    },
+    {
+        "name": "Manaflare Mantle",
+        "id": 280454,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Mantle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Manaflare Crown",
+        "id": 280455,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Manaflare Crown",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Mage",
+        "stats": {
+            "stamina": 3829,
+            "intellect": 4468,
+            "spellpower": 5744,
+            "healingpower": 5744,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Demonheart Spaulders",
+        "id": 280882,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Spaulders",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 3888,
+            "intellect": 3700,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "crit": 3888,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Demonheart Robes",
+        "id": 280883,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Robes",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 3404,
+            "spellpower": 4255,
+            "healingpower": 4255,
+            "hit": 4255
+        }
+    },
+    {
+        "name": "Demonheart Leggings",
+        "id": 280886,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Leggings",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 3617,
+            "intellect": 4255,
+            "spirit": 2340,
+            "hit": 2553,
+            "spellpower": 4468,
+            "healingpower": 4468
+        }
+    },
+    {
+        "name": "Demonheart Skullcap",
+        "id": 280887,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Skullcap",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "hit": 2340,
+            "spellpower": 4468,
+            "healingpower": 4468
+        }
+    },
+    {
+        "name": "Demonheart Gloves",
+        "id": 280888,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Gloves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4166,
+            "crit": 3888,
+            "spellpower": 3888,
+            "healingpower": 3888
+        }
+    },
+    {
+        "name": "Demonheart Boots",
+        "id": 280889,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Demonheart Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Warlock",
+        "stats": {
+            "stamina": 5833,
+            "intellect": 4444,
+            "spellpower": 5000,
+            "healingpower": 5000
+        }
+    },
+    {
+        "name": "Robes of Conviction",
+        "id": 280912,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Robes of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3191,
+            "spirit": 3191,
+            "healingpower": 7872,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Handguards of Conviction",
+        "id": 280913,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Handguards of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "mp5": 1388,
+            "healingpower": 6111
+        }
+    },
+    {
+        "name": "Boots of Conviction",
+        "id": 280914,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Boots of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Leggings of Conviction",
+        "id": 280915,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Leggings of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4255,
+            "intellect": 3617,
+            "spirit": 4468,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Pauldrons of Conviction",
+        "id": 280917,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Pauldrons of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4444,
+            "intellect": 3333,
+            "spirit": 3888,
+            "healingpower": 9722
+        }
+    },
+    {
+        "name": "Halo of Conviction",
+        "id": 280918,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Halo of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 2978,
+            "healingpower": 8510,
+            "spellpower": 2765
+        }
+    },
+    {
+        "name": "Garb of Conviction",
+        "id": 280919,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Garb of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 3404,
+            "hit": 3700,
+            "spellpower": 4893,
+            "healingpower": 4893
+        }
+    },
+    {
+        "name": "Gloves of Conviction",
+        "id": 280920,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Gloves of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 3333,
+            "spellpower": 3333,
+            "healingpower": 3333
+        }
+    },
+    {
+        "name": "Treads of Conviction",
+        "id": 280921,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Treads of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Pants of Conviction",
+        "id": 280922,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Pants of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 2340,
+            "crit": 2978,
+            "spellpower": 3404,
+            "healingpower": 3404
+        }
+    },
+    {
+        "name": "Mantle of Conviction",
+        "id": 280923,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Mantle of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 5000,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2777
+        }
+    },
+    {
+        "name": "Crown of Conviction",
+        "id": 280924,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Crown of Conviction",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Priest",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3617,
+            "spellpower": 5744,
+            "healingpower": 5744,
+            "hit": 2553
+        }
+    },
+    {
+        "name": "Justice Gloves",
+        "id": 280931,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Gloves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Justice Treads",
+        "id": 280932,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Treads",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3333,
+            "healingpower": 5555,
+            "mp5": 1388,
+            "crit": 3888
+        }
+    },
+    {
+        "name": "Justice Legplates",
+        "id": 280933,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Legplates",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3191,
+            "healingpower": 7021,
+            "crit": 2978
+        }
+    },
+    {
+        "name": "Justice Tunic",
+        "id": 280934,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Tunic",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4255,
+            "intellect": 4468,
+            "crit": 2978,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Justice Epaulets",
+        "id": 280935,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Epaulets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 3055,
+            "healingpower": 6111,
+            "crit": 3888,
+            "spellpower": 1944
+        }
+    },
+    {
+        "name": "Justice Headpiece",
+        "id": 280936,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Headpiece",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 4468,
+            "intellect": 4340,
+            "spirit": 2978,
+            "healingpower": 8510,
+            "spellpower": 2765
+        }
+    },
+    {
+        "name": "Justice Greathelm",
+        "id": 280937,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Greathelm",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5744,
+            "intellect": 4255,
+            "spellpower": 4255,
+            "healingpower": 4255
+        }
+    },
+    {
+        "name": "Justice Handguards",
+        "id": 280938,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Handguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5319,
+            "intellect": 3888,
+            "spellpower": 5555,
+            "healingpower": 5555
+        }
+    },
+    {
+        "name": "Justice Sabatons",
+        "id": 280939,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Sabatons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5744,
+            "intellect": 4042,
+            "spellpower": 3191,
+            "healingpower": 3191
+        }
+    },
+    {
+        "name": "Justice Legguards",
+        "id": 280940,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Legguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5319,
+            "intellect": 4680,
+            "hit": 2765
+        }
+    },
+    {
+        "name": "Justice Chestguard",
+        "id": 280941,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Chestguard",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5744,
+            "intellect": 4042,
+            "spellpower": 3191,
+            "healingpower": 3191
+        }
+    },
+    {
+        "name": "Justice Pauldrons",
+        "id": 280942,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Justice Pauldrons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Paladin",
+        "stats": {
+            "stamina": 5744,
+            "intellect": 4042,
+            "spellpower": 3191,
+            "healingpower": 3191
+        }
+    },
+    {
+        "name": "Spiritcaller Epaulets",
+        "id": 280944,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Epaulets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 3700,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Spiritcaller Greaves",
+        "id": 280945,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Greaves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "healingpower": 10277,
+            "spellpower": 3333
+        }
+    },
+    {
+        "name": "Spiritcaller Pants",
+        "id": 280947,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Pants",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 2978,
+            "crit": 2978,
+            "healingpower": 5106
+        }
+    },
+    {
+        "name": "Spiritcaller Gauntlets",
+        "id": 280949,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Gauntlets",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Spiritcaller Breastplate",
+        "id": 280950,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Breastplate",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 3700,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Spiritcaller Helmet",
+        "id": 280951,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Helmet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "spellpower": 7021,
+            "healingpower": 7021,
+            "mp5": 1063
+        }
+    },
+    {
+        "name": "Spiritcaller Gloves",
+        "id": 280958,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Gloves",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Spiritcaller Boots",
+        "id": 280959,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3333,
+            "spellpower": 7500,
+            "healingpower": 7500
+        }
+    },
+    {
+        "name": "Spiritcaller Kilt",
+        "id": 280960,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Kilt",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spellpower": 6170,
+            "healingpower": 6170
+        }
+    },
+    {
+        "name": "Spiritcaller Embrace",
+        "id": 280961,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Embrace",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "crit": 2978,
+            "spirit": 2553
+        }
+    },
+    {
+        "name": "Spiritcaller Mantle",
+        "id": 280962,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Mantle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spellpower": 3611,
+            "healingpower": 3611,
+            "crit": 3888
+        }
+    },
+    {
+        "name": "Spiritcaller Headdress",
+        "id": 280963,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Spiritcaller Headdress",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Shaman",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 2553,
+            "hit": 2127,
+            "spellpower": 4893,
+            "healingpower": 4893
+        }
+    },
+    {
+        "name": "Grovekeeper Handguards",
+        "id": 280965,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Handguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 2222,
+            "crit": 3888,
+            "healingpower": 4166
+        }
+    },
+    {
+        "name": "Grovekeeper Boots",
+        "id": 280967,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 6325,
+            "healingpower": 7222,
+            "spellpower": 2500
+        }
+    },
+    {
+        "name": "Grovekeeper Legguards",
+        "id": 280971,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Legguards",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 3700,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Grovekeeper Chestguard",
+        "id": 280974,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Chestguard",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spirit": 3700,
+            "healingpower": 7446,
+            "spellpower": 2553
+        }
+    },
+    {
+        "name": "Grovekeeper Pauldrons",
+        "id": 280976,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Pauldrons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "healingpower": 7222,
+            "mp5": 1111
+        }
+    },
+    {
+        "name": "Grovekeeper Cover",
+        "id": 280977,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Cover",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "healingpower": 7021,
+            "mp5": 1063
+        }
+    },
+    {
+        "name": "Grovekeeper Cowl",
+        "id": 280998,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Cowl",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Head",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4893,
+            "intellect": 4340,
+            "hit": 2127,
+            "spellpower": 3829,
+            "healingpower": 3829,
+            "spirit": 2765
+        }
+    },
+    {
+        "name": "Grovekeeper Shoulderpads",
+        "id": 280999,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Shoulderpads",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 4722,
+            "spellpower": 3888,
+            "healingpower": 3888
+        }
+    },
+    {
+        "name": "Grovekeeper Vest",
+        "id": 281000,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Vest",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3405,
+            "spellpower": 3829,
+            "healingpower": 3829,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Grovekeeper Trousers",
+        "id": 281001,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Trousers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spellpower": 4680,
+            "healingpower": 4680,
+            "spirit": 2978
+        }
+    },
+    {
+        "name": "Grovekeeper Stompers",
+        "id": 281002,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Stompers",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4340,
+            "intellect": 3700,
+            "spirit": 3333,
+            "spellpower": 3888,
+            "healingpower": 3888,
+            "hit": 2645
+        }
+    },
+    {
+        "name": "Grovekeeper Grips",
+        "id": 281003,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Grovekeeper Grips",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Hands",
+        "itemLevel": 65,
+        "classRestriction": "Druid",
+        "stats": {
+            "stamina": 4523,
+            "intellect": 4340,
+            "spellpower": 6111,
+            "healingpower": 6111
+        }
+    },
+    {
         "name": "Rusthowl's Worn Collar",
         "id": 281598,
         "quality": 2,
@@ -115467,6 +120692,29 @@
         "itemLevel": 53,
         "stats": {
             "stamina": 7601
+        }
+    },
+    {
+        "name": "Eluvi'tor",
+        "id": 284042,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eluvi'tor",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "trade_archaeology_engravedscimitarpommel",
+        "itemClass": 2,
+        "itemSubClass": 7,
+        "slot": "1H Weapon",
+        "itemLevel": 52,
+        "stats": {
+            "spirit": 5000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.5
         }
     },
     {

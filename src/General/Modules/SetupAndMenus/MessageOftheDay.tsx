@@ -5,9 +5,11 @@ export default function MessageOfTheDay({ gameType = "Retail" }) {
   const messageOfTheDay: string[] = gameType === "Retail" ?
    [
     "QE is updated for 12.1."
-  ] : 
+  ] : gameType === "Classic" ?
   [
     "The Siege of Orgrimmar update is now live. Please report any bugs you find to the QE Live Discord.",
+  ] : [
+    "QE Forever is now live for Resto Druid in an Alpha state. Please report any bugs to the QE discord."
   ]
 ;
   if (messageOfTheDay.length === 0) return;

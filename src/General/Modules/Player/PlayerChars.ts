@@ -29,6 +29,7 @@ export function createPlayerChars(importedSpec?: string): PlayerChars {
       let index = 0;
       if (playerChars.length !== 0) {
         playerChars.forEach(function (player: any) {
+          if (["Discipline Priest Forever", "Holy Paladin Forever", "Holy Priest Forever", "Restoration Shaman Forever"].includes(player.spec)) return;
           let newChar = new Player(player.charName, player.spec, index, player.region, player.realm, player.race, player.statWeights, player.gameType);
           if (player.activeModelID) newChar.initializeModels(player.activeModelID.Raid, player.activeModelID.Dungeon);
           if (player.savedPTRString) newChar.savedPTRString = player.savedPTRString;

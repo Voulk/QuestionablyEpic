@@ -15,6 +15,7 @@ import {
 } from "@mui/material";
 import { runSimC } from "General/Items/GearImport/SimCImportEngine";
 import { runClassicGearImport } from "General/Items/GearImport/ClassicImportEngine";
+import { runSimCForever} from "General/Items/GearImport/ForeverImportEngine";
 import { useSelector } from "react-redux";
 import { styled } from "@mui/system";
 
@@ -58,8 +59,9 @@ export default function SimCraftInput(props) {
 
   const handleSubmit = () => {
       if (gameType === "Retail") runSimC(simC, props.player, contentType, setErrorMessage, props.simcSnack, handleClose, setSimC, playerSettings, props.allChars, autoUpgradeVault, autoUpgradeAll, autoCatalyze); // Add autoUpgradeVault here.
-      else runClassicGearImport(simC, props.player, contentType, setErrorMessage, props.simcSnack, handleClose, setSimC, props.allChars, autoUpgradeAll, gameType);
-  };
+      else if (gameType === "Classic") runClassicGearImport(simC, props.player, contentType, setErrorMessage, props.simcSnack, handleClose, setSimC, props.allChars, autoUpgradeAll, gameType);
+      else if (gameType === "Forever") runSimCForever(simC, props.player, "Raid", setErrorMessage, props.simcSnack, handleClose, setSimC, playerSettings, props.allChars);
+    };
 
   return (
     <div>
