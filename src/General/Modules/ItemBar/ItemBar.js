@@ -355,6 +355,7 @@ export default function ItemBar(props) {
 
     { label: "Endgame Dungeons", value: -1, gameType: "Forever", source: "Dungeons", icon: "retailDungeonIcon" },
     { label: "Endgame Quests", value: -1, gameType: "Forever", source: "Quests", icon: "totNormal" },
+    { label: "Raids", value: -1, gameType: "Forever", source: "Raids", icon: "totHeroic" },
     { label: "Pix Xizzix", value: -1, gameType: "Forever", source: "Pix", icon: "celestialVendor" },
   ]
 

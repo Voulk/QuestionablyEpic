@@ -91279,7 +91279,14 @@
         },
         "stats": {
             "mp5": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Ancient Cornerstone Grimoire",
@@ -91304,7 +91311,14 @@
             "stamina": 2962,
             "spellpower": 7407,
             "healingpower": 7407
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Deathbringer",
@@ -91326,7 +91340,14 @@
         "stats": {
             "averageDamage": 0,
             "weaponSwingSpeed": 2.9
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Shadowstrike",
@@ -91370,7 +91391,14 @@
         "stats": {
             "averageDamage": 0,
             "weaponSwingSpeed": 2.6
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Sapphiron Drape",
@@ -91395,7 +91423,14 @@
             "spellpower": 5925,
             "healingpower": 5925,
             "crit": 2592
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Forcestone Buckler",
@@ -92485,7 +92520,14 @@
             "stamina": 5555,
             "crit": 5185,
             "hit": 3703
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Eskhandar's Collar",
@@ -92507,7 +92549,14 @@
         "stats": {
             "stamina": 5185,
             "crit": 5185
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Barbed Thorn Necklace",
@@ -96422,7 +96471,14 @@
         "itemSubClass": 0,
         "slot": "Finger",
         "itemLevel": 65,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Inquisitor's Shawl",
@@ -104318,7 +104374,14 @@
             "stamina": 3500,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.6
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Dragonslayer's Javelin",
@@ -104340,7 +104403,14 @@
         "stats": {
             "stamina": 5333,
             "crit": 4666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Key to the Kingdom",
@@ -104363,9 +104433,18 @@
             "spirit": 3617,
             "stamina": 5744,
             "intellect": 4255,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Knowledge of the Timbermaw",
@@ -113619,7 +113698,14 @@
             "stamina": 4680,
             "intellect": 3191,
             "mp5": 2553
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Wildkeeper's Cord",
@@ -113643,7 +113729,14 @@
             "intellect": 3888,
             "mp5": 1388,
             "hit": 4166
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Dreamcaller's Visage",
@@ -113668,7 +113761,14 @@
             "mp5": 1702,
             "healingpower": 8510,
             "spellpower": 2765
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Seed of Eternity",
@@ -113693,7 +113793,14 @@
         },
         "stats": {
             "stamina": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Bandalar's Grasp",
@@ -113715,9 +113822,18 @@
         "stats": {
             "stamina": 5500,
             "spirit": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.6
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Moonwake Bands",
@@ -113742,7 +113858,14 @@
             "spirit": 4444,
             "spellpower": 5555,
             "healingpower": 5555
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Stormroot Bindings",
@@ -113766,7 +113889,14 @@
             "spirit": 3703,
             "spellpower": 7777,
             "healingpower": 7777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Drape of the Black Thorn",
@@ -113788,7 +113918,14 @@
         "stats": {
             "stamina": 6666,
             "crit": 5185
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Bulwark of Lost Seasons",
@@ -113807,7 +113944,14 @@
         "itemSubClass": 6,
         "slot": "Shield",
         "itemLevel": 65,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Rumination",
@@ -113829,7 +113973,14 @@
         "stats": {
             "averageDamage": 0,
             "weaponSwingSpeed": 2.5
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Eventide Blade",
@@ -113853,7 +114004,14 @@
             "stamina": 5000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.2
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Beastbreaker",
@@ -113926,7 +114084,14 @@
             "stamina": 3333,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Soulrip Staff",
@@ -113949,9 +114114,18 @@
             "stamina": 4468,
             "intellect": 3191,
             "spirit": 6595,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.1
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Kathris the Haunted"
+            }
+        ]
     },
     {
         "name": "Robe of Withered Boughs",
@@ -113975,7 +114149,14 @@
             "stamina": 4255,
             "spellpower": 6382,
             "healingpower": 6382
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Thornrot Treads",
@@ -113998,7 +114179,14 @@
             "stamina": 5000,
             "healingpower": 5000,
             "spellpower": 1666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Rootbound Girdle",
@@ -114022,7 +114210,14 @@
             "spellpower": 5833,
             "healingpower": 5833,
             "hit": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Hood of Twisted Renewal",
@@ -114046,7 +114241,14 @@
             "spirit": 4468,
             "crit": 5957,
             "intellect": 4468
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Leggings of Forgotten Duty",
@@ -114067,7 +114269,14 @@
         "itemLevel": 65,
         "stats": {
             "stamina": 7872
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Sporebloom Bracers",
@@ -114090,7 +114299,14 @@
             "stamina": 4814,
             "healingpower": 9629,
             "spellpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Blightbark Hauberk",
@@ -114114,7 +114330,14 @@
             "spellpower": 5744,
             "healingpower": 5744,
             "spirit": 4468
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Fallen Grove Sabatons",
@@ -114138,7 +114361,14 @@
             "spirit": 3611,
             "spellpower": 2777,
             "healingpower": 8055
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Footwraps of the Fallen Watch",
@@ -114162,7 +114392,14 @@
             "spellpower": 5277,
             "healingpower": 5277,
             "spirit": 3888
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Echoesworn Brigandine",
@@ -114211,7 +114448,14 @@
             "spirit": 6666,
             "healingpower": 10740,
             "spellpower": 3703
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Wraithfang Knives",
@@ -114233,7 +114477,14 @@
         "stats": {
             "stamina": 4666,
             "hit": 6666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Spritewing Mantle",
@@ -114280,7 +114531,14 @@
         "stats": {
             "stamina": 6666,
             "intellect": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Legguards of the Last Stand",
@@ -114304,7 +114562,14 @@
             "stamina": 6595,
             "spellpower": 2978,
             "healingpower": 2978
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Girdle of Living Granite",
@@ -114348,7 +114613,14 @@
         "itemLevel": 65,
         "stats": {
             "stamina": 6666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Decayer's Drape",
@@ -114369,7 +114641,14 @@
         "stats": {
             "hit": 3703,
             "stamina": 2962
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Seed of Unreason",
@@ -114391,7 +114670,14 @@
         "stats": {
             "spirit": 3333,
             "crit": 5185
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Belt of Restorative Gales",
@@ -114405,6 +114691,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_belt_cloth_raidpriesthyjalc60_d_01",
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Waist",
@@ -114414,7 +114701,14 @@
             "healingpower": 15833,
             "spellpower": 5277,
             "spirit": 3888
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Sylvestris Dusksong"
+            }
+        ]
     },
     {
         "name": "Summitrider Footpads",
@@ -114457,7 +114751,14 @@
         "itemSubClass": 7,
         "slot": "Relics & Wands",
         "itemLevel": 65,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Sylvestris Dusksong"
+            }
+        ]
     },
     {
         "name": "Tempestwing Circlet",
@@ -114482,7 +114783,14 @@
             "crit": 4468,
             "spellpower": 1914,
             "healingpower": 1914
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Sylvestris Dusksong"
+            }
+        ]
     },
     {
         "name": "Girdle of Soothing Winds",
@@ -114556,7 +114864,14 @@
             "intellect": 2765,
             "healingpower": 7872,
             "spellpower": 2553
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Astral Bindings",
@@ -114577,7 +114892,14 @@
         "itemLevel": 65,
         "stats": {
             "stamina": 6666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Phasewalkers",
@@ -114600,7 +114922,14 @@
             "intellect": 4722,
             "spellpower": 7777,
             "healingpower": 7777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Prism of Duality",
@@ -114625,7 +114954,14 @@
         },
         "stats": {
             "hit": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Wand of Pale Light",
@@ -114650,7 +114986,14 @@
             "stamina": 6666,
             "averageDamage": 0,
             "weaponSwingSpeed": 1.7
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Moonstep Slippers",
@@ -114674,7 +115017,14 @@
             "mp5": 1944,
             "healingpower": 8611,
             "spellpower": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Starshaper Vestments",
@@ -114699,7 +115049,14 @@
             "crit": 2978,
             "spellpower": 3829,
             "healingpower": 3829
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Starfall Leggings",
@@ -114723,7 +115080,14 @@
             "spirit": 4680,
             "healingpower": 8510,
             "spellpower": 2765
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Gauntlets of Lunar Resolve",
@@ -114748,7 +115112,14 @@
             "spirit": 4166,
             "healingpower": 9722,
             "spellpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Frozen Shoulderpads",
@@ -114770,7 +115141,14 @@
         "stats": {
             "intellect": 3333,
             "stamina": 4722
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Cowl of Winter's Grace",
@@ -114795,7 +115173,14 @@
             "crit": 2978,
             "healingpower": 5106,
             "spellpower": 1702
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Froststride Sabatons",
@@ -114833,6 +115218,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_cape_leather_raiddruidhyjalc60_d_01",
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Back",
@@ -114843,7 +115229,14 @@
             "spirit": 5185,
             "healingpower": 12962,
             "spellpower": 4444
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Headdress of Enduring Faith",
@@ -114868,7 +115261,14 @@
             "healingpower": 6595,
             "spellpower": 2127,
             "intellect": 3191
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Waistband of Ala'ro",
@@ -114893,7 +115293,14 @@
             "hit": 2777,
             "spellpower": 5555,
             "healingpower": 5555
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Snowdrift Bindings",
@@ -114943,7 +115350,14 @@
             "hit": 2127,
             "spellpower": 5531,
             "healingpower": 5531
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Tracker Stillwind"
+            }
+        ]
     },
     {
         "name": "Grovemender's Cinch",
@@ -115038,7 +115452,14 @@
             "healingpower": 12222,
             "spellpower": 4074,
             "intellect": 4814
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Nythus the Dreambound"
+            }
+        ]
     },
     {
         "name": "Gloves of Flourishing Grace",
@@ -115063,7 +115484,14 @@
             "crit": 3888,
             "healingpower": 7222,
             "spellpower": 2500
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Council of Thorns"
+            }
+        ]
     },
     {
         "name": "Chaps of Faded Reverie",
@@ -115110,7 +115538,14 @@
             "stamina": 5000,
             "intellect": 3333,
             "spirit": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Miststalker Leggings",
@@ -115134,7 +115569,14 @@
             "spellpower": 7659,
             "healingpower": 7659,
             "crit": 2978
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Helm of the Murkwatch",
@@ -115160,7 +115602,14 @@
             "healingpower": 4893,
             "hit": 2127,
             "spirit": 2553
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Old Gloomlurker Eye",
@@ -115183,7 +115632,14 @@
             "type": "trinket",
             "name": "Old Gloomlurker Eye"
         },
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Robe of Unseen Whispers",
@@ -115208,7 +115664,14 @@
             "spirit": 4042,
             "healingpower": 8510,
             "spellpower": 2765
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Gloomhide Chestguard",
@@ -115233,7 +115696,14 @@
             "healingpower": 9787,
             "spellpower": 3191,
             "crit": 2978
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Patient Terror Pauldrons",
@@ -115258,7 +115728,14 @@
             "spirit": 4444,
             "healingpower": 6666,
             "spellpower": 2222
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Cincture of Possession",
@@ -115281,7 +115758,14 @@
             "intellect": 3611,
             "spellpower": 1944,
             "healingpower": 1944
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Rothide Handguards",
@@ -115330,7 +115814,14 @@
             "hit": 4166,
             "spellpower": 3333,
             "healingpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Loop of Lingering Echoes",
@@ -115366,6 +115857,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_bracer_cloth_raidpriesthyjalc60_d_01",
         "itemClass": 4,
         "itemSubClass": 1,
         "slot": "Wrist",
@@ -115375,7 +115867,14 @@
             "spirit": 4814,
             "healingpower": 9629,
             "spellpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Soulwake Gauntlets",
@@ -115419,7 +115918,14 @@
         "itemSubClass": 9,
         "slot": "Relics & Wands",
         "itemLevel": 65,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Dreamless Sky Epaulets",
@@ -115444,7 +115950,14 @@
             "hit": 2777,
             "spellpower": 5555,
             "healingpower": 5555
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Nythus the Dreambound"
+            }
+        ]
     },
     {
         "name": "Sunken Spaulders",
@@ -115469,7 +115982,14 @@
             "crit": 3888,
             "healingpower": 6666,
             "spellpower": 2222
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Leggings of Ancient Council",
@@ -115494,7 +116014,14 @@
             "crit": 4468,
             "spellpower": 4893,
             "healingpower": 4893
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Council of Thorns"
+            }
+        ]
     },
     {
         "name": "Lucid Slumber Leggings",
@@ -115544,7 +116071,14 @@
             "spirit": 4468,
             "healingpower": 6595,
             "spellpower": 2127
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Kathris the Haunted"
+            }
+        ]
     },
     {
         "name": "Crown of Vigilance",
@@ -115593,7 +116127,14 @@
             "crit": 5185,
             "healingpower": 7407,
             "spellpower": 2592
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Kathris the Haunted"
+            }
+        ]
     },
     {
         "name": "Astralthorn Dagger",
@@ -115663,7 +116204,14 @@
             "stamina": 5555,
             "intellect": 2777,
             "spirit": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Council of Thorns"
+            }
+        ]
     },
     {
         "name": "Starsong Circlet",
@@ -115752,7 +116300,14 @@
         "stats": {
             "spirit": 5000,
             "hit": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Kathris the Haunted"
+            }
+        ]
     },
     {
         "name": "Legplates of Mourning",
@@ -115777,7 +116332,14 @@
             "mp5": 1702,
             "healingpower": 6595,
             "spellpower": 2127
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Kathris the Haunted"
+            }
+        ]
     },
     {
         "name": "Bark of the Scale",
@@ -115939,7 +116501,14 @@
         "itemSubClass": 0,
         "slot": "Neck",
         "itemLevel": 75,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Shackles of Lost Sisters",
@@ -116012,7 +116581,14 @@
             "spirit": 2777,
             "healingpower": 9166,
             "spellpower": 3055
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Thunderwake Handguards",
@@ -116037,7 +116613,14 @@
             "hit": 2777,
             "spellpower": 5555,
             "healingpower": 5555
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Old Gloomlurker"
+            }
+        ]
     },
     {
         "name": "Votive Ring",
@@ -116062,7 +116645,14 @@
             "spirit": 4074,
             "healingpower": 12222,
             "spellpower": 4074
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Bandalar"
+            }
+        ]
     },
     {
         "name": "Moonscribe Trousers",
@@ -116087,7 +116677,14 @@
             "spirit": 2127,
             "spellpower": 5531,
             "healingpower": 5531
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Footpads of the Sisterhood",
@@ -116134,7 +116731,14 @@
         "stats": {
             "stamina": 4255,
             "crit": 4468
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Anara Chillwind"
+            }
+        ]
     },
     {
         "name": "Astral Veil",
@@ -116158,7 +116762,14 @@
             "hit": 4074,
             "spellpower": 6666,
             "healingpower": 6666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Vest of Unshackled Beasts",
@@ -116182,7 +116793,14 @@
             "intellect": 5319,
             "spellpower": 3829,
             "healingpower": 3829
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Dreamsap Wristguards",
@@ -116208,7 +116826,14 @@
             "spellpower": 4444,
             "healingpower": 4444,
             "hit": 3703
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Elder Minderel"
+            }
+        ]
     },
     {
         "name": "Dawnbloom Bracers",
@@ -116230,7 +116855,14 @@
         "stats": {
             "stamina": 4444,
             "intellect": 5925
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Shockseed Amulet",
@@ -116253,7 +116885,14 @@
             "stamina": 4814,
             "intellect": 3703,
             "crit": 5185
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Sylvestris Dusksong"
+            }
+        ]
     },
     {
         "name": "Sash of the Broodmother",
@@ -116277,7 +116916,14 @@
             "spirit": 4166,
             "healingpower": 11666,
             "spellpower": 3888
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Matron's Call",
@@ -116291,6 +116937,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_mace_08",
         "itemClass": 2,
         "itemSubClass": 4,
         "slot": "1H Weapon",
@@ -116298,9 +116945,18 @@
         "stats": {
             "stamina": 5500,
             "spirit": 5000,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.3
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Grips of Influence",
@@ -116314,6 +116970,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_glove_leather_skybornec60_b_02",
         "itemClass": 4,
         "itemSubClass": 2,
         "slot": "Hands",
@@ -116321,7 +116978,14 @@
         "stats": {
             "stamina": 4722,
             "intellect": 3888
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Deepscar Knucklebreaker",
@@ -116344,7 +117008,14 @@
             "crit": 3500,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.7
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Mardenholde Armbands",
@@ -116389,7 +117060,14 @@
             "spellpower": 7222,
             "healingpower": 7222,
             "hit": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Crown of the Hollow Queen",
@@ -116413,7 +117091,14 @@
             "intellect": 3829,
             "spellpower": 6170,
             "healingpower": 6170
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Snowrunners",
@@ -116435,7 +117120,14 @@
         "stats": {
             "stamina": 4444,
             "intellect": 3611
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Deepwell Armguards",
@@ -116460,7 +117152,14 @@
             "mp5": 1481,
             "healingpower": 9629,
             "spellpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Chillhowl"
+            }
+        ]
     },
     {
         "name": "Crystalline Rampart",
@@ -116484,7 +117183,14 @@
             "hit": 1851,
             "spellpower": 6666,
             "healingpower": 6666
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Amethrax"
+            }
+        ]
     },
     {
         "name": "Webwoven Sash",
@@ -116509,7 +117215,14 @@
             "spellpower": 3611,
             "healingpower": 3611,
             "hit": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Garb of Endless Gleam",
@@ -116534,7 +117247,14 @@
             "healingpower": 6170,
             "spellpower": 2127,
             "crit": 2978
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Amethrax"
+            }
+        ]
     },
     {
         "name": "Cabochon-Stitched Leggings",
@@ -116573,6 +117293,7 @@
             "fr": "",
             "de": ""
         },
+        "icon": "inv_staff_2h_raidbarrowc60_d_01",
         "itemClass": 2,
         "itemSubClass": 10,
         "slot": "2H Weapon",
@@ -116581,9 +117302,18 @@
             "stamina": 4680,
             "intellect": 6595,
             "spirit": 4468,
+            "healingpower": 37500,
+            "spellpower": 12500,
             "averageDamage": 0,
             "weaponSwingSpeed": 3.3
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Sorrow's Reflection",
@@ -116630,9 +117360,18 @@
         "stats": {
             "intellect": 4000,
             "stamina": 5000,
+            "spellpower": 20000,
+            "healingpower": 20000,
             "averageDamage": 0,
             "weaponSwingSpeed": 2.4
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Elder Tangleclaw"
+            }
+        ]
     },
     {
         "name": "Crystalheart Skullcap",
@@ -116700,7 +117439,14 @@
             "stamina": 4074,
             "intellect": 3333,
             "mp5": 1851
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Well of Sorrow"
+            }
+        ]
     },
     {
         "name": "Moonmist Mask",
@@ -116749,7 +117495,14 @@
             "crit": 1489,
             "spellpower": 5744,
             "healingpower": 5744
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Well of Sorrow"
+            }
+        ]
     },
     {
         "name": "Dreadspun Legwraps",
@@ -116774,7 +117527,14 @@
             "spellpower": 4468,
             "healingpower": 4468,
             "crit": 2978
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Venomclasp Gauntlets",
@@ -116798,7 +117558,14 @@
             "healingpower": 8611,
             "spellpower": 2777,
             "crit": 3888
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "The Hanging Thread",
@@ -116821,7 +117588,14 @@
             "type": "trinket",
             "name": "The Hanging Thread"
         },
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Gravesilk Mantle",
@@ -116846,7 +117620,14 @@
             "mp5": 1111,
             "healingpower": 9166,
             "spellpower": 3055
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Hands of the Ancestors",
@@ -116870,7 +117651,14 @@
             "spirit": 4444,
             "healingpower": 14722,
             "spellpower": 5000
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Elder Tangleclaw"
+            }
+        ]
     },
     {
         "name": "Skyhowl Spaulder",
@@ -116912,7 +117700,14 @@
         "itemSubClass": 9,
         "slot": "Relics & Wands",
         "itemLevel": 65,
-        "stats": {}
+        "stats": {},
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Elder Tangleclaw"
+            }
+        ]
     },
     {
         "name": "Barrow Bastion",
@@ -116953,7 +117748,14 @@
         "stats": {
             "stamina": 3333,
             "hit": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Onyxia's Lair",
+                "sourceLabel": "Onyxia"
+            }
+        ]
     },
     {
         "name": "Bloodsplattered Bandana",
@@ -117046,7 +117848,14 @@
             "stamina": 5531,
             "spirit": 3191,
             "hit": 2127
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Gloves of Unbound Thought",
@@ -117071,7 +117880,14 @@
             "crit": 1944,
             "spellpower": 3333,
             "healingpower": 3333
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Ancient of Decay"
+            }
+        ]
     },
     {
         "name": "Shoulders of the First Priestess",
@@ -117119,7 +117935,14 @@
             "intellect": 5555,
             "spellpower": 5000,
             "healingpower": 5000
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Time-Lost Battalion"
+            }
+        ]
     },
     {
         "name": "Vanguard Greathelm",
@@ -117168,7 +117991,14 @@
             "spirit": 5833,
             "healingpower": 8055,
             "spellpower": 2777
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Boots of Gentle Rain",
@@ -117193,7 +118023,14 @@
             "mp5": 1666,
             "healingpower": 9166,
             "spellpower": 3055
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "Gharalis the Abyssal"
+            }
+        ]
     },
     {
         "name": "Vambraces of Echoing Stone",
@@ -117264,7 +118101,14 @@
             "intellect": 3500,
             "healingpower": 16500,
             "spellpower": 5500
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Barrow Deeps",
+                "sourceLabel": "Khalith the Dreadspinner"
+            }
+        ]
     },
     {
         "name": "Rootsilk Cuffs",
@@ -118940,7 +119784,14 @@
             "intellect": 2962,
             "healingpower": 13703,
             "spellpower": 4444
-        }
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Hyjal",
+                "sourceLabel": "The Wild King"
+            }
+        ]
     },
     {
         "name": "Manaflare Robes",
@@ -122618,5 +123469,43 @@
             "name": "Wild God's Blessing"
         },
         "stats": {}
+    },
+    {
+        "name": "Taldramir, the Whispering Wood",
+        "id": 266153,
+        "quality": 5,
+        "names": {
+            "cn": "",
+            "en": "Taldramir, the Whispering Wood",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "7957679",
+        "itemClass": 2,
+        "itemSubClass": 10,
+        "slot": "2H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 2100,
+            "intellect": 8000,
+            "spirit": 3200,
+            "healingpower": 37500,
+            "spellpower": 12500,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 3
+        },
+        "effect": {
+            "type": "special",
+            "name": "Taldramir, the Whispering Wood"
+        },
+        "sources": [
+            {
+                "sourceType": "raid",
+                "sourceName": "Legendary Quest",
+                "sourceLabel": "Legendary Quest"
+            }
+        ]
     }
 ]

@@ -103,7 +103,7 @@ export class Item {
       this.quality = getItemProp(id, "quality", gameType);
       this.name = getItemProp(id, "name", gameType);
       this.stats = calcStatsAtLevelForever(this.level, getItemProp(id, "slot", gameType), getItemAllocations(id, [], gameType), this.quality);
-
+      this.effect = getItemProp(id, "effect", gameType);
     }
     else if (gameType === "Retail") {
       if (this.id === 228411) this.primGems = [228639, 228638, 228640];

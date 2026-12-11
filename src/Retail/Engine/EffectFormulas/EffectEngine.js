@@ -14,6 +14,7 @@ import { getEmbellishmentEffect } from "./Generic/Embellishments/EmbellishmentDa
 import { getGenericEffectClassic } from "Classic/Engine/EffectFormulas/Generic/GenericEffectClassic"
 import { getTrinketEffectClassic} from "Classic/Engine/EffectFormulas/Generic/TrinketDataClassic"
 import { getTrinketEffectForever } from "Classic/Engine/EffectFormulas/Generic/TrinketDataForever"
+import { getGenericEffectForever } from "Classic/Engine/EffectFormulas/Generic/EffectDataForever.ts"
 import { getGenericSet } from "Classic/Engine/EffectFormulas/Generic/GenericSets";
 
 
@@ -118,9 +119,15 @@ export function getEffectValue(effect, player, castModel, contentType, itemLevel
     if (effectType === "trinket") {
       bonus_stats = getTrinketEffectForever(effectName, player, itemLevel, additionalData);
     }
+    else if (effect.type === "special") {
+      // A special effect is one that appears on an item slot where an effect isn't u sually expected.
+      // This includes stuff like Drape of Shame that adds a crit bonus to a cape slot.
+      // Does NOT include trinkets, legendaries, set bonuses etc.
+      bonus_stats = getGenericEffectForever(effectName, itemLevel, additionalData);
+    } 
   }
 
-  console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));
+  //console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));
   return bonus_stats;
 }
 

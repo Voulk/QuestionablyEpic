@@ -153,7 +153,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const totalHealing = Object.values(healingBreakdown).reduce((sum: number, val: number) => sum + val, 0);
     const totalDamage = 0;
 
-    const result = { damage: totalDamage / 60, healing: totalHealing / 60 }
+    const result = { damage: totalDamage / 60, healing: totalHealing / 60 + (stats.hps || 0) }
 
     if (reporting) {
         console.log(reportingData);
