@@ -86,11 +86,11 @@ export default function TheorycraftingGUI(props) {
 
     const runProfile = () => {
         const result = selectedProfile.runCastModel(stats, playerData, {}, true);
-        const statResults = buildTCStatChart(selectedProfile.runCastModel, playerData)
+        //const statResults = buildTCStatChart(selectedProfile.runCastModel, playerData)
         setActiveResult(result);
-        setStatChart(statResults);
+        /*setStatChart(statResults);
         if (gameType === "Forever") setCurrentWeights(buildStatWeightsForever(playerData, selectedProfile.runCastModel, {}))
-        else setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))
+        else setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))*/
     }
 
     const rows: SpellRow[] = [];
@@ -135,7 +135,7 @@ export default function TheorycraftingGUI(props) {
         setbestStatCombo(result);
       })} /> : null}
 
-      <SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={talentsSelected} />
+      {/* <SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={talentsSelected} /> */}
 
       <div style={{ height: 100 }} />
     </Box>

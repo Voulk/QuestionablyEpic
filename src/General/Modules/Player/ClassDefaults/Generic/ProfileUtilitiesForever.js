@@ -1,7 +1,7 @@
 import { getTrinketValue, getTrinketParam } from "Retail/Engine/EffectFormulas/Generic/Trinkets/TrinketEffectFormulas"
 import { getCritPercentage, getManaRegen, getAdditionalManaEffects, getMastery, getEnemyArmor } from "General/Modules/Player/ClassDefaults/Generic/ClassicBase";
 import { getHaste } from "General/Modules/Player/ClassDefaults/Generic/RampBase";
-import { STATCONVERSIONCLASSIC } from "General/Engine/STAT"
+import { STATCONVERSIONFOREVER } from "General/Engine/STAT"
 import { getSetting } from "Retail/Engine/EffectFormulas/EffectUtilities";
 import { applyForeverDruidTalents } from "General/Modules/Player/ClassDefaults/Forever/Druid/ForeverDruidTalentFunctions";
 
@@ -19,7 +19,7 @@ export const applyConsumables = (stats) => {
 
     // Food
     stats.spirit += 20;
-    
+
     
 }
 
@@ -36,6 +36,12 @@ export const applyRaidBuffs = (stats) => {
     // Wisdom
     stats.mp5 += 40
 
+    // Divine Spirit
+    stats.spirit += 40
+
+    // Crit Aura
+    stats.crit += STATCONVERSIONFOREVER.CRIT * 3;
+
     // Kings
     stats.spirit *= 1.1
     stats.intellect *= 1.1
@@ -44,10 +50,9 @@ export const applyRaidBuffs = (stats) => {
     return statBonuses;
 }
 
-export const applyForeverTalents = (spec, spellDB, talentTree, statBonuses) => {
+export const applyForeverTalents = (spec, spellDB, talentTree, state) => {
     if (spec === "Restoration Druid Forever") {
-        console.log(talentTree);
-        applyForeverDruidTalents(spellDB, talentTree, statBonuses);
+        applyForeverDruidTalents(spellDB, talentTree, state);
     }
 }
 
@@ -77,14 +82,13 @@ export const getRawSpiritRegen = (stats, spec) => {
 
 export const convertStatPercentagesForever = (statProfile, statBonuses, race = "") => {
     const isTwoHander = statProfile.isTwoHanded ?? false;
-
     const stats = {
         spellpower: (statProfile.spellpower || 0) + (statBonuses.spellpower || 0), // The first 10 intellect points don't convert to spellpower.
         healingpower: (statProfile.healingpower || 0) + (statBonuses.healingpower || 0),
         crit: 1 + (statProfile.crit / 14 / 100 || 0) + (statProfile.intellect / 59 / 100),// + getCritPercentage(statProfile, spec),
         haste: 1, //getHasteClassic({statProfile, haste: statProfile.haste}, hasteBuff),
-        intellect: statProfile.intellect,
-        spirit: statProfile.spirit,
+        intellect: statProfile.intellect * (1 + (statBonuses.intellect || 0)),
+        spirit: statProfile.spirit * (1 + (statBonuses.spirit || 0)),
         mp5: statProfile.mp5,
         weaponDamage: 0,//statProfile.averageDamage / statProfile.weaponSwingSpeed * (isTwoHander ? 0.5 : (0.898882 * 0.75)),
         weaponDamageMelee: 0,// statProfile.averageDamage / statProfile.weaponSwingSpeed * (isTwoHander ? 1 : 1),
@@ -138,15 +142,13 @@ export const runProfileSpellForever = (spellName, fullSpell, statPercentages, sp
 
 // Classic
 export const runForeverSpell = (spellName, spell, statPercentages, spec, settings, flags = {}) => {
-
-    
     let targetCount = 1;
     // (getSetting(settings, "classicMetaGem") === "Burning Primal Diamond")
 
     let spellCritBonus = (spell.statMods && spell.statMods.crit) ? spell.statMods.crit : 0; 
     let adjCritChance = ((spell.secondaries && spell.secondaries.includes("crit")) ? (statPercentages.crit + spellCritBonus) : 1)-1; 
     const isDamageSpell = spell.type === "damage" || spell.buffType === "damage";
-    const critSize = isDamageSpell ? statPercentages.critMultDPS : statPercentages.critMultHPS; // 3% increased crit damage / healing;
+    const critSize = isDamageSpell ? statPercentages.critMultDPS : statPercentages.critMultHPS; 
     if (spec.includes("Discipline Priest")) adjCritChance = 0; // We'll handle Disc crits separately since they are a nightmare.
     const critMult = ((1-adjCritChance) + adjCritChance * critSize)
 
@@ -170,6 +172,10 @@ export const runForeverSpell = (spellName, spell, statPercentages, spec, setting
     else if (isDamageSpell) {
         spellOutput = (spell.flat + spell.coeff * statPercentages.spellpower) *
                         critMult * genericMult * targetCount;
+    }
+    else if (spell.specialLabel && spell.specialLabel === "Bloom") {
+        spellOutput = statPercentages.spirit * critMult * genericMult * targetCount;
+        
     }
     else {
         // Most other spells follow a uniform formula.

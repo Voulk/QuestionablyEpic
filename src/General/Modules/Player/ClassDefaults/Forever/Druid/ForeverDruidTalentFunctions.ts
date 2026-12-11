@@ -1,12 +1,12 @@
 import { TalentEffectFunction } from "globalTypes";
-import { addStatPerc, adjBuffDurationFlat, buffSpellCritChance, buffSpellPerc, getAllSpellRanks } from "../../Generic/TalentBaseForever";
+import { addStatPerc, adjBuffDurationFlat, attachSpellEffect, buffSpellCritChance, buffSpellPerc, getAllSpellRanks } from "../../Generic/TalentBaseForever";
 
 
 
 export const applyForeverDruidTalents = (spellDB, talentTree, state) => {
+  console.log(talentTree);
     talentTree.forEach(talent => {
         if (druidTalentRegistry[talent.id] && talent.points > 0) {
-            
             druidTalentRegistry[talent.id]({ points: talent.points, state: state, spellDB, talentValues: talent.talentValues });
         }
         
@@ -30,7 +30,22 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
     addStatPerc(state.statBonuses, "genericHealingMult", talentValues[0] * points)
   }, // Gift of Nature
   17106: ({ state, spellDB, talentValues, points }) => {}, // Reflection
-  414673: ({ state, spellDB, talentValues, points }) => {}, // Bloom
+  1328621: ({ state, spellDB, talentValues, points }) => {
+  
+    const bloom = [{
+      "flat": 0,
+      "coeff": 0,
+      "spellType": "heal",
+      "secondaries": [
+          "crit"
+      ],
+      "expectedOverheal": 0.3,
+      "specialLabel": "Bloom",
+    }]
+    attachSpellEffect(getAllSpellRanks(spellDB, "Rejuvenation"), bloom);
+    attachSpellEffect(getAllSpellRanks(spellDB, "Regrowth"), bloom);
+
+  }, // Bloom
   18562: ({ state, spellDB, talentValues, points }) => {}, // Swiftmend
   17111: ({ state, spellDB, talentValues, points }) => {
     buffSpellPerc(getAllSpellRanks(spellDB, "Rejuvenation"), talentValues[0] || 0.03 * points)
@@ -69,7 +84,6 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
 
   // ── Feral Combat (treeID 1, rows 0-3) ──
   16934: ({ state, spellDB, talentValues, points }) => {}, // Ferocity
-  17003: ({ state, spellDB, talentValues, points }) => {}, // Heart of the Wild
   16947: ({ state, spellDB, talentValues, points }) => {}, // Feral Instinct
   16940: ({ state, spellDB, talentValues, points }) => {}, // Brutal Impact
   16929: ({ state, spellDB, talentValues, points }) => {}, // Thick Hide

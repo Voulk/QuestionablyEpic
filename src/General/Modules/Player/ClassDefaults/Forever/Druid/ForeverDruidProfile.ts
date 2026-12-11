@@ -1,10 +1,11 @@
 import { CastProfile, PlayerSettings, SpellData, Stats } from "globalTypes";
 import ForeverDruidTalentData from "./ForeverDruidTalentData.json";  
-import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever, applyConsumables } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
+import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever, applyConsumables, applyForeverTalents } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
 import { convertStatPercentagesForever } from "../../Generic/ProfileUtilitiesForever";
 import druidRawTalents from "./ForeverDruidTalentData.json";
 import { compileProfileReportingData, completeCastProfile, getSpellEntry } from "../../Generic/ProfileUtilities";
 import specSpellDB from "./ForeverDruidSpellDB.json";
+import { importTalents } from "General/Modules/TheorycraftingGUI/ForeverTalentPanel/ForeverTalentSerialization";
 
 export const foreverDruidProfile = {
     spec: "Restoration Druid Forever",
@@ -36,7 +37,7 @@ export const foreverDruidProfile = {
     specialQueries: {
         // Any special information we need to pull.
     },
-    defaultTalents: "dBX1BZeyW4fs0AAEHP", // ForeverDruidTalentData
+    defaultTalents: "zhJPiKanLtUu8AAAtj", // ForeverDruidTalentData
 }
 
 export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, tierList = [], reporting = false) {
@@ -45,7 +46,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const stats = JSON.parse(JSON.stringify(rawStats));
 
     applyConsumables(stats);
-    console.log(stats);
+    
 
     let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};
     const reportingData: any = {};
@@ -57,16 +58,20 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     // Apply Talents
     let druidTalents = JSON.parse(JSON.stringify(druidRawTalents));
 
+    const selectedTalents = importTalents(druidTalents, foreverDruidProfile.defaultTalents);
+    applyForeverTalents("Restoration Druid Forever", spellDB, selectedTalents, initialState);
+
+    console.log(initialState);
+
 
     // Apply Stats
     const state = { fightLength: 6, spec: "Restoration Druid Forever", statPercentages: convertStatPercentagesForever(stats, initialState.statBonuses, "Restoration Druid Forever"), settings: settings, talents: druidTalents};
-
 
     // Cast Profile
     // Maybe use manaOverride instead of freeCast
     let castProfile: CastProfile = [
         //{spell: "Tranquility", cpm: 0.3},
-        
+        {spell: "Wild Growth Rank 3", cpm: 2},
         {spell: "Regrowth Rank 9", cpm: 1 }, // We have two charges
     ]
 
@@ -79,20 +84,39 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
     const totalManaPool = manaPool + innervateRegen + regen * 12 * fightLength;
 
-    console.log(manaPool, regen, totalManaPool)
 
     // Filler casts
-    const fillerCost = spellDB["Regrowth Rank 9"][0].cost
-    getSpellEntry(castProfile, "Regrowth Rank 9").cpm += (totalManaPool / fillerCost);
+    const fillerBreakdown = {
+        "Regrowth Rank 7": 0.35,
+        "Regrowth Rank 9": 0.15,
+        "Rejuvenation Rank 11": 0.3,
+        "Rejuvenation Rank 9": 0.2
+    }
+    const fillerCost = Object.entries(fillerBreakdown).reduce((sum, [spell, pct]) => sum + spellDB[spell][0].cost * pct, 0);
+    const fillerEntries = totalManaPool / fillerCost / fightLength;
+
+
+    Object.keys(fillerBreakdown).forEach(spell => {
+        const spellCPM = fillerBreakdown[spell] * fillerEntries || 0;
+        if (!getSpellEntry(castProfile, spell)) {
+            castProfile.push({ spell: spell, cpm: spellCPM});
+        }
+        else {
+            getSpellEntry(castProfile, spell).cpm += spellCPM;
+        }
+    });
+
+    //getSpellEntry(castProfile, "Regrowth Rank 9").cpm += (totalManaPool / fillerCost / fightLength);
 
     // Run Spells
     castProfile.forEach(spellProfile => {
         const fullSpell = spellDB[spellProfile.spell];
         const spellName = spellProfile.spell;
-        const spellFlags = spellProfile.flags || {};
+        
 
         fullSpell.forEach((slice: SpellData, index: number) => {
             let spellOutput = 0;
+            const spellFlags = spellProfile.flags || {};
 
             if (slice.customScript) {
                 // Custom script handling

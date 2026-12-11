@@ -130,6 +130,7 @@ export const modCastTimePerc = (spellRanks: SpellData[][], value: number) => {
 // - Lycara's Gift adds haste
 // Be careful with Mastery talents since their tooltips often lie and refer to base mastery points, not sheet mastery. 
 export const addStatPerc = (statBonuses: any, stat: string, value: number) => {
+    console.log(statBonuses);
     if (statBonuses[stat]) statBonuses[stat] += value / 100;
     else statBonuses[stat] = value / 100;
 }
@@ -169,11 +170,13 @@ export const adjTargetCount = (spellRanks: SpellData[][], value: number, index: 
     })
 }
 
-export const attachSpellEffect = (recSpell: SpellData[], effect: SpellData[], index: number = -1) => {
+export const attachSpellEffect = (recSpellRanks: SpellData[][], effect: SpellData[], index: number = -1) => {
     const target = (index >= 0) ? effect.slice(index, index + 1) : effect;
 
-    return recSpell.concat(target);
-
+    recSpellRanks.forEach((spellRank) => {
+        spellRank.push(...JSON.parse(JSON.stringify(target)));
+    })      
+    return recSpellRanks;
 }
 
 // buffs every damage-type spell in spellDB by value%, optionally restricted to a school (eg. "physical", "nature")
