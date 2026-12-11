@@ -46,9 +46,14 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const stats = JSON.parse(JSON.stringify(rawStats));
 
     applyConsumables(stats);
-    
+
 
     let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};
+    if (true) {
+        // Insight
+        initialState.statBonuses.spirit = ((1 + (initialState.statBonuses.spirit || 0)) * 1.2) - 1;
+        
+    }
     const reportingData: any = {};
 
     const damageBreakdown: Record<string, number> = {};
@@ -60,8 +65,6 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
     const selectedTalents = importTalents(druidTalents, foreverDruidProfile.defaultTalents);
     applyForeverTalents("Restoration Druid Forever", spellDB, selectedTalents, initialState);
-
-    console.log(initialState);
 
 
     // Apply Stats

@@ -43,8 +43,8 @@ export const applyRaidBuffs = (stats) => {
     stats.crit += STATCONVERSIONFOREVER.CRIT * 3;
 
     // Kings
-    stats.spirit *= 1.1
-    stats.intellect *= 1.1
+    statBonuses.spirit = 0.1
+    statBonuses.intellect = 0.1
     
 
     return statBonuses;

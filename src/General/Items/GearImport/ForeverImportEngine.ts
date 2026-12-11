@@ -319,7 +319,7 @@ export function processItem(line: string, player: Player, playerSettings: Player
     //item.stats = calcStatsAtLevelForever(item.level, protoItem.slot, itemAllocations, protoItem.rarity);
 
     // Special effects.
-    item.effect = getItemProp(protoItem.id, "effect");
+    item.effect = getItemProp(protoItem.id, "effect", "Forever");
 
     if (protoItem.uniqueTag !== "") item.uniqueEquip = [protoItem.uniqueTag];
 

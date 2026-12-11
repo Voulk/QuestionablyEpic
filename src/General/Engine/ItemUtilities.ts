@@ -717,6 +717,7 @@ export function getItemAllocations(id: number, missiveStats: any[] = [], gameTyp
 // Returns which secondary item category a given slot falls in.
 function getItemCat(slot: string, gameType: gameTypes = "Retail") {
   if ((gameType === "Classic" || gameType === "Forever") && ["Offhand", "Shield", "Holdable"].includes(slot)) return 2;
+  else if (gameType === "Forever" && slot === "1H Weapon") return 0;
   switch (slot) {
     case "Head":
     case "Chest":
@@ -966,7 +967,7 @@ export function calcStatsAtLevelForever(itemLevel: number, slot: string, statAll
     5: "EpicF",
   }[rarity]
 
-  let rand_prop = randPropPointsForever[itemLevel.toString()][rarityString][getItemCat(slot)];
+  let rand_prop = randPropPointsForever[itemLevel.toString()][rarityString][getItemCat(slot, "Forever")];
   //if (slot == "Finger" || slot == "Neck") combat_mult = combat_ratings_mult_by_ilvl_jewl[itemLevel];
   //else combat_mult = combat_ratings_mult_by_ilvl[itemLevel];
 

@@ -23,7 +23,7 @@ function CompetitiveAlternatives(props) {
       else if (item.level >= 120) return "#328CE3";
       else return "#1eff00";
     } else {
-      const quality = getItemProp(item.id, "quality", "Classic");
+      const quality = getItemProp(item.id, "quality", gameType);
       if (quality === 5) return "#ff8000";
       else if (quality === 4) return "#a73fee";
       else if (quality === 3) return "#328CE3";

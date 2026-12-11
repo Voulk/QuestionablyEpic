@@ -403,8 +403,8 @@ function dupObject(set : any) {
 
 function compileSetStats(itemSet) {
   let setStats = {spellpower: 0,
-    intellect: 10, // Technically changes per race.
-    spirit: 10, // Technically changes per race.
+    intellect: 95, // Technically changes per race.
+    spirit: 112, // Technically changes per race.
     mp5: 0,
     hps: 0,
     crit: 0,
@@ -423,7 +423,7 @@ function compileSetStats(itemSet) {
         //if (stat in setStats) {
           //setStats[stat as keyof Stats] += value || 0;
           setStats[stat] = (setStats[stat] || 0) + value;
-          if (stat === "spirit") console.log(item.id, stat, value);
+
         //}
 
       }
@@ -438,7 +438,7 @@ function compileSetStats(itemSet) {
       if (item.setID) {
         itemSet.sets[item.setID] = (item.setID in itemSet.sets) ? itemSet.sets[item.setID] + 1 : 1;
       }
-  
+
       if (item.effect) {
         let effect = item.effect;
         effect.level = item.level;
@@ -471,7 +471,8 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
     consumables: {},
     talentsAndBuffs: {},
   }
-  let itemSet = rawItemSet.clone();
+
+  let itemSet = rawItemSet//.clone();
   let builtSet = compileSetStats(itemSet);
   let report = {ramp: {}};
   let setStats = builtSet.setStats;
@@ -484,7 +485,6 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
   let hardScore = 0;
   let tierList = [];
   
-  console.log(setStats);
 
   let bonus_stats = {
     intellect: 0,
@@ -539,17 +539,20 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
 
   }
 
+  console.log(effectList);
   for (var x = 0; x < effectList.length; x++) {
     const effect = effectList[x];
-    //effectStats.push(getEffectValue(effect, player, castModel, "Raid", effect.level, playerSettings, "Retail", setStats, setVariables));
+    effectStats.push(getEffectValue(effect, player, castModel, "Raid", effect.level, playerSettings, "Forever", setStats, setVariables));
   }
 
   const mergedEffectStats = mergeBonusStats(effectStats);
+  compileStats(setStats, mergedEffectStats);
+  console.log(JSON.stringify(mergedEffectStats));
   statBreakdown.effects = mergedEffectStats;
   
 
   // == Scoring ==
-  console.log(JSON.stringify(castModel));
+
   if (castModel.runCastModel) {
     const result = castModel.runCastModel(setStats, {...playerSettings, 
                                                               playerRace: player.race,
@@ -595,8 +598,9 @@ export function mergeBonusStats(stats: any) {
     intellect: mergeStat(stats, "intellect"),
     haste: mergeStat(stats, "haste"),
     crit: mergeStat(stats, "crit"),
-    healingpower: mergeStat(stats, "mastery"),
-    mp5: mergeStat(stats, "versatility"),
+    healingpower: mergeStat(stats, "healingpower"),
+    spirit: mergeStat(stats, "spirit"),
+    mp5: mergeStat(stats, "mp5"),
     leech: mergeStat(stats, "leech"),
     hps: mergeStat(stats, "hps") + mergeStat(stats, "HPS"),
     dps: mergeStat(stats, "dps"),

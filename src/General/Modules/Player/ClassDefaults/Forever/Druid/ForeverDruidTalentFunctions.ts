@@ -4,7 +4,6 @@ import { addStatPerc, adjBuffDurationFlat, attachSpellEffect, buffSpellCritChanc
 
 
 export const applyForeverDruidTalents = (spellDB, talentTree, state) => {
-  console.log(talentTree);
     talentTree.forEach(talent => {
         if (druidTalentRegistry[talent.id] && talent.points > 0) {
             druidTalentRegistry[talent.id]({ points: talent.points, state: state, spellDB, talentValues: talent.talentValues });

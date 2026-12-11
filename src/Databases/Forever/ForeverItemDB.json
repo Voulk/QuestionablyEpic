@@ -39219,309 +39219,6 @@
         }
     },
     {
-        "name": "Torch of Light",
-        "id": 279246,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Torch of Light",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_torch_lit",
-        "itemClass": 2,
-        "itemSubClass": 19,
-        "slot": "1H Weapon",
-        "itemLevel": 65,
-        "stats": {
-            "healingpower": 37500,
-            "spellpower": 12500,
-            "spirit": 7601,
-            "averageDamage": 0,
-            "weaponSwingSpeed": 1.7
-        }
-    },
-    {
-        "name": "Steadfast Libram",
-        "id": 279247,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Steadfast Libram",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_relics_libramofgrace",
-        "itemClass": 4,
-        "itemSubClass": 7,
-        "slot": "Relics & Wands",
-        "itemLevel": 65,
-        "stats": {}
-    },
-    {
-        "name": "Libram of Infusion",
-        "id": 279248,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Libram of Infusion",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_misc_book_13",
-        "itemClass": 4,
-        "itemSubClass": 7,
-        "slot": "Relics & Wands",
-        "itemLevel": 65,
-        "stats": {}
-    },
-    {
-        "name": "Totem of Urgency",
-        "id": 279249,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Totem of Urgency",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_ability_totemicshaman_surgingtotem",
-        "itemClass": 4,
-        "itemSubClass": 9,
-        "slot": "Relics & Wands",
-        "itemLevel": 65,
-        "stats": {}
-    },
-    {
-        "name": "Idol of Swiftness",
-        "id": 279250,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Idol of Swiftness",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "ability_druid_nourish",
-        "itemClass": 4,
-        "itemSubClass": 8,
-        "slot": "Relics & Wands",
-        "itemLevel": 65,
-        "stats": {}
-    },
-    {
-        "name": "Idol of the Ursine Twins",
-        "id": 279251,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Idol of the Ursine Twins",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_misc_idol_04",
-        "itemClass": 4,
-        "itemSubClass": 8,
-        "slot": "Relics & Wands",
-        "itemLevel": 65,
-        "stats": {}
-    },
-    {
-        "name": "Elderwild Waistcord",
-        "id": 279252,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Elderwild Waistcord",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Waist",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "spirit": 5066,
-            "healingpower": 8472,
-            "spellpower": 2824
-        }
-    },
-    {
-        "name": "Elderwild Pants",
-        "id": 279254,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Elderwild Pants",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_pants_cloth_08",
-        "itemClass": 4,
-        "itemSubClass": 2,
-        "slot": "Legs",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "spirit": 5066,
-            "healingpower": 8472,
-            "spellpower": 2824
-        }
-    },
-    {
-        "name": "Eternity Pauldrons",
-        "id": 279255,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Eternity Pauldrons",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_shoulder_10",
-        "itemClass": 4,
-        "itemSubClass": 3,
-        "slot": "Shoulder",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "spirit": 5066,
-            "healingpower": 8472,
-            "spellpower": 2824
-        }
-    },
-    {
-        "name": "Evergreen Shield",
-        "id": 279262,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Evergreen Shield",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_shield_1h_raidhyjalc60_d_01",
-        "itemClass": 4,
-        "itemSubClass": 6,
-        "slot": "Shield",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "crit": 5066,
-            "healingpower": 8472,
-            "spellpower": 2824
-        }
-    },
-    {
-        "name": "Robes of Fiery Devastation",
-        "id": 279266,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Robes of Fiery Devastation",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_chest_cloth_17",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Chest",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "intellect": 5066
-        }
-    },
-    {
-        "name": "Mana-infused Cord",
-        "id": 279267,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Mana-infused Cord",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_belt_06",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Waist",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "spirit": 5066
-        }
-    },
-    {
-        "name": "Fel Cape",
-        "id": 279269,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Fel Cape",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_misc_cape_01",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Back",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "crit": 5066
-        }
-    },
-    {
-        "name": "Cloak of Earth and Sky",
-        "id": 279270,
-        "quality": 4,
-        "names": {
-            "cn": "",
-            "en": "Cloak of Earth and Sky",
-            "ru": "",
-            "es": "",
-            "fr": "",
-            "de": ""
-        },
-        "icon": "inv_misc_cape_13",
-        "itemClass": 4,
-        "itemSubClass": 1,
-        "slot": "Back",
-        "itemLevel": 65,
-        "stats": {
-            "stamina": 5777,
-            "spirit": 5066
-        }
-    },
-    {
         "name": "Hyper Deluxe Sniper Rifle Mk XVII",
         "id": 279273,
         "quality": 4,
@@ -65216,6 +64913,309 @@
                 "sourceLabel": "General Drakkisath"
             }
         ]
+    },
+    {
+        "name": "Torch of Light",
+        "id": 279246,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Torch of Light",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_torch_lit",
+        "itemClass": 2,
+        "itemSubClass": 19,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "healingpower": 37500,
+            "spellpower": 12500,
+            "spirit": 7601,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.7
+        }
+    },
+    {
+        "name": "Steadfast Libram",
+        "id": 279247,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Steadfast Libram",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_relics_libramofgrace",
+        "itemClass": 4,
+        "itemSubClass": 7,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Libram of Infusion",
+        "id": 279248,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Libram of Infusion",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_book_13",
+        "itemClass": 4,
+        "itemSubClass": 7,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Totem of Urgency",
+        "id": 279249,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Totem of Urgency",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_ability_totemicshaman_surgingtotem",
+        "itemClass": 4,
+        "itemSubClass": 9,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Idol of Swiftness",
+        "id": 279250,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Idol of Swiftness",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "ability_druid_nourish",
+        "itemClass": 4,
+        "itemSubClass": 8,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Idol of the Ursine Twins",
+        "id": 279251,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Idol of the Ursine Twins",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_idol_04",
+        "itemClass": 4,
+        "itemSubClass": 8,
+        "slot": "Relics & Wands",
+        "itemLevel": 65,
+        "stats": {}
+    },
+    {
+        "name": "Elderwild Waistcord",
+        "id": 279252,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Elderwild Waistcord",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "spirit": 5066,
+            "healingpower": 8472,
+            "spellpower": 2824
+        }
+    },
+    {
+        "name": "Elderwild Pants",
+        "id": 279254,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Elderwild Pants",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_cloth_08",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "spirit": 5066,
+            "healingpower": 8472,
+            "spellpower": 2824
+        }
+    },
+    {
+        "name": "Eternity Pauldrons",
+        "id": 279255,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Eternity Pauldrons",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_10",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "spirit": 5066,
+            "healingpower": 8472,
+            "spellpower": 2824
+        }
+    },
+    {
+        "name": "Robes of Fiery Devastation",
+        "id": 279266,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Robes of Fiery Devastation",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_chest_cloth_17",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Chest",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "intellect": 5066
+        }
+    },
+    {
+        "name": "Mana-infused Cord",
+        "id": 279267,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Mana-infused Cord",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_06",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "spirit": 5066
+        }
+    },
+    {
+        "name": "Fel Cape",
+        "id": 279269,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Fel Cape",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_01",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "crit": 5066
+        }
+    },
+    {
+        "name": "Cloak of Earth and Sky",
+        "id": 279270,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cloak of Earth and Sky",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_13",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "spirit": 5066
+        }
+    },
+    {
+        "name": "Evergreen Shield",
+        "id": 279262,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Evergreen Shield",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shield_1h_raidhyjalc60_d_01",
+        "itemClass": 4,
+        "itemSubClass": 6,
+        "slot": "Shield",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5777,
+            "crit": 5066,
+            "healingpower": 8472,
+            "spellpower": 2824
+        }
     },
     {
         "name": "Shortsword of Vengeance",
@@ -114971,6 +114971,28 @@
         }
     },
     {
+        "name": "Primeval Beast Girdle",
+        "id": 278393,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Primeval Beast Girdle",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_belt_12",
+        "itemClass": 4,
+        "itemSubClass": 4,
+        "slot": "Waist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4722,
+            "intellect": 2777
+        }
+    },
+    {
         "name": "Band of the Bound Wyrm",
         "id": 278395,
         "quality": 4,
@@ -115450,6 +115472,31 @@
         }
     },
     {
+        "name": "Leggings of Ancient Council",
+        "id": 278443,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Leggings of Ancient Council",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_pants_mail_06",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Legs",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5106,
+            "intellect": 2978,
+            "crit": 4468,
+            "spellpower": 4893,
+            "healingpower": 4893
+        }
+    },
+    {
         "name": "Lucid Slumber Leggings",
         "id": 278448,
         "quality": 4,
@@ -115549,6 +115596,28 @@
         }
     },
     {
+        "name": "Astralthorn Dagger",
+        "id": 278454,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Astralthorn Dagger",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 2,
+        "itemSubClass": 15,
+        "slot": "1H Weapon",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3000,
+            "averageDamage": 0,
+            "weaponSwingSpeed": 1.7
+        }
+    },
+    {
         "name": "Footwraps of Serenity",
         "id": 278455,
         "quality": 4,
@@ -115571,6 +115640,29 @@
             "crit": 3888,
             "healingpower": 5555,
             "spellpower": 1944
+        }
+    },
+    {
+        "name": "Rootbinder's Boots",
+        "id": 278456,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Rootbinder's Boots",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_cloth_04",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5555,
+            "intellect": 2777,
+            "spirit": 2777
         }
     },
     {
@@ -115711,6 +115803,30 @@
         "stats": {}
     },
     {
+        "name": "Final Bloom Spaulders",
+        "id": 278481,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Final Bloom Spaulders",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_desecrated_mailshoulder",
+        "itemClass": 4,
+        "itemSubClass": 3,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5277,
+            "mp5": 1111,
+            "healingpower": 14722,
+            "spellpower": 5000
+        }
+    },
+    {
         "name": "Wild God's Favor",
         "id": 278487,
         "quality": 4,
@@ -115732,6 +115848,30 @@
             "name": "Wild God's Favor"
         },
         "stats": {}
+    },
+    {
+        "name": "King's Covenant",
+        "id": 278495,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "King's Covenant",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_amulet_02",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Neck",
+        "itemLevel": 65,
+        "stats": {
+            "intellect": 3703,
+            "spellpower": 9259,
+            "healingpower": 9259,
+            "hit": 2222
+        }
     },
     {
         "name": "Astraea's Promise",
@@ -115947,6 +116087,31 @@
             "spirit": 2127,
             "spellpower": 5531,
             "healingpower": 5531
+        }
+    },
+    {
+        "name": "Footpads of the Sisterhood",
+        "id": 278522,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Footpads of the Sisterhood",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_boots_08",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Feet",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "spirit": 5833,
+            "intellect": 3055,
+            "healingpower": 9166,
+            "spellpower": 3055
         }
     },
     {
@@ -116833,6 +116998,31 @@
             "spirit": 5344,
             "spellpower": 3356,
             "healingpower": 3356
+        }
+    },
+    {
+        "name": "Mantle of Malignant Ascension",
+        "id": 279482,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Mantle of Malignant Ascension",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_shoulder_04",
+        "itemClass": 4,
+        "itemSubClass": 2,
+        "slot": "Shoulder",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4166,
+            "intellect": 3055,
+            "spellpower": 6944,
+            "healingpower": 6944,
+            "crit": 3888
         }
     },
     {
@@ -118702,6 +118892,55 @@
                 "sourceLabel": "Tunnelweb Matriarch"
             }
         ]
+    },
+    {
+        "name": "Cloak of Wild Majesty",
+        "id": 280205,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Cloak of Wild Majesty",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_misc_cape_03",
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Back",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 4444,
+            "spirit": 3703,
+            "haste": 3703,
+            "healingpower": 11481,
+            "spellpower": 3703
+        }
+    },
+    {
+        "name": "Darkened Apotheosis Signet",
+        "id": 280213,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Darkened Apotheosis Signet",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "inv_jewelry_ring_45",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Finger",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 3333,
+            "intellect": 2962,
+            "healingpower": 13703,
+            "spellpower": 4444
+        }
     },
     {
         "name": "Manaflare Robes",
@@ -122356,5 +122595,28 @@
             "averageDamage": 0,
             "weaponSwingSpeed": 2.0
         }
+    },
+    {
+        "name": "Wild God's Blessing",
+        "id": 291869,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Wild God's Blessing",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "icon": "icon_upgradestone_beast_epic",
+        "itemClass": 4,
+        "itemSubClass": 0,
+        "slot": "Trinket",
+        "itemLevel": 65,
+        "effect": {
+            "type": "trinket",
+            "name": "Wild God's Blessing"
+        },
+        "stats": {}
     }
 ]

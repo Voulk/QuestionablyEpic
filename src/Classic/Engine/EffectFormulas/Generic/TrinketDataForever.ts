@@ -4,7 +4,7 @@ import Player from "General/Modules/Player/Player";
 import { getGenericStatEffect, getEffectPPM, getGenericHealingIncrease, getGenericOnUseTrinket, processedValue, getGenericFlatProc } from "./ClassicEffectUtilities";
 import { getHaste } from "General/Modules/Player/ClassDefaults/Generic/RampBase";
 import { getSetting } from "Retail/Engine/EffectFormulas/EffectUtilities";
-import { ClassicEffectData } from "globalTypes";
+import { ClassicEffectData, Stats } from "globalTypes";
 
 
 /* 
@@ -107,7 +107,31 @@ const dungeonTrinketData: Effect[] = [
 
 // Any trinket that doesn't drop from a raid or dungeon.
 const otherTrinketData: Effect[] = [
+    {
+    /* ---------------------------------------------------------------------------------------------- */
+    /*                                             TrinketName                                        */
+    /* ---------------------------------------------------------------------------------------------- */
+    /* 
+    */
+    name: "Darkmoon Card: Blue Dragon",
+    effects: [
+      { // 
+        stat: "spirit",
+        value: 150, 
+        duration: 15,
+      },
+    ],
+    runFunc: function(data: Array<effectData>, player: Player, itemLevel: number, additionalData: any) {
+      let bonus_stats: Stats = {};
+      const effect = data[0]
+      const procRate = 0.03;
 
+      bonus_stats.spirit = effect.value * effect.duration / 60 * 23 * procRate;
+      console.log("SPIRIT" + bonus_stats.spirit)
+      
+      return bonus_stats;
+    }
+  },
 
 ]
 

@@ -76,9 +76,6 @@ export class Item {
     this.softScore = softScore;
     this.uniqueHash = this.getUnique(id);
 
-
-    this.effect = getItemProp(id, "effect", gameType);
-    this.setID = getItemProp(id, "itemSetId", gameType);
     const inbuiltUnique = getItemProp(catalyzedID ? catalyzedID : id, "uniqueEquip", gameType)?.toLowerCase();
     this.uniqueEquip = inbuiltUnique ?[inbuiltUnique] : [];
     this.onUse = (slot === "Trinket" && getItemProp(id, "onUseTrinket", gameType) === true);

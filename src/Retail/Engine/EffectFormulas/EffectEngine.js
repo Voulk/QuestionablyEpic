@@ -120,7 +120,7 @@ export function getEffectValue(effect, player, castModel, contentType, itemLevel
     }
   }
 
-  //console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));
+  console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));
   return bonus_stats;
 }
 
