@@ -90,17 +90,6 @@ export default function GameTypeSwitch(props) {
           </div>
         </Tooltip>
       </ToggleButton>
-
-      {/* ---------------------------------------------------------------------------------------------- */
-      /*                            Classic Game Type Toggle                           */
-      /* ---------------------------------------------------------------------------------------------- */}
-      <ToggleButton className={classes.root} value="Classic" aria-label="classicLabel">
-        <Tooltip title={t("GameTypeToggle.Classic")} arrow>
-          <div style={{ display: "inline-flex" }}>
-            <img src={ClassicLogo} alt={t("Mists of Pandaria")} />
-          </div>
-        </Tooltip>
-      </ToggleButton>
       {/* ---------------------------------------------------------------------------------------------- */
       /*                            Forever Game Type Toggle                           */
       /* ---------------------------------------------------------------------------------------------- */}
@@ -111,6 +100,17 @@ export default function GameTypeSwitch(props) {
           </div>
         </Tooltip>
       </ToggleButton>
+      {/* ---------------------------------------------------------------------------------------------- */
+      /*                            Classic Game Type Toggle                           */
+      /* ---------------------------------------------------------------------------------------------- */}
+      <ToggleButton className={classes.root} value="Classic" aria-label="classicLabel">
+        <Tooltip title={t("GameTypeToggle.Classic")} arrow>
+          <div style={{ display: "inline-flex" }}>
+            <img src={ClassicLogo} alt={t("Mists of Pandaria")} />
+          </div>
+        </Tooltip>
+      </ToggleButton>
+
 
     </ToggleButtonGroup>
   );

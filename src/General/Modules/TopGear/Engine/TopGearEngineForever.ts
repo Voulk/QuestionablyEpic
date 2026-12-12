@@ -539,7 +539,6 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
 
   }
 
-  console.log(effectList);
   for (var x = 0; x < effectList.length; x++) {
     const effect = effectList[x];
     effectStats.push(getEffectValue(effect, player, castModel, "Raid", effect.level, playerSettings, "Forever", setStats, setVariables));
@@ -547,7 +546,6 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
 
   const mergedEffectStats = mergeBonusStats(effectStats);
   compileStats(setStats, mergedEffectStats);
-  console.log(JSON.stringify(mergedEffectStats));
   statBreakdown.effects = mergedEffectStats;
   
 
@@ -571,7 +569,7 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
 
 
   builtSet.hardScore = Math.round(1000 * hardScore) / 1000;
-  console.log("SCORE" + hardScore)
+
   builtSet.setStats = setStats;
   //builtSet.enchantBreakdown = enchants;
   builtSet.report = report;
