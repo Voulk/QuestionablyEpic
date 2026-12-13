@@ -48,10 +48,6 @@ const initialState : RootState = {
     calculateEmbellishments: { value: true, options: [true, false], category: "embellishments", type: "selector", gameType: "Retail" },
     darkmoonHuntStat: { value: "Mastery", options: ["Mastery", "Versatility", "Crit", "Haste"], category: "embellishments", type: "selector", gameType: "Retail" },
 
-    //socketedGems: { value: 4, options: [0, 1, 2, 3, 4, 5, 6, 7, 8], category: "embellishments", type: "Entry", gameType: "Retail" },
-    
-    //gemSettings: {value: "Simple", options: ["Simple", /*"Precise (Beta)"*/], category: "topGear", type: "selector", gameType: "Retail"}, // TODO: Add a "Keep current".
-    //runeChoice: {value: "Automatic", options: ["Automatic", "Haste", "Crit", "Mastery"], category: "topGear", type: "selector", gameType: "Retail"},
     flaskChoice: {value: "Automatic", options: ["Automatic", "Crit", "Mastery", "Versatility", "Haste"], category: "topGear", type: "selector", gameType: "Retail"},
     liningUptime: { value: 60, options: [], category: "embellishments", type: "Entry", gameType: "Retail" },
 
@@ -60,7 +56,7 @@ const initialState : RootState = {
     fightLengthShaman: { value: "Long", options: ["Long", "Short"], category: "specSpecific", type: "selector", gameType: "Retail", spec: "Restoration Shaman" },
     innervateCountShaman: { value: 0, options: [], category: "specSpecific", type: "Entry", gameType: "Retail", spec: "Restoration Shaman" },
 
-    // Classic Settings
+    // === Classic Settings ===
     manaProfile: {value: "Standard", options: ["Standard", "More Efficient", "More Burst Healing"], category: "topGear", type: "selector", gameType: "Classic"},
     metric: {value: "HPS", options: ["HPS", "HPS + DPS"], category: "topGear", type: "selector", gameType: "Classic"},
     //classicGemSettings: {value: "Rare", options: ["Rare"], category: "topGear", type: "selector", gameType: "Classic"},
@@ -75,12 +71,13 @@ const initialState : RootState = {
     classicGemTypes: {value: "Secondary Focus", options: ["Intellect Focus", "Secondary Focus"], category: "topGear", type: "selector", gameType: "Classic"},
     classicMetaGem: {value: "Courageous Primal Diamond", options: ["Burning Primal Diamond", "Courageous Primal Diamond"], category: "topGear", type: "selector", gameType: "Classic"},
     includeEnchants: {value: "Yes", options: ["Yes", "No"], category: "topGear", type: "selector", gameType: "Classic"},
-
     thokTargets: {value: 2, options: [0, 1, 2, 3, 4, 5], category: "topGear", type: "selector", gameType: "Classic"},
-
 
     druidLevelSixtyTalent: {value: "Soul of the Forest", options: ["Soul of the Forest", "Force of Nature", "Incarnation"], category: "specSpecific", type: "selector", gameType: "Classic", spec: "Restoration Druid Classic"},
     
+    // == Forever Settings
+    includeEnchantsForever: {value: "Full", options: ["Full", "Budget", "None"], category: "enchants", type: "selector", gameType: "Forever"},
+    includeConsumablesForever: {value: "Full", options: ["Full", "Budget", "None"], category: "topGear", type: "selector", gameType: "Forever"},
 
   }, // "whisperingIncarnateIcon": "Alone", "enemyTargets": 1},
   patronStatus: "Standard", // Currently not used. Will be once we evolve app into a functional component.

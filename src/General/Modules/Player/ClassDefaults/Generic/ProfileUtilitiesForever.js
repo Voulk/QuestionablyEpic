@@ -12,16 +12,6 @@ export const getHasteClassic = (stats, hasteBuff = 1.05) => {
     return (1 + stats.haste / 425 / 100) * hasteBuff;
 }
 
-export const applyConsumables = (stats) => {
-    // Lesser Mana Oil
-    stats.mp5 += 10;
-    stats.healingpower += 24
-
-    // Food
-    stats.spirit += 20;
-
-    
-}
 
 export const applyRaidBuffs = (stats) => {
     const statBonuses = {};

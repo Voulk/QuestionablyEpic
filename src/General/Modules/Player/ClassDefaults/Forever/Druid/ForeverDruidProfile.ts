@@ -1,6 +1,6 @@
 import { CastProfile, PlayerSettings, SpellData, Stats } from "globalTypes";
 import ForeverDruidTalentData from "./ForeverDruidTalentData.json";  
-import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever, applyConsumables, applyForeverTalents } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
+import { applyRaidBuffs, getManaPool, getRawSpiritRegen, runForeverSpell, runProfileSpellForever, applyForeverTalents } from "General/Modules/Player/ClassDefaults/Generic/ProfileUtilitiesForever";
 import { convertStatPercentagesForever } from "../../Generic/ProfileUtilitiesForever";
 import druidRawTalents from "./ForeverDruidTalentData.json";
 import { compileProfileReportingData, completeCastProfile, getSpellEntry } from "../../Generic/ProfileUtilities";
@@ -45,7 +45,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const spellDB = JSON.parse(JSON.stringify(specSpellDB));
     const stats = JSON.parse(JSON.stringify(rawStats));
 
-    applyConsumables(stats);
+    //applyConsumables(stats);
 
 
     let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};

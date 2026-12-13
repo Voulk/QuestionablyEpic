@@ -489,6 +489,14 @@
           "title": "Include Enchants",
           "tooltip": "Whether or not to include enchants."
         },
+        "includeEnchantsForever": {
+          "title": "Include Enchants",
+          "tooltip": "Whether or not to include enchants."
+        },
+        "includeConsumablesForever": {
+          "title": "Include Consumables",
+          "tooltip": "Full uses all consumables including multiple elixirs. Budget uses Flasks, food, mana oil and potions. More options coming soon."
+        },
 
         "numManaTides": {
           "title": "Mana Tide #",

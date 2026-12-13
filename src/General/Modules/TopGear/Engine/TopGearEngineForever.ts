@@ -11,6 +11,8 @@ import { generateReportCode } from "General/Modules/TopGear/Engine/TopGearEngine
 import Item from "General/Items/Item";
 import { getEnchantByID } from "General/Engine/EnchantUtilities";
 import { contentTypes, Stats } from "globalTypes";
+import { getSetting } from "Retail/Engine/EffectFormulas/EffectUtilities";
+import { applyConsumables } from "General/Engine/EnchantUtilitiesForever";
 
 /**
  * == Top Gear Engine ==
@@ -480,7 +482,11 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
   statBreakdown.gear = gearStats;
   const setBonuses = builtSet.sets;
   const useSeq = false;
-  let enchantStats = {};
+  let enchantStats = {
+    'intellect': 0,
+    'spirit': 0,
+    'healingpower': 0,
+  };
   let evalStats: Stats = {};
   let hardScore = 0;
   let tierList = [];
@@ -510,14 +516,66 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
 
 
   // == Enchants ==
+  // We are going to rework this section. This is just a quickie. 
+  const enchants: {[key: string]: string | number | number[]} = {};
+  const enchantSetting = getSetting(playerSettings, "includeEnchantsForever");
+  if (enchantSetting !== "None") {
+      enchants["2H Weapon"] = "Insight";
+      enchants["1H Weapon"] = "Insight";
+
+      enchants["Offhand"] = "Wisdom";
+      enchantStats['intellect'] += 6;
+      enchantStats['spirit'] += 6;
+
+      enchants["Head"] = "Lesser Arcanum of Voracity";
+      enchantStats['spirit'] += 8;
+
+      enchants["Neck"] = "Healing Power";
+      enchantStats['healingpower'] += 11;
+
+      if (enchantSetting === "Full") {
+        enchants["Chest"] = "Greater Stats";
+        enchantStats['intellect'] += 4;
+        enchantStats['spirit'] += 4;
+      }
+      else if (enchantSetting === "Budget") {
+        // Apply partial enchants if needed
+        enchants["Chest"] = "Mystic Rugged Armor Kit";
+        enchantStats['healingpower'] += 6;
+      }
+
+      if (enchantSetting === "Full") {
+        enchants["Wrist"] = "Healing Power";
+        enchantStats['healingpower'] += 24;
+      }
+      else if (enchantSetting === "Budget") {
+        // Apply partial enchants if needed
+        enchants["Wrist"] = "Lesser Healing Power";
+        enchantStats['healingpower'] += 16;
+      }
+
+
+      enchants["Hands"] = "Mystic Rugged Armor Kit";
+      enchantStats['healingpower'] += 6;
+
+      enchants["Legs"] = "Lesser Arcanum of Voracity";
+      enchantStats['spirit'] += 8;
+
+      enchants["Feet"] = "Speed";
+  }
+
+
 
   // =====================
   // ==== Consumables ====
   // =====================
   const consumableStats: Stats = {};
+  const consumables = applyConsumables(consumableStats, playerSettings);
 
   // Add together the sets base stats & any enchants or gems we've added.
   compileStats(setStats, bonus_stats);
+  compileStats(setStats, enchantStats);
+  compileStats(setStats, consumableStats);
 
 
   let effectStats = [];
@@ -571,7 +629,7 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
   builtSet.hardScore = Math.round(1000 * hardScore) / 1000;
 
   builtSet.setStats = setStats;
-  //builtSet.enchantBreakdown = enchants;
+  builtSet.enchantBreakdown = enchants;
   builtSet.report = report;
   //builtSet.statBreakdown = statBreakdown;
   

@@ -190,6 +190,8 @@ export default function ItemCardReport(props) {
     else itemName = getTranslatedItemName(item.id, currentLanguage, "", gameType);
   }
 
+   if (item.suffix) itemName += " " + item.suffix;
+
   return (
     <Grid item xs={12}>
       <Card

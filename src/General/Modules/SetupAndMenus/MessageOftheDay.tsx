@@ -9,7 +9,7 @@ export default function MessageOfTheDay({ gameType = "Retail" }) {
   [
     "The Siege of Orgrimmar update is now live. Please report any bugs you find to the QE Live Discord.",
   ] : [
-    "QE Forever is now live for Resto Druid in an Alpha state. Please report any bugs to the QE discord."
+    "QE Forever is now live for Resto Druid in an Alpha state. Please report any bugs to the QE discord. Some portions might still be missing and you should treat everything as preliminary."
   ]
 ;
   if (messageOfTheDay.length === 0) return;
