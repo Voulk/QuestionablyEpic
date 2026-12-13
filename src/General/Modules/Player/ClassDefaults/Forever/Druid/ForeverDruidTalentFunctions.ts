@@ -47,7 +47,8 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
   }, // Bloom
   18562: ({ state, spellDB, talentValues, points }) => {}, // Swiftmend
   17111: ({ state, spellDB, talentValues, points }) => {
-    buffSpellPerc(getAllSpellRanks(spellDB, "Rejuvenation"), talentValues[0] || 0.03 * points)
+    buffSpellPerc(getAllSpellRanks(spellDB, "Rejuvenation"), (talentValues[0]) * points)
+
   }, // Improved Rejuvenation
   24968: ({ state, spellDB, talentValues, points }) => {}, // Tranquil Spirit
   17123: ({ state, spellDB, talentValues, points }) => {}, // Improved Tranquility
@@ -62,7 +63,7 @@ const druidTalentRegistry: Record<number, TalentEffectFunction> = {
 
   // Balance Tree
   16814: ({ state, spellDB, talentValues, points }) => {}, // Improved Wrath
-  1223081: ({ state, spellDB, talentValues, points }) => {
+  1223081: ({ state, spellDB, talentValues, points }) => { // Genesis
     buffSpellPerc(getAllSpellRanks(spellDB, "Rejuvenation"), talentValues[0] * points, 0)
     buffSpellPerc(getAllSpellRanks(spellDB, "Wild Growth"), talentValues[0] * points, 0)
     buffSpellPerc(getAllSpellRanks(spellDB, "Regrowth"), talentValues[0] * points, 1)

@@ -24,7 +24,7 @@ export const effectData = [
     effects: [
       {
         value: 720, 
-        efficiency: 0.7,
+        efficiency: 0.72,
         icd: 10,
         procRate: 1, // 100%
       },

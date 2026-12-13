@@ -539,7 +539,7 @@
     "SimCInput": {
       "SimCDialogueTitleClassic": "Paste Your QE Import String",
       "SimCDialogueTitleRetail": "Paste Your SimC String",
-      "SimCDialogueTitleForever": "Paste Your QE Import String",
+      "SimCDialogueTitleForever": "Paste Your SimC Import String",
       "SimCHeaderButtonLabel": "Import Gear",
       "SimCStringLabel": "Import String"
     },

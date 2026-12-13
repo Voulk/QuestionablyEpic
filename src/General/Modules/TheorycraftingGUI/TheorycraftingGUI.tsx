@@ -135,7 +135,7 @@ export default function TheorycraftingGUI(props) {
         setbestStatCombo(result);
       })} /> : null}
 
-      {/* <SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={talentsSelected} /> */}
+      { <SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={talentsSelected} /> }
 
       <div style={{ height: 100 }} />
     </Box>

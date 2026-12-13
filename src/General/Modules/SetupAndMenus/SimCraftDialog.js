@@ -44,7 +44,7 @@ export default function SimCraftInput(props) {
   const buttonVariant = props.variant;
   const gameType = useSelector((state) => state.gameType);
   const addonLink =
-    (gameType === "Classic" || gameType === "Forever")
+    (gameType === "Classic")
       ? "https://www.curseforge.com/wow/addons/qe-live-gear-importer-Classic"
       : "https://www.curseforge.com/wow/addons/simulationcraft";
 

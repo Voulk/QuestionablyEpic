@@ -119770,6 +119770,29 @@
         }
     },
     {
+        "name": "Bracers of the Unmade King",
+        "id": 280208,
+        "quality": 4,
+        "names": {
+            "cn": "",
+            "en": "Bracers of the Unmade King",
+            "ru": "",
+            "es": "",
+            "fr": "",
+            "de": ""
+        },
+        "itemClass": 4,
+        "itemSubClass": 1,
+        "slot": "Wrist",
+        "itemLevel": 65,
+        "stats": {
+            "stamina": 5185,
+            "intellect": 4074,
+            "spellpower": 4814,
+            "healingpower": 4814
+        }
+    },
+    {
         "name": "Darkened Apotheosis Signet",
         "id": 280213,
         "quality": 4,
