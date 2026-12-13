@@ -652,7 +652,7 @@ export class Player {
       // 1200 stats post-squish
       this.activeStats = {
         intellect: 3200,
-        haste: 1200,
+        haste: 1400,
         crit: 150,
         mastery: 1150,
         versatility: 400,
@@ -678,8 +678,8 @@ export class Player {
       this.castModels.push(new CastModel(spec, "Raid", "Farseer", 2));
       this.activeStats = {
         intellect: 3200,
-        haste: 240,
-        crit: 700,
+        haste: 400,
+        crit: 1200,
         mastery: 120,
         versatility: 410,
         stamina: 1900,
@@ -692,7 +692,7 @@ export class Player {
 
       this.activeStats = {
         intellect: 3200, 
-        haste: 1100,
+        haste: 1500,
         crit: 900,
         mastery: 800,
         versatility: 100,

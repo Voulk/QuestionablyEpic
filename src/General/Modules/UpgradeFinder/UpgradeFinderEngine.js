@@ -118,7 +118,10 @@ export function runUpgradeFinder(player, contentType, currentLanguage, playerSet
 
   const baseHPS = player.getHPS(contentType);
   //userSettings.dominationSockets = "Upgrade Finder";
-  const baseSet = runTopGear(baseItemList, wepList, player, contentType, baseHPS, moddedSettings, castModel);
+  const advancedSelections = {
+    flask: []
+  };
+  const baseSet = runTopGear(baseItemList, wepList, player, contentType, baseHPS, moddedSettings, castModel, advancedSelections);
   const baseScore = baseSet.itemSet.hardScore;
 
   const itemPoss = buildItemPossibilities(player, contentType, playerSettings, userSettings);
@@ -182,7 +185,8 @@ export function getSetItemLevel(itemSource, playerSettings, difficultyType = "dr
   }
   else if (instanceID === -98) {
     // Delves
-    itemLevel = 321 //itemLevels.crafted[playerSettings.craftedLevel]; // Temporary. Will need its own panel.
+    if (itemSlot === "Trinket") itemLevel = 321;
+    else itemLevel = 334 //itemLevels.crafted[playerSettings.craftedLevel]; // Temporary. Will need its own panel.
   }
   //else if (instanceID === 1209) itemLevel = 441; // Dawn of the Infinite, upgraded one time.
   else if (instanceID === -30) itemLevel = 359; // Honor. Currently unused.
@@ -362,7 +366,10 @@ function processItem(item, baseItemList, baseScore, player, contentType, baseHPS
   let newItemList = [...baseItemList];
   newItemList.push(item);
   const wepList = buildNewWepCombosUF(player, newItemList);
-  const newTGSet = runTopGear(newItemList, wepList, player, contentType, baseHPS, userSettings, castModel);
+  const advancedSelections = {
+      flask: []
+    };
+  const newTGSet = runTopGear(newItemList, wepList, player, contentType, baseHPS, userSettings, castModel, advancedSelections);
 
   const newScore = newTGSet.itemSet.hardScore;
   //const differential = Math.round(100*(newScore - baseScore))/100 // This is a raw int difference.
