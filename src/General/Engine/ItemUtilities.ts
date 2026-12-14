@@ -1184,11 +1184,13 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
       else if (gameType === "Forever" && source === "Dungeons" && sources) sourceCheck = (sources.sourceType === "dungeon" && item.itemLevel > 50);
       else if (gameType === "Forever" && source === "Quests" && sources) sourceCheck = (sources.sourceType === "quest" && item.itemLevel > 50);
       else if (gameType === "Forever" && source === "Raids" && sources) sourceCheck = (sources.sourceType === "raid");
-
       else if (source === "Pix" && sources) sourceCheck = (sources.sourceName === "Pix Xizzix"); 
 
       else if (!sources) sourceCheck = false;
     }
+
+    if (gameType === "Forever" && source === "T0.5") sourceCheck = (item.itemSetID && [1667].includes(item.itemSetID))
+
 
     const slot = getItemProp(item.id, "slot", gameType);
     const trinketChecks = (gameType === "Forever" || (slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem))

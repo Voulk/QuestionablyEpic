@@ -16,7 +16,7 @@ import { getTrinketEffectClassic} from "Classic/Engine/EffectFormulas/Generic/Tr
 import { getTrinketEffectForever } from "Classic/Engine/EffectFormulas/Generic/TrinketDataForever"
 import { getGenericEffectForever } from "Classic/Engine/EffectFormulas/Generic/EffectDataForever.ts"
 import { getGenericSet } from "Classic/Engine/EffectFormulas/Generic/GenericSets";
-
+import { getItemSetEffectForever } from "Classic/Databases/ForeverItemSetImplementations.ts"
 
 // Effect is a small "dictionary" with two key : value pairs.
 // The EffectEngine is basically a routing device. It will take your effect and effect type and grab the right formula from the right place.
@@ -125,6 +125,9 @@ export function getEffectValue(effect, player, castModel, contentType, itemLevel
       // Does NOT include trinkets, legendaries, set bonuses etc.
       bonus_stats = getGenericEffectForever(effectName, itemLevel, additionalData);
     } 
+    else if (effect.type === "set bonus") {
+      bonus_stats = getItemSetEffectForever(effectName, additionalData);
+    }
   }
 
   //console.log("ITEM EFFECT" + JSON.stringify(effectName) + ". Level" + itemLevel + ". Stats: " + JSON.stringify(bonus_stats));

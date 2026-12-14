@@ -1,5 +1,5 @@
 import { Box, Grid, Typography, Divider, Tooltip, IconButton } from "@mui/material";
-import WowheadTooltip from "General/Modules/GeneralComponents/WHTooltips";
+import WowheadTooltip from "General/Modules/GeneralComponents/WowheadTooltip";
 import HelpIcon from '@mui/icons-material/Help';
 import { getFolioIcon } from "Retail/Engine/EffectFormulas/Generic/PatchEffectItems/OmniumFolioData";
 import { getEnchantIcon } from "General/Engine/EnchantUtilities";

@@ -100,6 +100,7 @@ export class Item {
       this.stats = calcStatsAtLevelClassic(id, level);
     }
     else if (gameType === "Forever") {
+      this.setID = getItemProp(id, "itemSetID", gameType);
       this.quality = getItemProp(id, "quality", gameType);
       this.name = getItemProp(id, "name", gameType);
       this.stats = calcStatsAtLevelForever(this.level, getItemProp(id, "slot", gameType), getItemAllocations(id, [], gameType), this.quality);

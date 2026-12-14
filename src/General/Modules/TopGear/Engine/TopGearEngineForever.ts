@@ -5,7 +5,7 @@ import { CONSTRAINTS } from "../../../Engine/CONSTRAINTS";
 import Player from "../../Player/Player";
 import CastModel from "../../Player/CastModel";
 import { getEffectValue } from "../../../../Retail/Engine/EffectFormulas/EffectEngine";
-import { getItemSet, getSeasonalTier } from "Classic/Databases/RetailItemSetDB";
+import { getItemSet } from "Classic/Databases/ForeverItemSetDB";
 import { CONSTANTS } from "General/Engine/CONSTANTS";
 import { generateReportCode } from "General/Modules/TopGear/Engine/TopGearEngineShared"
 import Item from "General/Items/Item";
@@ -584,9 +584,10 @@ function evalSet(rawItemSet: ItemSet, player: Player, playerSettings: any, castM
   // == Set Bonuses ==
   // --- Item Set Bonuses (usually tier) ---
   let usedSets: any[] = []
+
   for (const set in setBonuses) {
     if (setBonuses[set] > 1) {
-      const itemSet: ItemEffect[] = getItemSet(set, setBonuses[set], player.getSpec())
+      const itemSet: ItemEffect[] = getItemSet(Number(set), setBonuses[set])
       itemSet.forEach(setBonus => {
         if (!usedSets.includes(setBonus.name)) {
           effectList = effectList.concat(setBonus);
