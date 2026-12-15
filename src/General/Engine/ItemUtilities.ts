@@ -1056,7 +1056,7 @@ export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: stri
 
     statString +=
       statsList[ind]["val"] > 0
-        ? statsList[ind]["val"] + " " + statName +
+        ? /*statsList[ind]["val"] + " " +*/ statName +
           " / " 
         : "";
   }
@@ -1140,16 +1140,17 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
   const acceptableWeaponTypes = getValidWeaponTypesBySpec(player.spec);
   const foreverExclusionList: number[] = [276877, 12604, 18691, 11782, 13374, 12968, 22330, 11677, 18450, 287018, 13395, 18693,
     13181, 13956, 11662, 22342, 280009, 11812, 16683, 287029, 11929, 13369, 18735, 18307, 12556, 18345, 280015, 18425, 13261, 17737,
-    22266, 10838, 14538, 18757, 279484, 278312, 278928, 278413, 278463, 
+    22266, 10838, 14538, 18757, 279484, 278312, 278928, 278413, 278463, 12103, 18295, 22311, 13386, 17741, 276745, 16700, 16705, 11634,
+    11807, 17748, 18684, 13283, 18314, 18695, 13353, 
   ]
   const itemExclusionList: number[] = [71393, 71398, 71578, 62458, 59514, 68711, 62472, 56465, 65008, 56466, 56354, 56327, 71576, 71395, 71581, 69198, 71390, 242398, 242399, 242401, 242404, 242403, 242396,
-          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543, 18295, 22311].concat(foreverExclusionList);
+          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
   
 
   itemDB = itemDB.filter(
     (key: any) =>
       (!("classReq" in key) || key.classReq.includes(player.spec)) &&
-      /*(!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&*/
+      (!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&
       (gameType === "Classic" || gameType === "Forever" || itemLevel > 70) &&
       (key.slot === "Back" ||
         (key.itemClass === 4 && acceptableArmorTypes.includes(key.itemSubClass)) ||

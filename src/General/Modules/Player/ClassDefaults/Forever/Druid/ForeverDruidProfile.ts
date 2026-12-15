@@ -89,9 +89,6 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
     const totalManaPool = manaPool + innervateRegen + consumableMana + regen * 12 * fightLength;
 
-    console.log("Set Stats");
-    console.log(JSON.stringify(state.statPercentages));
-
     // Filler casts
     const fillerBreakdown = {
         "Regrowth Rank 7": 0.35,
