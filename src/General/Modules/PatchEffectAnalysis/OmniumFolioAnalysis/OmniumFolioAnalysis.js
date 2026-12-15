@@ -120,7 +120,6 @@ function getEstimatedDPS(bonus_stats, player, contentType, playerSettings) {
 const getEffectAtLevel = (gemCombo, itemLevel, player, contentType, metric, playerSettings) => {
   const additionalData = {contentType: contentType, settings: playerSettings, setStats: player.activeStats, player: player, setVariables: []};
   const effect = getFolioEffect(gemCombo, itemLevel, additionalData);
-  console.log(effect);
   //const effect = getEffectValue({type: "embellishment", name: effectName}, player, player.getActiveModel(contentType), contentType, itemLevel, playerSettings, "Retail", player.activeStats, {});
   const expHPS = getEstimatedHPS(effect, player, contentType, playerSettings) || 0
   const expDPS = getEstimatedDPS(effect, player, contentType, playerSettings) || 0
@@ -187,7 +186,6 @@ export default function OmniumFolioAnalysis(props) {
 
   const playerSpec = props.player !== null ? props.player.getSpec() : "Unknown";
   const combos = getAllCombos();
-  console.log(combos);
   const helpBlurb = [t("EmbellishmentAnalysis.HelpText")];
   const helpText = [
     "",

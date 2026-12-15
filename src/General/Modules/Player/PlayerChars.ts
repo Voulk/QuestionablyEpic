@@ -80,7 +80,6 @@ export function createPlayerChars(importedSpec?: string): PlayerChars {
       this.activeChar = ls.get("activeChar") || 0;
       if (importedSpec) {
         // We have a specific spec query. 
-        console.log(importedSpec);
         let realSpecName = "";
         let importedSpecName = importedSpec.toLowerCase();
         if (importedSpecName === "holypriest") realSpecName = "Holy Priest";

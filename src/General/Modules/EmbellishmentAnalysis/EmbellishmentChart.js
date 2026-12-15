@@ -118,7 +118,6 @@ export default class EmbelChart extends PureComponent {
     const barColours = this.props.theme;
     let arr = [];
     let cleanedArray = [];
-    console.log(data);
     // 
     Object.entries(data)
       .map((key) => key[1])
