@@ -1146,11 +1146,10 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
           185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
   
 
-
   itemDB = itemDB.filter(
     (key: any) =>
       (!("classReq" in key) || key.classReq.includes(player.spec)) &&
-      (!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&
+      /*(!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&*/
       (gameType === "Classic" || gameType === "Forever" || itemLevel > 70) &&
       (key.slot === "Back" ||
         (key.itemClass === 4 && acceptableArmorTypes.includes(key.itemSubClass)) ||
@@ -1190,16 +1189,20 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
     }
 
     if (gameType === "Forever" && source === "T0.5") sourceCheck = (item.itemSetID && [1667].includes(item.itemSetID))
-
+    
 
     const slot = getItemProp(item.id, "slot", gameType);
     const trinketChecks = (gameType === "Forever" || (slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem))
      
     const foreverStatCheck = (gameType !== "Forever" || (slot == "Trinket" && item.stats['spellpower']) || 
                             ['intellect', 'spellpower', 'healingpower', 'spirit', 'mp5'].some(stat => Object.hasOwn(item.stats, stat) &&
-                            (!item.stats['healingpower'] || (item.stats['healingpower'] > item.stats['spellpower']))
+                            (!item.stats['healingpower'] || (item.stats['healingpower'] > (item.stats['spellpower'] || 0)))
                           )
     )
+
+    if (item.id === 280977) {
+      console.log(sourceCheck, foreverStatCheck);
+    }
 
     if (foreverStatCheck && 
         ((trinketChecks) || 
