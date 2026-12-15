@@ -108,11 +108,6 @@ const dungeonTrinketData: Effect[] = [
 // Any trinket that doesn't drop from a raid or dungeon.
 const otherTrinketData: Effect[] = [
     {
-    /* ---------------------------------------------------------------------------------------------- */
-    /*                                             TrinketName                                        */
-    /* ---------------------------------------------------------------------------------------------- */
-    /* 
-    */
     name: "Darkmoon Card: Blue Dragon",
     effects: [
       { // 
@@ -126,8 +121,48 @@ const otherTrinketData: Effect[] = [
       const effect = data[0]
       const procRate = 0.03;
 
-      bonus_stats.spirit = effect.value * effect.duration / 60 * 23 * procRate;
-      console.log("SPIRIT" + bonus_stats.spirit)
+      bonus_stats.spirit = effect.value * effect.duration / 60 * 24 * procRate;
+      
+      return bonus_stats;
+    }
+  },
+    {
+    name: "Serenity Field",
+    effects: [
+      { // 
+        stat: "spirit",
+        value: 72, 
+        duration: 15,
+        cooldown: 480
+      },
+    ],
+    runFunc: function(data: Array<effectData>, player: Player, itemLevel: number, additionalData: any) {
+      let bonus_stats: Stats = {};
+      const effect = data[0]
+      const fightLength = 5*60;
+
+      bonus_stats.spirit = effect.value * effect.duration / fightLength;
+      
+      return bonus_stats;
+    }
+  },
+  {
+    name: "Second Wind",
+    effects: [
+      { // 
+        stat: "mp5",
+        value: 63, 
+        duration: 10,
+        cooldown: 900
+      },
+    ],
+    runFunc: function(data: Array<effectData>, player: Player, itemLevel: number, additionalData: any) {
+      let bonus_stats: Stats = {};
+      const effect = data[0]
+      const fightLength = 5*60;
+
+      const totalManaGain = effect.value * 10;
+      bonus_stats.mp5 = totalManaGain / effect.cooldown * 5;
       
       return bonus_stats;
     }

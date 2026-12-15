@@ -1143,7 +1143,7 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
     22266, 10838, 14538, 18757, 279484, 278312, 278928, 278413, 278463, 
   ]
   const itemExclusionList: number[] = [71393, 71398, 71578, 62458, 59514, 68711, 62472, 56465, 65008, 56466, 56354, 56327, 71576, 71395, 71581, 69198, 71390, 242398, 242399, 242401, 242404, 242403, 242396,
-          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
+          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543, 18295, 22311].concat(foreverExclusionList);
   
 
   itemDB = itemDB.filter(
@@ -1199,10 +1199,6 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
                             (!item.stats['healingpower'] || (item.stats['healingpower'] > (item.stats['spellpower'] || 0)))
                           )
     )
-
-    if (item.id === 280977) {
-      console.log(sourceCheck, foreverStatCheck);
-    }
 
     if (foreverStatCheck && 
         ((trinketChecks) || 

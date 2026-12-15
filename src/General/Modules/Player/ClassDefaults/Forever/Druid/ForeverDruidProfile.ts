@@ -48,6 +48,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     //applyConsumables(stats);
 
 
+
     let initialState = {statBonuses: applyRaidBuffs(stats), talents: null, specSettings: {}};
     if (true) {
         // Insight
@@ -84,9 +85,12 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
     const rawSpiritRegen = getRawSpiritRegen(state.statPercentages, state.spec);
     const regen = rawSpiritRegen * 0.5 + state.statPercentages.mp5;
     const innervateRegen = ((rawSpiritRegen * 5) - rawSpiritRegen * 0.5) * (20 / 5)
+    const consumableMana = (fightLength / 2) * 1800;
 
-    const totalManaPool = manaPool + innervateRegen + regen * 12 * fightLength;
+    const totalManaPool = manaPool + innervateRegen + consumableMana + regen * 12 * fightLength;
 
+    console.log("Set Stats");
+    console.log(JSON.stringify(state.statPercentages));
 
     // Filler casts
     const fillerBreakdown = {
