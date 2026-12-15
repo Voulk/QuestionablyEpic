@@ -1,0 +1,10 @@
+[
+    {
+      "id": 13511,
+      "enchantType": "flask",
+      "name": "Flask of Distilled Wisdom",
+      "icon": "inv_potion_97",
+      "stat": "maxMana",
+      "statValue": 2000
+    }
+]

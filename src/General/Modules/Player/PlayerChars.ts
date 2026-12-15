@@ -29,16 +29,14 @@ export function createPlayerChars(importedSpec?: string): PlayerChars {
       let index = 0;
       if (playerChars.length !== 0) {
         playerChars.forEach(function (player: any) {
-          if (CONSTANTS.specs.includes(player.spec) || CONSTANTS.classicSpecs.includes(player.spec)) {
-            let newChar = new Player(player.charName, player.spec, index, player.region, player.realm, player.race, player.statWeights, player.gameType);
-            if (player.activeModelID) newChar.initializeModels(player.activeModelID.Raid, player.activeModelID.Dungeon);
-            if (player.savedPTRString) newChar.savedPTRString = player.savedPTRString;
-            //if (player.spec === "Restoration Shaman Classic") newChar.enabled = false;
-            specsAdded.push(player.spec);
-            charArray.push(newChar);
-            index += 1;
-          }
-
+          if (["Discipline Priest Forever", "Holy Paladin Forever", "Holy Priest Forever", "Restoration Shaman Forever"].includes(player.spec)) return;
+          let newChar = new Player(player.charName, player.spec, index, player.region, player.realm, player.race, player.statWeights, player.gameType);
+          if (player.activeModelID) newChar.initializeModels(player.activeModelID.Raid, player.activeModelID.Dungeon);
+          if (player.savedPTRString) newChar.savedPTRString = player.savedPTRString;
+          //if (player.spec === "Restoration Shaman Classic") newChar.enabled = false;
+          specsAdded.push(player.spec);
+          charArray.push(newChar);
+          index += 1;
 
         });
       } else {
@@ -64,8 +62,17 @@ export function createPlayerChars(importedSpec?: string): PlayerChars {
 
           //if (spec === "Holy Paladin Classic" || spec === "Restoration Shaman Classic") newChar.enabled = false;
           charArray.push(newChar);
+        }
+    })
 
-          
+      // Auto-add Forever Specs
+      CONSTANTS.foreverSpecs.forEach(spec => {
+        if (!(specsAdded.includes(spec)) && (spec.includes("Forever"))) { // TODO: Remove as we add the other specs.
+          const newName = spec.replace("Restoration", "Resto").replace("Discipline", "Disc").replace("Forever", "").replace("Monk", "");
+          let newChar = new Player(newName, spec, charArray.length, "US", "Default", "Default", "", "Forever");
+
+          //if (spec === "Holy Paladin Forever" || spec === "Restoration Shaman Forever") newChar.enabled = false;
+          charArray.push(newChar);
         }
     })
 
@@ -73,7 +80,6 @@ export function createPlayerChars(importedSpec?: string): PlayerChars {
       this.activeChar = ls.get("activeChar") || 0;
       if (importedSpec) {
         // We have a specific spec query. 
-        console.log(importedSpec);
         let realSpecName = "";
         let importedSpecName = importedSpec.toLowerCase();
         if (importedSpecName === "holypriest") realSpecName = "Holy Priest";

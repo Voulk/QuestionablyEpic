@@ -1,0 +1,788 @@
+{
+    "Rejuvenation Rank 1": [
+        {
+            "displayInfo": {
+                "id": 774,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 1"
+            },
+            "castTime": 0.0,
+            "cost": 25,
+            "flat": 8,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 2": [
+        {
+            "displayInfo": {
+                "id": 1058,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 2"
+            },
+            "castTime": 0.0,
+            "cost": 40,
+            "flat": 12,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 3": [
+        {
+            "displayInfo": {
+                "id": 1430,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 3"
+            },
+            "castTime": 0.0,
+            "cost": 75,
+            "flat": 23,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 4": [
+        {
+            "displayInfo": {
+                "id": 2090,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 4"
+            },
+            "castTime": 0.0,
+            "cost": 105,
+            "flat": 32,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 5": [
+        {
+            "displayInfo": {
+                "id": 2091,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 5"
+            },
+            "castTime": 0.0,
+            "cost": 135,
+            "flat": 42,
+            "coeff": 0.03,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 6": [
+        {
+            "displayInfo": {
+                "id": 3627,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 6"
+            },
+            "castTime": 0.0,
+            "cost": 160,
+            "flat": 51,
+            "coeff": 0.09,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 7": [
+        {
+            "displayInfo": {
+                "id": 8910,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 7"
+            },
+            "castTime": 0.0,
+            "cost": 195,
+            "flat": 71,
+            "coeff": 0.15,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 8": [
+        {
+            "displayInfo": {
+                "id": 9839,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 8"
+            },
+            "castTime": 0.0,
+            "cost": 235,
+            "flat": 94,
+            "coeff": 0.2,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 9": [
+        {
+            "displayInfo": {
+                "id": 9840,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 9"
+            },
+            "castTime": 0.0,
+            "cost": 280,
+            "flat": 124,
+            "coeff": 0.2,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 10": [
+        {
+            "displayInfo": {
+                "id": 9841,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 10"
+            },
+            "castTime": 0.0,
+            "cost": 335,
+            "flat": 161,
+            "coeff": 0.2,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Rejuvenation Rank 11": [
+        {
+            "displayInfo": {
+                "id": 25299,
+                "icon": "spell_nature_rejuvenation",
+                "spellName": "Rejuvenation",
+                "cat": "",
+                "rank": "Rank 11",
+                "maxRank": true
+            },
+            "castTime": 0.0,
+            "cost": 360,
+            "flat": 194,
+            "coeff": 0.2,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 12.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Wild Growth Rank 1": [
+        {
+            "displayInfo": {
+                "id": 408120,
+                "icon": "ability_druid_flourish",
+                "spellName": "Wild Growth",
+                "cat": "",
+                "rank": "Rank 1"
+            },
+            "castTime": 3.0,
+            "cost": 550,
+            "flat": 40,
+            "coeff": 0.0495,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 7.0,
+            "tickData": {
+                "tickRate": 1.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15,
+            "targets": 5
+        }
+    ],
+    "Wild Growth Rank 2": [
+        {
+            "displayInfo": {
+                "id": 1238214,
+                "icon": "ability_druid_flourish",
+                "spellName": "Wild Growth",
+                "cat": "",
+                "rank": "Rank 2"
+            },
+            "castTime": 3.0,
+            "cost": 755,
+            "flat": 60,
+            "coeff": 0.066,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 7.0,
+            "tickData": {
+                "tickRate": 1.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15,
+            "targets": 5
+        }
+    ],
+    "Wild Growth Rank 3": [
+        {
+            "displayInfo": {
+                "id": 1238215,
+                "icon": "ability_druid_flourish",
+                "spellName": "Wild Growth",
+                "cat": "",
+                "rank": "Rank 3",
+                "maxRank": true
+            },
+            "castTime": 3.0,
+            "cost": 1050,
+            "flat": 97,
+            "coeff": 0.066,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 7.0,
+            "tickData": {
+                "tickRate": 1.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15,
+            "targets": 5
+        }
+    ],
+    "Regrowth Rank 1": [
+        {
+            "displayInfo": {
+                "id": 8936,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 1"
+            },
+            "castTime": 2.0,
+            "cost": 70,
+            "flat": 87,
+            "coeff": 0.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 13,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 2": [
+        {
+            "displayInfo": {
+                "id": 8938,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 2"
+            },
+            "castTime": 2.0,
+            "cost": 125,
+            "flat": 164,
+            "coeff": 0.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 22,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 3": [
+        {
+            "displayInfo": {
+                "id": 8939,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 3"
+            },
+            "castTime": 2.0,
+            "cost": 170,
+            "flat": 235,
+            "coeff": 0.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 32,
+            "coeff": 0.0,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 4": [
+        {
+            "displayInfo": {
+                "id": 8940,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 4"
+            },
+            "castTime": 2.0,
+            "cost": 210,
+            "flat": 311,
+            "coeff": 0.0715,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 42,
+            "coeff": 0.0178,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 5": [
+        {
+            "displayInfo": {
+                "id": 8941,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 5"
+            },
+            "castTime": 2.0,
+            "cost": 250,
+            "flat": 394,
+            "coeff": 0.1573,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 52,
+            "coeff": 0.0391,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 6": [
+        {
+            "displayInfo": {
+                "id": 9750,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 6"
+            },
+            "castTime": 2.0,
+            "cost": 305,
+            "flat": 504,
+            "coeff": 0.2431,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 68,
+            "coeff": 0.0604,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 7": [
+        {
+            "displayInfo": {
+                "id": 9856,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 7"
+            },
+            "castTime": 2.0,
+            "cost": 370,
+            "flat": 645,
+            "coeff": 0.286,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 88,
+            "coeff": 0.071,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 8": [
+        {
+            "displayInfo": {
+                "id": 9857,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 8"
+            },
+            "castTime": 2.0,
+            "cost": 445,
+            "flat": 817,
+            "coeff": 0.286,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 113,
+            "coeff": 0.071,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Regrowth Rank 9": [
+        {
+            "displayInfo": {
+                "id": 9858,
+                "icon": "spell_nature_resistnature",
+                "spellName": "Regrowth",
+                "cat": "",
+                "rank": "Rank 9",
+                "maxRank": true
+            },
+            "castTime": 2.0,
+            "cost": 525,
+            "flat": 1021,
+            "coeff": 0.286,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        },
+        {
+            "flat": 142,
+            "coeff": 0.071,
+            "spellType": "buff",
+            "buffType": "heal",
+            "buffDuration": 21.0,
+            "tickData": {
+                "tickRate": 3.0,
+                "tickOnCast": false
+            },
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Healing Touch Rank 7": [
+        {
+            "displayInfo": {
+                "id": 8903,
+                "icon": "spell_nature_healingtouch",
+                "spellName": "Healing Touch",
+                "cat": "",
+                "rank": "Rank 7"
+            },
+            "castTime": 3.5,
+            "cost": 425,
+            "flat": 898,
+            "coeff": 0.65,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Healing Touch Rank 8": [
+        {
+            "displayInfo": {
+                "id": 9758,
+                "icon": "spell_nature_healingtouch",
+                "spellName": "Healing Touch",
+                "cat": "",
+                "rank": "Rank 8"
+            },
+            "castTime": 3.5,
+            "cost": 520,
+            "flat": 1173,
+            "coeff": 0.95,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Healing Touch Rank 9": [
+        {
+            "displayInfo": {
+                "id": 9888,
+                "icon": "spell_nature_healingtouch",
+                "spellName": "Healing Touch",
+                "cat": "",
+                "rank": "Rank 9"
+            },
+            "castTime": 3.5,
+            "cost": 630,
+            "flat": 1516,
+            "coeff": 1.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Healing Touch Rank 10": [
+        {
+            "displayInfo": {
+                "id": 9889,
+                "icon": "spell_nature_healingtouch",
+                "spellName": "Healing Touch",
+                "cat": "",
+                "rank": "Rank 10"
+            },
+            "castTime": 3.5,
+            "cost": 755,
+            "flat": 1920,
+            "coeff": 1.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ],
+    "Healing Touch Rank 11": [
+        {
+            "displayInfo": {
+                "id": 25297,
+                "icon": "spell_nature_healingtouch",
+                "spellName": "Healing Touch",
+                "cat": "",
+                "rank": "Rank 11",
+                "maxRank": true
+            },
+            "castTime": 3.5,
+            "cost": 840,
+            "flat": 2332,
+            "coeff": 1.0,
+            "spellType": "heal",
+            "secondaries": [
+                "crit"
+            ],
+            "expectedOverheal": 0.15
+        }
+    ]
+}

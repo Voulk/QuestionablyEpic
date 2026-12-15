@@ -68,6 +68,13 @@ export const STATCONVERSIONCLASSIC = {
   } as Record<string, number>,
 }
 
+export const STATCONVERSIONFOREVER = {
+  HASTE: 10,
+  CRIT: 14,
+  HIT: 10,
+  EXPERTISE: 10,
+}
+
 
   // Classic Stat percentages
   /*
@@ -159,6 +166,9 @@ export const translatedStat = {
     ru: "Bonus DPS",
   },
   bonushealing: { // Classic
+    en: "Healing"
+  },
+  healingpower: { // Classic
     en: "Healing"
   },
   mp5: { // Classic

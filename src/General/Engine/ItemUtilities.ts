@@ -3,8 +3,10 @@ import { embellishmentDB } from "../../Databases/EmbellishmentDB";
 import { getOnyxAnnuletEffect } from "Retail/Engine/EffectFormulas/Generic/PatchEffectItems/OnyxAnnuletData";
 import { getCircletEffect } from "Retail/Engine/EffectFormulas/Generic/PatchEffectItems/CyrcesCircletData";
 import classicItemDB from "Databases/ClassicItemDB.json";
+import foreverItemDB from "Databases/Forever/ForeverItemDB.json";
 import { randPropPoints } from "../../Retail/Engine/RandPropPointsBylevel";
 import { randPropPointsClassic } from "../../Retail/Engine/RandPropPointsBylevelClassic";
+import randPropPointsForever from "Retail/Engine/RandPropPointsForever.json";
 import { combat_ratings_mult_by_ilvl, combat_ratings_mult_by_ilvl_jewl } from "../../Retail/Engine/CombatMultByLevel";
 import { getEffectValue } from "../../Retail/Engine/EffectFormulas/EffectEngine";
 import SPEC from "./SPECS";
@@ -20,6 +22,7 @@ import { classicGemDB } from "Databases/ClassicGemDB";
 import { ItemDamageTwoHand } from "Retail/Engine/ItemDamageTwoHand";
 import { ItemDamageOneHand } from "Retail/Engine/ItemDamageOneHand";
 import { setBounds } from "./CONSTRAINTS";
+import { Stats } from "globalTypes";
 
 
 
@@ -56,6 +59,17 @@ export function getValidArmorTypes(spec: string) {
       return [0, 2, 8, 11]; // Misc + Plate
     case "Restoration Shaman Classic":
       return [0, 3, 6, 9, 11]; // Misc + Plate + Shields
+
+    // Forever Specs. It's vanilla so no bonus for wearing same-armor type.
+    case "Holy Priest Forever":
+    case "Discipline Priest Forever":
+      return [0, 1]; // Misc + Cloth
+    case "Holy Paladin Forever":
+      return [0, 1, 2, 3, 4, 6]; // Misc + Plate + Shields
+    case "Restoration Druid Forever":
+      return [0, 1, 2, 8]; // Misc + Leather + Idols
+    case "Restoration Shaman Forever":
+      return [0, 1, 2, 3, 6]; // Misc + Mail + Shields
     default:
       return [-1];
   }
@@ -114,12 +128,17 @@ export function getValidWeaponTypes(spec: string, slot: string) {
         case "Holy Priest Classic":
         case SPEC.DISCPRIEST:
         case "Discipline Priest Classic":  
+        case "Discipline Priest Forever":
+        case "Holy Priest Forever":
           return [4, 10, 15, 19];
         case "Holy Paladin Classic":
+        case "Holy Paladin Forever":
           return [0, 1, 4, 5, 6, 7, 8, 11];
         case "Restoration Druid Classic":
+        case "Restoration Druid Forever":
           return [4, 5, 6, 10, 11, 13, 15];
         case "Restoration Shaman Classic":
+        case "Restoration Shaman Forever":
           return [0, 1, 4, 5, 10, 11, 13, 15];
 
         case "Mistweaver Monk Classic":
@@ -352,13 +371,19 @@ export function getValidWeaponTypesBySpec(spec: string) {
     case SPEC.DISCPRIEST:
       return [4, 10, 15, 19];
     case "Holy Paladin Classic":
+    case "Holy Paladin Forever":
       return [0, 1, 4, 5, 6, 7, 8, 11];
     case "Restoration Druid Classic":
+    case "Restoration Druid Forever":
       return [4, 5, 10, 11, 13, 15];
     case "Restoration Shaman Classic":
+    case "Restoration Shaman Forever":
       return [0, 1, 4, 5, 6, 10, 11, 13, 15];
     case "Holy Priest Classic":
     case "Discipline Priest Classic":
+    case "Discipline Priest Forever":
+    case "Holy Priest Forever":
+    
       return [4, 10, 15, 19];
     default:
       return [-1, 0];
@@ -487,7 +512,7 @@ function sortItems(container: any[]) {
 }
 
 export function getItemDB(gameType = "Retail") {
-  return gameType === "Retail" ? itemDB : classicItemDB;
+  return gameType === "Retail" ? itemDB : gameType === "Classic" ? classicItemDB : foreverItemDB;
 }
 
 export function getDifferentialByID(diffList: any, id: number, level: number) {
@@ -552,6 +577,7 @@ export function getTranslatedItemName(id: number, lang: string, effect: any, gam
   //else {
     // @ts-ignore
   if (gameType === "Classic") return classicItemDB.filter((item) => item.id === id)[0].names[lang];
+  else if (gameType === "Forever") return foreverItemDB.filter((item) => item.id === id)[0].names[lang];
   else if (idAsString in nameDB && nameDB[idAsString][lang]) return nameDB[idAsString][lang];
   else return "Unknown Item";
 }
@@ -690,7 +716,8 @@ export function getItemAllocations(id: number, missiveStats: any[] = [], gameTyp
 
 // Returns which secondary item category a given slot falls in.
 function getItemCat(slot: string, gameType: gameTypes = "Retail") {
-  if (gameType === "Classic" && ["Offhand", "Shield", "Holdable"].includes(slot)) return 2;
+  if ((gameType === "Classic" || gameType === "Forever") && ["Offhand", "Shield", "Holdable"].includes(slot)) return 2;
+  else if (gameType === "Forever" && slot === "1H Weapon") return 0;
   switch (slot) {
     case "Head":
     case "Chest":
@@ -924,6 +951,48 @@ export function calcStatsAtLevel(itemLevel: number, slot: string, statAllocation
   return stats;
 }
 
+// Calculates the intellect and secondary stats an item should have at a given item level.
+// This uses the RandPropPointsByLevel and CombatMultByLevel tables and returns a dictionary object of stats.
+// Stat allocations are passed to the function from our Item Database.
+export function calcStatsAtLevelForever(itemLevel: number, slot: string, statAllocations: any, rarity: number) {
+  let combat_mult = 0;
+
+  let stats: Stats = {}; 
+
+  let rarityString = {
+    1: "GoodF",
+    2: "GoodF",
+    3: "SuperiorF",
+    4: "EpicF",
+    5: "EpicF",
+    6: "EpicF"
+  }[rarity]
+
+  let rand_prop = randPropPointsForever[itemLevel.toString()][rarityString][getItemCat(slot, "Forever")];
+  //if (slot == "Finger" || slot == "Neck") combat_mult = combat_ratings_mult_by_ilvl_jewl[itemLevel];
+  //else combat_mult = combat_ratings_mult_by_ilvl[itemLevel];
+
+  // These stats should be precise, and never off by one.
+  for (var key in statAllocations) {
+    let allocation = statAllocations[key];
+
+    if (["haste", "crit", "mp5", "spirit", "versatility", "spirit", "spellpower", "healingpower"].includes(key) && allocation > 0) {
+      //stats[key] = Math.floor(Math.floor(rand_prop * allocation * 0.0001 + 0.5) * combat_mult);
+      stats[key] = Math.round(rand_prop * allocation * 0.0001);
+    } 
+    else if (key === "leech") {
+      stats[key] = Math.round(rand_prop * allocation * 0.0001);
+    }
+    else if (key === "intellect") {
+      stats[key] = Math.round(rand_prop * allocation * 0.0001 * 1);
+    } else if (key === "stamina") {
+      // todo
+    }
+  }
+
+  return stats;
+}
+
 export function buildStatString(stats: Stats, effect: ItemEffect, lang: string = "en") {
   let statString = "";
   let statsList = [];
@@ -960,18 +1029,23 @@ export function buildStatString(stats: Stats, effect: ItemEffect, lang: string =
   return statString.slice(0, -3); // We slice here to remove excess slashes and white space from the end.
 }
 
-export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: string = "en") {
+export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: string = "en", gameType: gameTypes = "Retail") {
   let statString = "";
   let statsList = [];
-  const ignoreList = ["stamina", "bonus_stats", "strength", "agility", "intellect", "leech", "hit", "weaponSwingSpeed", "averageDamage"];
+  const ignoreList = gameType === "Forever" ? ["spellpower","stamina", "bonus_stats", "strength", "agility", "leech", "hit", "weaponSwingSpeed", "averageDamage"] :
+                      ["stamina", "bonus_stats", "strength", "agility", "intellect", "leech", "hit", "weaponSwingSpeed", "averageDamage"];
 
   for (const [statkey, statvalue] of Object.entries(stats)) {
     if (!ignoreList.includes(statkey)) statsList.push({ key: statkey, val: statvalue });
   }
 
+  //if (statsList.some(stat => stat.key === "healingpower")) statsList = statsList.filter(stat => stat.key !== "spellpower");
+
   statsList = statsList.sort(function (a: any, b: any) {
     return b.val - a.val;
   });
+
+
 
   //if (stats.intellect) statString = stats.intellect + " Int / ";
 
@@ -982,7 +1056,7 @@ export function buildStatStringSlim(stats: Stats, effect: ItemEffect, lang: stri
 
     statString +=
       statsList[ind]["val"] > 0
-        ? statName +
+        ? /*statsList[ind]["val"] + " " +*/ statName +
           " / " 
         : "";
   }
@@ -1060,17 +1134,24 @@ function checkAutoAddLevelOk(item: any, itemLevelReq: number) {
 // It is useful to have some items to work with.
 export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: number, source: string = "", maxChecked = false) {
   let itemDB = getItemDB(gameType);
+
   //player.clearActiveItems();
   const acceptableArmorTypes = getValidArmorTypes(player.spec);
   const acceptableWeaponTypes = getValidWeaponTypesBySpec(player.spec);
+  const foreverExclusionList: number[] = [276877, 12604, 18691, 11782, 13374, 12968, 22330, 11677, 18450, 287018, 13395, 18693,
+    13181, 13956, 11662, 22342, 280009, 11812, 16683, 287029, 11929, 13369, 18735, 18307, 12556, 18345, 280015, 18425, 13261, 17737,
+    22266, 10838, 14538, 18757, 279484, 278312, 278928, 278413, 278463, 12103, 18295, 22311, 13386, 17741, 276745, 16700, 16705, 11634,
+    11807, 17748, 18684, 13283, 18314, 18695, 13353, 
+  ]
   const itemExclusionList: number[] = [71393, 71398, 71578, 62458, 59514, 68711, 62472, 56465, 65008, 56466, 56354, 56327, 71576, 71395, 71581, 69198, 71390, 242398, 242399, 242401, 242404, 242403, 242396,
-          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543]
+          185836, 185846, 190652, 219309, 232545, 219317, 178826, 232543].concat(foreverExclusionList);
+  
 
   itemDB = itemDB.filter(
     (key: any) =>
       (!("classReq" in key) || key.classReq.includes(player.spec)) &&
       (!("classRestriction" in key) || (key.classRestriction.includes(player.spec) || player.spec.includes(key.classRestriction))) &&
-      (gameType === "Classic" || itemLevel > 70) &&
+      (gameType === "Classic" || gameType === "Forever" || itemLevel > 70) &&
       (key.slot === "Back" ||
         (key.itemClass === 4 && acceptableArmorTypes.includes(key.itemSubClass)) ||
         key.slot === "Holdable" ||
@@ -1100,13 +1181,29 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
       else if (source === "ClassicPVP" && sources)  sourceCheck = sources.instanceId === -30;
       else if (source === "AllRep" && sources) sourceCheck = [-12, -6].includes(sources.instanceId);
       else if (source === "Rep & Professions" && sources) sourceCheck = [-12, -6, -4].includes(sources.instanceId);
+      else if (gameType === "Forever" && source === "Dungeons" && sources) sourceCheck = (sources.sourceType === "dungeon" && item.itemLevel > 50);
+      else if (gameType === "Forever" && source === "Quests" && sources) sourceCheck = (sources.sourceType === "quest" && item.itemLevel > 50);
+      else if (gameType === "Forever" && source === "Raids" && sources) sourceCheck = (sources.sourceType === "raid");
+      else if (source === "Pix" && sources) sourceCheck = (sources.sourceName === "Pix Xizzix"); 
+
       else if (!sources) sourceCheck = false;
     }
-     
+
+    if (gameType === "Forever" && source === "T0.5") sourceCheck = (item.itemSetID && [1667].includes(item.itemSetID))
+    
+
     const slot = getItemProp(item.id, "slot", gameType);
-    if (
-        ((slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem) || 
-        (slot !== 'Trinket' && item.stats.intellect && !item.stats.hit) ||
+    const trinketChecks = (gameType === "Forever" || (slot === 'Trinket' && item.levelRange && item.levelRange.length > 0 && !item.offspecItem))
+     
+    const foreverStatCheck = (gameType !== "Forever" || (slot == "Trinket" && item.stats['spellpower']) || 
+                            ['intellect', 'spellpower', 'healingpower', 'spirit', 'mp5'].some(stat => Object.hasOwn(item.stats, stat) &&
+                            (!item.stats['healingpower'] || (item.stats['healingpower'] > (item.stats['spellpower'] || 0)))
+                          )
+    )
+
+    if (foreverStatCheck && 
+        ((trinketChecks) || 
+        (slot !== 'Trinket' && (item.stats.intellect || gameType === "Forever") && !item.stats.hit) ||
         (gameType === "Retail" && ["Finger", "Neck"].includes(slot))) && 
         (!(itemExclusionList.includes(item.id))) && sourceCheck) { 
           let ilvlBoost = (maxChecked && gameType === "Classic" && ["T16", "T16+"].includes(source) && item.maxUpgrades) ? item.maxUpgrades : 0;
@@ -1114,8 +1211,8 @@ export function autoAddItems(player: Player, gameType: gameTypes, itemLevel: num
             if ([2883, 2895].includes(sources.encounterId) && itemLevel === 334) ilvlBoost = 10;
             else ilvlBoost = 0;
           }
-          
-          const newItem = new Item(item.id, item.name, slot, 0, "", 0, gameType === "Classic" ? (item.itemLevel + ilvlBoost) : (itemLevel + ilvlBoost), "", gameType);
+
+          const newItem = new Item(item.id, item.name, slot, 0, "", 0, gameType === "Classic" ? (item.itemLevel + ilvlBoost) : gameType === "Forever" ? (item.itemLevel) : (itemLevel + ilvlBoost), "", gameType);
          
           if (gameType === "Retail") newItem.quality = 4;
           
