@@ -7,19 +7,24 @@ import TCPanel from "./TCPanel";
 import StatScalingChart from "./StatScalingPanel";
 import { useSelector } from "react-redux";
 import { RootState } from "Redux/Reducers/RootReducer";
-import { buildBestDistChart, buildStatWeights, buildTCStatChart } from "General/Modules/Player/ClassDefaults/Generic/RampTestSuite"
+import { buildBestDistChart, buildStatWeights, buildStatWeightsForever, buildTCStatChart } from "General/Modules/Player/ClassDefaults/Generic/RampTestSuite"
 import SequenceDataTable from "../SequenceGenerator/SequenceDataTable";
 import ModelInformationTabs from "./ModelInformationTabs";
+import { TalentNodeData } from "./ForeverTalentPanel/ForeverTalentTypes";
 
 import { getSelectedTalentsFromString } from "General/Modules/Player/ClassDefaults/Generic/TalentStrings/TalentDecoder"
 import { CONSTANTS } from "General/Engine/CONSTANTS";
 import BestInSlotPanel from "./BestDistributionPanel";
+import { Stats } from "globalTypes";
+import { importTalents } from "./ForeverTalentPanel/ForeverTalentSerialization";
 
+import ForeverDruidTalentData  from "General/Modules/Player/ClassDefaults/Forever/Druid/ForeverDruidTalentData.json"
 
 export default function TheorycraftingGUI(props) {
     const player = props.player;
     const selectedSpec = player.getSpec();
     const contentType = useSelector((state: RootState) => state.contentType);
+    const gameType = useSelector((state: RootState) => state.gameType);
     const profiles = player.getAllModels(contentType);
 
     const [activeResult, setActiveResult] = useState({healing: 1, damage: 1,
@@ -37,7 +42,15 @@ export default function TheorycraftingGUI(props) {
     const [statChart, setStatChart] = useState([]);
     const [currentWeights, setCurrentWeights] = useState({ haste: 0.2, crit: 0.2, mastery: 0.2, versatility: 0.2, intellect: 1 });
 
-    const [stats, setStats] = useState<Stats>({
+    const [stats, setStats] = useState<Stats>(gameType === "Forever" ? {
+        spellpower: 600,
+        healingpower: 800,
+        intellect: 300,
+        spirit: 250,
+        mp5: 100,
+        crit: 200,
+        haste: 100,
+    } : {
         intellect: 3400,
         haste: 500,
         crit: 1200,
@@ -47,7 +60,10 @@ export default function TheorycraftingGUI(props) {
     const [bestStatCombo, setbestStatCombo] = useState({haste: 1, crit: 1, mastery: 1, versatility: 1});
     const [selectedProfile, setSelectedProfile] = useState(profiles[0]);
     const [talentString, setTalentString] = useState(profiles[0].talents);
-    const talentsSelected = getSelectedTalentsFromString(selectedProfile.talents, selectedSpec);
+    const [foreverTalents, setForeverTalents] = useState<TalentNodeData[]>(() =>
+        importTalents(ForeverDruidTalentData as TalentNodeData[], profiles[0].talents ?? "") ?? (ForeverDruidTalentData as TalentNodeData[]));
+    const talentsSelected = gameType === "Retail" ?  getSelectedTalentsFromString(selectedProfile.talents, selectedSpec) : foreverTalents;
+    
     const params = {
         filler: {
             hw: 0, ch: 1
@@ -73,7 +89,8 @@ export default function TheorycraftingGUI(props) {
         const statResults = buildTCStatChart(selectedProfile.runCastModel, playerData)
         setActiveResult(result);
         setStatChart(statResults);
-        setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))
+        if (gameType === "Forever") setCurrentWeights(buildStatWeightsForever(playerData, selectedProfile.runCastModel, {}))
+        else setCurrentWeights(buildStatWeights(playerData, selectedProfile.runCastModel, {}))
     }
 
     const rows: SpellRow[] = [];
@@ -98,22 +115,27 @@ export default function TheorycraftingGUI(props) {
             selectedProfile={selectedProfile}
             onProfileChange={setSelectedProfile}
             onRunProfile={runProfile}
+            gameType={gameType}
         />
  
       {/* Charts flow vertically below */}
       <ModelInformationTabs
             activeResult={activeResult}
             selectedTalents={talentsSelected}
+            onTalentsChange={setForeverTalents}
+            className={String(selectedSpec).replace(" Forever", "").split(" ").pop()}
+            gameType={gameType}
+                        defaultTalentString={typeof (selectedProfile as any).defaultTalents === "string" ? (selectedProfile as any).defaultTalents : undefined}
         />
 
-      <StatScalingChart data={statChart} currentWeights={currentWeights} />
+      {gameType === "Retail" ? <StatScalingChart data={statChart} currentWeights={currentWeights} /> : null}
  
       {/* Future panels go here */}
-      <BestInSlotPanel stats={bestStatCombo} onRun={() => buildBestDistChart(selectedProfile.runCastModel, playerData).then(result => {
+      {gameType === "Retail" ? <BestInSlotPanel stats={bestStatCombo} onRun={() => buildBestDistChart(selectedProfile.runCastModel, playerData).then(result => {
         setbestStatCombo(result);
-      })} />
+      })} /> : null}
 
-      {/*<SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={[]} />*/}
+      { <SequenceDataTable data={""} spec={selectedSpec} stats={stats} talents={talentsSelected} /> }
 
       <div style={{ height: 100 }} />
     </Box>

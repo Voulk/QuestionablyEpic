@@ -529,10 +529,10 @@ export default function TopGear(props: any) {
       flask: selectedFlasks
     }
 
-    if (gameType === "Retail") {
+    if (gameType === "Retail" || gameType === "Forever") {
       //console.log(instance);
 
-      runWorker("Retail", {
+      runWorker(gameType, {
         itemList,
         wepCombos,
         strippedPlayer,
@@ -566,7 +566,8 @@ export default function TopGear(props: any) {
           console.log(err);
           setBtnActive(true);
         });
-    } else if (gameType === "Classic") {
+    } 
+    else if (gameType === "Classic") {
         console.log("Initiating Top Gear Classic");
         const reforgeOn = !(getSetting(playerSettings, "reforgeSetting") === "Dont reforge");
         const t0 = performance.now();
@@ -774,6 +775,10 @@ export default function TopGear(props: any) {
     { label: getTranslatedSlotName("weapons", currentLanguage), slotName: "AllMainhands" },
     { label: getTranslatedSlotName("offhands", currentLanguage), slotName: "Offhands" },
   ];
+
+  if (gameType === "Forever") {
+    slotList.push({ label: getTranslatedSlotName("relics", currentLanguage), slotName: "Relics & Wands" })
+  }
 
   return (
     <div className={classes.root}>

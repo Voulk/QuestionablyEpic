@@ -27,6 +27,7 @@ type SpellData = {
     castTime: number;
     cost: number;
     coeff: number;
+    flat?: number; // Used in Classic iterations
     aura: number;
     school?: string;
     expectedOverheal: number;
@@ -128,7 +129,7 @@ declare type ProfileEntry = {
 declare type CastProfile = ProfileEntry[]
 
 declare type contentTypes = "Raid" | "Dungeon";
-declare type gameTypes = "Retail" | "Classic";
+declare type gameTypes = "Retail" | "Classic" | "Forever";
 
 // Unimplemented for now.
 declare type playerSpecs = "Restoration Druid" | "Mistweaver Monk" | "Restoration Shaman" | "Holy Priest" | "Discipline Priest" | "Preservation Evoker" | "Holy Paladin";
@@ -224,3 +225,12 @@ declare type ClassicEffectData =
   }
 
 
+// Forever
+export interface TalentEffectContext {
+  state: any;
+  spellDB: SpellDB;
+  talentValues: Record<string, any>; 
+  points: number;                   
+}
+
+export type TalentEffectFunction = (context: TalentEffectContext) => void;

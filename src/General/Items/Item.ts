@@ -1,4 +1,4 @@
-import { calcStatsAtLevel, calcStatsAtLevelClassic, getItemAllocations, getItemDB, getItemProp } from "../Engine/ItemUtilities";
+import { calcStatsAtLevel, calcStatsAtLevelClassic, calcStatsAtLevelForever, getItemAllocations, getItemDB, getItemProp } from "../Engine/ItemUtilities";
 import { CONSTRAINTS, setBounds } from "../Engine/CONSTRAINTS";
 import { CONSTANTS } from "General/Engine/CONSTANTS";
 
@@ -67,6 +67,7 @@ export class Item {
   constructor(id: number, name: string, slot: string, socket: number, tertiary: string, softScore: number = 0, level: number, bonusIDS: string, gameType: gameTypes = "Retail", catalyzedID = 0) {
     this.id = id;
     this.name = name;
+
     this.level = setBounds(level, CONSTRAINTS.Retail.minItemLevel, CONSTRAINTS.Retail.maxItemLevel); //Math.max(1, Math.min(300, level));
     this.slot = slot;
     this.socket = socket;
@@ -75,9 +76,6 @@ export class Item {
     this.softScore = softScore;
     this.uniqueHash = this.getUnique(id);
 
-
-    this.effect = getItemProp(id, "effect", gameType);
-    this.setID = getItemProp(id, "itemSetId", gameType);
     const inbuiltUnique = getItemProp(catalyzedID ? catalyzedID : id, "uniqueEquip", gameType)?.toLowerCase();
     this.uniqueEquip = inbuiltUnique ?[inbuiltUnique] : [];
     this.onUse = (slot === "Trinket" && getItemProp(id, "onUseTrinket", gameType) === true);
@@ -100,15 +98,13 @@ export class Item {
       if (slot === "Waist"/* || slot.includes("Weapon")*/) this.classicSockets.sockets = sockets ? [...sockets.gems, 'prismatic'] : ['prismatic'];
  
       this.stats = calcStatsAtLevelClassic(id, level);
-
-
-      /*this.customOptions = [
-        {label: "No Reforge", id: [0]},
-        {label: "Reforge Mastery to Haste", id: [1]},
-        {label: "Reforge Mastery to Crit", id: [2]},
-                          ]
-      this.selectedOptions = this.customOptions[0].id;*/
-      //this.stats = calcStatsAtLevelClassic(this.level - 1, getItemProp(id, "slot", gameType), itemAllocations);
+    }
+    else if (gameType === "Forever") {
+      this.setID = getItemProp(id, "itemSetID", gameType);
+      this.quality = getItemProp(id, "quality", gameType);
+      this.name = getItemProp(id, "name", gameType);
+      this.stats = calcStatsAtLevelForever(this.level, getItemProp(id, "slot", gameType), getItemAllocations(id, [], gameType), this.quality);
+      this.effect = getItemProp(id, "effect", gameType);
     }
     else if (gameType === "Retail") {
       if (this.id === 228411) this.primGems = [228639, 228638, 228640];
@@ -116,7 +112,6 @@ export class Item {
         if (tertiary !== "Leech") tertiary = "Leech"; // These special helms always have leech but apply it via bonus ID for some reason.
       }
       this.stats = calcStatsAtLevel(this.level, getItemProp(catalyzedID ? catalyzedID : id, "slot", gameType), getItemAllocations(catalyzedID ? catalyzedID : id, [], gameType), tertiary);
-
 
 
       // TEMPORARY

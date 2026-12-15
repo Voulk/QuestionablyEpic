@@ -115,14 +115,15 @@ class ItemSet {
         manaPerc: 1, // For percentage mana increases (usually enchants / metagem, not for talents)
         allyStats: 0,
         bonusHPS: 0, // Percent increases to score.
-      } :
-      {
+      } : gameType === "Classic" ? {
         spellpower: 0,
         intellect: 169, // Technically changes per race.
         spirit: 188, // Technically changes per race.
         hps: 0,
         mp5: 0,
-      }
+      } : { // Forever
+        intellect: 10,
+      };
       if (this.spec === "Restoration Shaman" || this.spec === "Holy Paladin" || this.spec === "Preservation Evoker") stats.intellect = 620;
       else if (this.spec === "Discipline Priest" || this.spec === "Holy Priest" || this.spec === "Restoration Druid") stats.intellect = 620;
       else if (this.spec === "Mistweaver Monk") stats.intellect = 620;
@@ -136,7 +137,7 @@ class ItemSet {
     let setSockets = 0;
     
     if (gameType === "Classic") {
-      // Replace every item with a duplicate.
+      // Replace every item with a duplicate. For Reforging reasons.
       this.itemList = this.itemList.map(item => JSON.parse(JSON.stringify(item)));
     }
 

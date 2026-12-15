@@ -11,7 +11,7 @@ import CardActionArea from "@mui/material/CardActionArea";
 import ItemCardButtonWithMenu from "../GeneralComponents/ItemCardButtonWithMenu";
 import { Difference } from "@mui/icons-material";
 import FileCopyIcon from "@mui/icons-material/FileCopy";
-import WowheadTooltip from "General/Modules/GeneralComponents/WHTooltips";
+import WowheadTooltip from "General/Modules/GeneralComponents/WowheadTooltip";
 import Item from "../../Items/Item";
 import { getTitanDiscName } from "Retail/Engine/EffectFormulas/Generic/PatchEffectItems/TitanDiscBeltData"
 
@@ -195,11 +195,12 @@ export default function ItemCard(props: ItemCardProps) {
   const itemKey: number = props.itemKey;
   const item: Item = props.item;
   const itemLevel: number = item.level;
-  let statString: string = buildStatStringSlim(item.stats, item.effect, currentLanguage);
+
+  const gameType: gameTypes = useSelector((state: any) => state.gameType);
+  let statString: string = buildStatStringSlim(item.stats, item.effect, currentLanguage, gameType);
   if (item.flags.includes("DelveBelt")) {
     //statString = getTitanDiscName(item.selectedOptions[0]);
   }
-  const gameType: gameTypes = useSelector((state: any) => state.gameType);
   const itemQuality = item.getQualityColor();
   const deleteActive = item.offhandID === 0;
   
@@ -257,6 +258,8 @@ export default function ItemCard(props: ItemCardProps) {
     itemName = getTranslatedItemName(item.id, currentLanguage, "", gameType);
   }
 
+  if (item.suffix) itemName += " " + item.suffix;
+
   return (
     <Grid item xs={12} sm={6} md={4} lg={4} xl={3}>
       <div style={{ position: "relative" }}>
@@ -294,7 +297,7 @@ export default function ItemCard(props: ItemCardProps) {
                   }}
                 >
                   <div className="container-MiniItemCards">
-                    <WowheadTooltip type={"item"} id={item.id} level={itemLevel} bonusIDS={item.bonusIDS} catalyzedID={item.catalyzedID} craftedStats={item.craftedStats} domain={gameType === "Retail" ? currentLanguage : "mop-classic"}>
+                    <WowheadTooltip type={"item"} id={item.id} level={itemLevel} bonusIDS={item.bonusIDS} catalyzedID={item.catalyzedID} craftedStats={item.craftedStats} gameType={gameType}>
                       <img
                         alt="img"
                         width={44}
