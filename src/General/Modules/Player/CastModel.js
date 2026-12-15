@@ -298,6 +298,14 @@ class CastModel {
       this.baseStatWeights = this.profile.defaultStatWeights;
       this.fightInfo.hps = 900;
     }
+    else if (spec === "Holy Paladin Forever") {
+      /*this.modelName = "Default";
+      this.profile = foreverDruidProfile;
+      this.talents = this.profile.defaultTalents || [];
+      this.runCastModel = this.profile.scoreSet
+      this.baseStatWeights = this.profile.defaultStatWeights;
+      this.fightInfo.hps = 900;*/
+    }
     else if (spec.includes("Forever")) {
       this.modelName = "Default";
       this.profile = null;
