@@ -192,6 +192,26 @@ const setSessionStorage = (key, value) => {
   sessionStorage.setItem(key, JSON.stringify(value));
 }
 
+const MAX_RAID_DIFFICULTY = 3;
+const DEFAULT_RAID_DIFFICULTY = [MAX_RAID_DIFFICULTY];
+
+/** Restore the last selected raid difficulty; session value is an array like [2] for Heroic. */
+function loadUfRaidDifficulty() {
+  const stored = getSessionStorageOrDefault("ufRaidDifficulty", DEFAULT_RAID_DIFFICULTY);
+
+  if (!Array.isArray(stored) || stored.length === 0) {
+    return [...DEFAULT_RAID_DIFFICULTY];
+  }
+
+  // Keep only one value in case older session data contains two selections.
+  const difficulty = Math.min(Number(stored[stored.length - 1]), MAX_RAID_DIFFICULTY);
+  if (!Number.isInteger(difficulty) || difficulty < 0) {
+    return [...DEFAULT_RAID_DIFFICULTY];
+  }
+
+  return [difficulty];
+}
+
 export default function UpgradeFinderFront(props) {
   const classes = useStyles();
   const { t, i18n } = useTranslation();
@@ -200,16 +220,7 @@ export default function UpgradeFinderFront(props) {
   const userSettings = useSelector((state) => state.playerSettings);
   const gameType = useSelector((state) => state.gameType);
   const helpBlurb = t("UpgradeFinderFront.HelpText");
-  const [ufRaidDifficulty, setUfRaidDifficulty] = useState(() => {
-    const stored = Math.min(getSessionStorageOrDefault("ufRaidDifficulty", [3]), 3);
-
-    if (!Array.isArray(stored) || stored.length === 0) {
-      return [3];
-    }
-
-    // Keep only one value in case older session data contains two selections.
-    return [stored[stored.length - 1]];
-  });
+  const [ufRaidDifficulty, setUfRaidDifficulty] = useState(loadUfRaidDifficulty);
   const [ufDungeonDifficulty, setUfDungeonDifficulty] = useState(() => {
     if (gameType !== "Retail") return getSessionStorageOrDefault("ufDungeonDifficulty", 1);
     return loadUfDungeonDifficulty();
