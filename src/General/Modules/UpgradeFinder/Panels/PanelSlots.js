@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { rootStyles } from "./PanelStyles";
 import { Typography, Grid, ToggleButton, ToggleButtonGroup } from "@mui/material";
 import ItemUpgradeCard from "./ItemUpgradeCard";
@@ -11,12 +11,7 @@ import { getTranslatedSlotName } from "locale/slotsLocale";
 import UFAccordion from "./ufComponents/ufAccordian";
 import UFAccordionSummary from "./ufComponents/ufAccordianSummary";
 import makeStyles from "@mui/styles/makeStyles";
-import {
-  filterUpgradeItems,
-  sortByScoreDescending,
-  buildSlotGroups,
-  buildSourceGroups,
-} from "./slotPanelUtils";
+import { filterUpgradeItems, buildSlotGroups, buildSourceGroups } from "./slotPanelUtils";
 
 const useToolbarStyles = makeStyles({
   toolbar: {
@@ -58,33 +53,46 @@ const useToolbarStyles = makeStyles({
   },
 });
 
-const iconReturn = (slot, spec) => {
-  switch (spec) {
-    case "Restoration Druid":
-    case "Restoration Druid Classic":
-      return require("Images/UpgradeFinderIcons/Leather/" + slot + ".jpg");
-    case "Mistweaver Monk":
-    case "Mistweaver Monk Classic":
-      return require("Images/UpgradeFinderIcons/Leather/" + slot + ".jpg");
-    case "Holy Paladin":
-    case "Holy Paladin Classic":
-      return require("Images/UpgradeFinderIcons/Plate/" + slot + ".jpg");
-    case "Restoration Shaman":
-    case "Preservation Evoker":
-    case "Restoration Shaman Classic":
-      return require("Images/UpgradeFinderIcons/Mail/" + slot + ".jpg");
-    case "Holy Priest":
-    case "Holy Priest Classic":
-    case "Discipline Priest":
-    case "Discipline Priest Classic":
-      return require("Images/UpgradeFinderIcons/Cloth/" + slot + ".jpg");
-    default:
-      return [-1];
-  }
-};
+export default function SlotsContainer(props) {
+  const classes = rootStyles();
+  const toolbarClasses = useToolbarStyles();
+  const { t, i18n } = useTranslation();
+  const currentLanguage = i18n.language;
+  const itemDifferentials = props.itemDifferentials;
+  const spec = props.spec;
+  const itemTypesEnabled = props.playerSettings?.itemTypes || ["Drop", "Upgraded", "Bonus Roll"];
+  const [groupBy, setGroupBy] = useState("none");
 
-function ItemGrid({ items, itemDifferentials }) {
-  return (
+  const iconReturn = (slot, spec) => {
+    switch (spec) {
+      case "Restoration Druid":
+      case "Restoration Druid Classic":
+        return require("Images/UpgradeFinderIcons/Leather/" + slot + ".jpg");
+      case "Mistweaver Monk":
+      case "Mistweaver Monk Classic":
+        return require("Images/UpgradeFinderIcons/Leather/" + slot + ".jpg");
+      case "Holy Paladin":
+      case "Holy Paladin Classic":
+        return require("Images/UpgradeFinderIcons/Plate/" + slot + ".jpg");
+      case "Restoration Shaman":
+      case "Preservation Evoker":
+      case "Restoration Shaman Classic":
+        return require("Images/UpgradeFinderIcons/Mail/" + slot + ".jpg");
+      case "Holy Priest":
+      case "Holy Priest Classic":
+      case "Discipline Priest":
+      case "Discipline Priest Classic":
+        return require("Images/UpgradeFinderIcons/Cloth/" + slot + ".jpg");
+      default:
+        return [-1];
+    }
+  };
+
+  const upgrades = filterUpgradeItems(itemDifferentials, itemTypesEnabled);
+  const slotGroups = groupBy === "slot" ? buildSlotGroups(upgrades) : [];
+  const sourceGroups = groupBy === "source" ? buildSourceGroups(upgrades) : [];
+
+  const renderCards = (items) => (
     <Grid xs={12} container spacing={1}>
       {items.map((item, index) => (
         <ItemUpgradeCard
@@ -96,90 +104,48 @@ function ItemGrid({ items, itemDifferentials }) {
       ))}
     </Grid>
   );
-}
 
-function GroupAccordions({ groups, getTitle, getIcon, itemDifferentials }) {
-  return groups.map((group, i) => (
-    <UFAccordion
-      key={(group.key || group.labelKey) + "-accordion-" + i}
-      elevation={0}
-      style={{ backgroundColor: "rgba(255, 255, 255, 0.12)" }}
-    >
-      <UFAccordionSummary
-        expandIcon={<ExpandMoreIcon />}
-        aria-controls={`panel-${group.key}-content`}
-        id={`panel-${group.key}-header`}
-        style={{ verticalAlign: "middle", ...(getIcon ? {} : { paddingLeft: 12 }) }}
-      >
-        {getIcon ? (
-          <img
-            src={getIcon(group)}
-            height={30}
-            width={30}
-            alt=""
-            style={{ borderRadius: 4, border: "1px solid rgba(255, 255, 255, 0.12)", marginRight: 8 }}
-          />
-        ) : null}
-        <Typography align="center" variant="h6" noWrap color="primary">
-          {getTitle(group)} - {group.items.length} Upgrades
-        </Typography>
-      </UFAccordionSummary>
-      <AccordionDetails style={{ backgroundColor: "#191c23" }}>
-        <ItemGrid items={group.items} itemDifferentials={itemDifferentials} />
-      </AccordionDetails>
-    </UFAccordion>
-  ));
-}
+  const renderGroups = (groups, getTitle, showIcon) =>
+    groups.map((group, i) => (
+      <UFAccordion key={(group.key || group.labelKey) + "-accordion-" + i} elevation={0} style={{ backgroundColor: "rgba(255, 255, 255, 0.12)" }}>
+        <UFAccordionSummary
+          expandIcon={<ExpandMoreIcon />}
+          aria-controls={`panel-${group.key}-content`}
+          id={`panel-${group.key}-header`}
+          style={{ verticalAlign: "middle", ...(showIcon ? {} : { paddingLeft: 12 }) }}
+        >
+          {showIcon ? (
+            <img
+              src={iconReturn(group.iconSlot, spec)}
+              height={30}
+              width={30}
+              alt=""
+              style={{ borderRadius: 4, border: "1px solid rgba(255, 255, 255, 0.12)", marginRight: 8 }}
+            />
+          ) : null}
+          <Typography align="center" variant="h6" noWrap color="primary">
+            {getTitle(group)} - {group.items.length} Upgrades
+          </Typography>
+        </UFAccordionSummary>
+        <AccordionDetails style={{ backgroundColor: "#191c23" }}>{renderCards(group.items)}</AccordionDetails>
+      </UFAccordion>
+    ));
 
-export default function SlotsContainer(props) {
-  const classes = rootStyles();
-  const toolbarClasses = useToolbarStyles();
-  const { t, i18n } = useTranslation();
-  const currentLanguage = i18n.language;
-  const itemDifferentials = props.itemDifferentials;
-  const spec = props.spec;
-  const itemTypesEnabled = props.playerSettings?.itemTypes || ["Drop", "Upgraded", "Bonus Roll"];
-  const [groupBy, setGroupBy] = useState("none");
-
-  const upgrades = useMemo(() => {
-    return sortByScoreDescending(filterUpgradeItems(itemDifferentials, itemTypesEnabled));
-  }, [itemDifferentials, itemTypesEnabled]);
-
-  const slotGroups = useMemo(() => (groupBy === "slot" ? buildSlotGroups(upgrades) : []), [groupBy, upgrades]);
-  const sourceGroups = useMemo(() => (groupBy === "source" ? buildSourceGroups(upgrades) : []), [groupBy, upgrades]);
-
-  const handleGroupBy = (_event, next) => {
-    if (next !== null) setGroupBy(next);
-  };
-
-  const sourceLabel = (key) => {
-    if (key === "Raid") return t("Raid");
-    if (key === "Dungeon") return t("Dungeon");
-    if (key === "Crafted") return t("UpgradeFinder.Crafted");
-    if (key === "Delves") return t("UpgradeFinder.Delves");
-    return key;
-  };
-
-  let content = null;
+  let content = renderCards(upgrades);
   if (groupBy === "slot") {
-    content = (
-      <GroupAccordions
-        groups={slotGroups}
-        itemDifferentials={itemDifferentials}
-        getTitle={(group) => getTranslatedSlotName(group.labelKey, currentLanguage)}
-        getIcon={(group) => iconReturn(group.iconSlot, spec)}
-      />
-    );
+    content = renderGroups(slotGroups, (group) => getTranslatedSlotName(group.labelKey, currentLanguage), true);
   } else if (groupBy === "source") {
-    content = (
-      <GroupAccordions
-        groups={sourceGroups}
-        itemDifferentials={itemDifferentials}
-        getTitle={(group) => sourceLabel(group.key)}
-      />
+    content = renderGroups(
+      sourceGroups,
+      (group) => {
+        if (group.key === "Raid") return t("Raid");
+        if (group.key === "Dungeon") return t("Dungeon");
+        if (group.key === "Crafted") return t("UpgradeFinder.Crafted");
+        if (group.key === "Delves") return t("UpgradeFinder.Delves");
+        return group.key;
+      },
+      false
     );
-  } else {
-    content = <ItemGrid items={upgrades} itemDifferentials={itemDifferentials} />;
   }
 
   return (
@@ -196,7 +162,9 @@ export default function SlotsContainer(props) {
             exclusive
             size="small"
             value={groupBy}
-            onChange={handleGroupBy}
+            onChange={(_event, next) => {
+              if (next !== null) setGroupBy(next);
+            }}
             className={toolbarClasses.toggleGroup}
             aria-label={t("UpgradeFinder.GroupBy")}
           >

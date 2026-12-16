@@ -36,60 +36,33 @@ function isIncludedSource(item) {
   return true;
 }
 
-function matchesSlot(item, slot) {
-  if (slot === "AllMainhands") {
-    return item.slot === "1H Weapon" || item.slot === "2H Weapon";
-  }
-  if (slot === "Offhands") {
-    return item.slot === "Holdable" || item.slot === "Offhand" || item.slot === "Shield";
-  }
-  return item.slot === slot;
-}
-
-export function getSlotList() {
-  return SLOT_LIST;
-}
-
-export function sortByScoreDescending(items) {
-  return [...items].sort((a, b) => (a.score < b.score ? 1 : -1));
-}
-
-/** Positive-score upgrades that pass item-type and source exclusions. */
-export function filterUpgradeItems(itemList, itemTypesEnabled = ["Drop", "Upgraded", "Bonus Roll"]) {
-  return itemList.filter((item) => {
-    if (!(item.score > 0)) return false;
-    if (!matchesDropType(item, itemTypesEnabled)) return false;
-    if (!isIncludedSource(item)) return false;
-    return true;
-  });
-}
-
-export function filterItemListBySlot(itemList, slot, itemTypesEnabled) {
-  return itemList.filter((item) => {
-    if (!matchesDropType(item, itemTypesEnabled)) return false;
-    if (!isIncludedSource(item)) return false;
-    return matchesSlot(item, slot);
-  });
-}
-
-export function getSlotGroupKey(item) {
+function slotGroupKey(item) {
   if (item.slot === "1H Weapon" || item.slot === "2H Weapon") return "AllMainhands";
   if (item.slot === "Holdable" || item.slot === "Offhand" || item.slot === "Shield") return "Offhands";
   return item.slot;
 }
 
-/**
- * Build accordion groups ordered by each group's top upgrade score.
- * @param {Array} items already filtered/sorted upgrades
- * @param {Array<{key: string, label: string, iconSlot?: string}>} groupDefs
- * @param {(item) => string} getKey
- */
-export function buildOrderedGroups(items, groupDefs, getKey) {
+function sortByScoreDescending(items) {
+  return [...items].sort((a, b) => (a.score < b.score ? 1 : -1));
+}
+
+/** Positive-score upgrades that pass item-type and source exclusions. */
+export function filterUpgradeItems(itemList, itemTypesEnabled = ["Drop", "Upgraded", "Bonus Roll"]) {
+  return sortByScoreDescending(
+    itemList.filter((item) => {
+      if (!(item.score > 0)) return false;
+      if (!matchesDropType(item, itemTypesEnabled)) return false;
+      if (!isIncludedSource(item)) return false;
+      return true;
+    })
+  );
+}
+
+function buildOrderedGroups(items, groupDefs, getKey) {
   const buckets = {};
   groupDefs.forEach((def) => {
     buckets[def.key] = [];
   });
-
   items.forEach((item) => {
     const key = getKey(item);
     if (buckets[key]) buckets[key].push(item);
@@ -98,8 +71,7 @@ export function buildOrderedGroups(items, groupDefs, getKey) {
   return groupDefs
     .map((def) => {
       const groupItems = sortByScoreDescending(buckets[def.key] || []);
-      const topScore = groupItems.length ? groupItems[0].score : -Infinity;
-      return { ...def, items: groupItems, topScore };
+      return { ...def, items: groupItems, topScore: groupItems.length ? groupItems[0].score : -Infinity };
     })
     .filter((group) => group.items.length > 0)
     .sort((a, b) => (a.topScore < b.topScore ? 1 : -1));
@@ -111,7 +83,7 @@ export function buildSlotGroups(items) {
     labelKey: entry.label,
     iconSlot: entry.slot,
   }));
-  return buildOrderedGroups(items, defs, getSlotGroupKey);
+  return buildOrderedGroups(items, defs, slotGroupKey);
 }
 
 export function buildSourceGroups(items) {
@@ -120,6 +92,9 @@ export function buildSourceGroups(items) {
     ...SOURCE_ORDER.filter((key) => present.has(key)),
     ...[...present].filter((key) => !SOURCE_ORDER.includes(key)).sort(),
   ];
-  const defs = keys.map((key) => ({ key, label: key }));
-  return buildOrderedGroups(items, defs, (item) => item.dropLoc);
+  return buildOrderedGroups(
+    items,
+    keys.map((key) => ({ key })),
+    (item) => item.dropLoc
+  );
 }
