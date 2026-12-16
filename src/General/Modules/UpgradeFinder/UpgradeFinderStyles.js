@@ -58,12 +58,12 @@ export const UpgradeFinderStyles = makeStyles((theme) => ({
   },
   reportTabShell: {
     background: "linear-gradient(180deg, rgba(12, 14, 18, 0.96) 0%, rgba(22, 25, 32, 0.92) 100%)",
-    borderRadius: 12,
+    borderRadius: "12px 12px 0 0",
     border: "1px solid rgba(255, 255, 255, 0.12)",
     overflow: "hidden",
   },
   reportTabs: {
-    borderRadius: 12,
+    borderRadius: "12px 12px 0 0",
   },
   raidHeaderStyle: {
     backgroundImage: `url(${require("Images/Bosses/VenomousAbyssRaid.jpg")})`,
