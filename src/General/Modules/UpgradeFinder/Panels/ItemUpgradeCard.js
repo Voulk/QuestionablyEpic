@@ -231,6 +231,10 @@ export default function ItemCard(props) {
     if (item.source.instanceId === -4) {
       return craftedDB[item.source.encounterId];
     }
+    /* ---------------------------------- Delves -------------------------------- */
+    if (item.source.instanceId === -98) {
+      return "Delves";
+    }
     /* ----------------------------- Catalyst ----------------------------- */
     if (item.source.instanceId === 1307 && item.source.encounterId === 999) {
       return t("Catalyst");
