@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { rootStyles } from "./PanelStyles";
+import { rootStyles, sharedAccordionStyles, sharedAccordionSummaryStyles, sharedAccordionDetailsStyles } from "./PanelStyles";
 import { Typography, Grid, ToggleButton, ToggleButtonGroup } from "@mui/material";
 import ItemUpgradeCard from "./ItemUpgradeCard";
 import "./Panels.css";
@@ -107,12 +107,19 @@ export default function SlotsContainer(props) {
 
   const renderGroups = (groups, getTitle, showIcon) =>
     groups.map((group, i) => (
-      <UFAccordion key={(group.key || group.labelKey) + "-accordion-" + i} elevation={0} style={{ backgroundColor: "rgba(255, 255, 255, 0.12)" }}>
+      <UFAccordion
+        key={(group.key || group.labelKey) + "-accordion-" + i}
+        elevation={0}
+        style={sharedAccordionStyles}
+      >
         <UFAccordionSummary
           expandIcon={<ExpandMoreIcon />}
           aria-controls={`panel-${group.key}-content`}
           id={`panel-${group.key}-header`}
-          style={{ verticalAlign: "middle", ...(showIcon ? {} : { paddingLeft: 12 }) }}
+          style={{
+            ...sharedAccordionSummaryStyles,
+            ...(showIcon ? {} : { paddingLeft: 12 }),
+          }}
         >
           {showIcon ? (
             <img
@@ -123,11 +130,11 @@ export default function SlotsContainer(props) {
               style={{ borderRadius: 4, border: "1px solid rgba(255, 255, 255, 0.12)", marginRight: 8 }}
             />
           ) : null}
-          <Typography align="center" variant="h6" noWrap color="primary">
+          <Typography align="left" variant="h6" noWrap color="primary" style={{ display: "flex", alignItems: "center", gap: 8 }}>
             {getTitle(group)} - {group.items.length} Upgrades
           </Typography>
         </UFAccordionSummary>
-        <AccordionDetails style={{ backgroundColor: "#191c23" }}>{renderCards(group.items)}</AccordionDetails>
+        <AccordionDetails style={sharedAccordionDetailsStyles}>{renderCards(group.items)}</AccordionDetails>
       </UFAccordion>
     ));
 
