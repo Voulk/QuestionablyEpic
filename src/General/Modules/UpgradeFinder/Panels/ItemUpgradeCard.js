@@ -233,7 +233,7 @@ export default function ItemCard(props) {
     }
     /* ---------------------------------- Delves -------------------------------- */
     if (item.source.instanceId === -98) {
-      return "Delves";
+      return t("Delves");
     }
     /* ----------------------------- Catalyst ----------------------------- */
     if (item.source.instanceId === 1307 && item.source.encounterId === 999) {
