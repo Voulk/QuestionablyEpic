@@ -21,6 +21,22 @@ export const getVersion = (): string => {
 export const changeLog: entry[] = [
     {
     version: "12.1.5 / 5.5.4",
+    update: 15,
+    date: "December 28",
+    changes: [ 
+      "Updated item database & general Forever fixes",
+    ]
+  },
+  {
+    version: "12.1.5 / 5.5.4",
+    update: 14,
+    date: "December 15",
+    changes: [ 
+      "Added Forever support for Resto Druid",
+    ]
+  },
+    {
+    version: "12.1.5 / 5.5.4",
     update: 13,
     date: "October 22",
     changes: [ 
