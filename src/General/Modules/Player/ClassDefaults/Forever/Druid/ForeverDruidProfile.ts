@@ -41,7 +41,7 @@ export const foreverDruidProfile = {
 }
 
 export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, tierList = [], reporting = false) {
-    const fightLength = 5;
+    const fightLength = 4.5;
     const spellDB = JSON.parse(JSON.stringify(specSpellDB));
     const stats = JSON.parse(JSON.stringify(rawStats));
 
@@ -69,7 +69,7 @@ export function scoreDruidSet(rawStats: Stats, settings: PlayerSettings = {}, ti
 
 
     // Apply Stats
-    const state = { fightLength: 6, spec: "Restoration Druid Forever", statPercentages: convertStatPercentagesForever(stats, initialState.statBonuses, "Restoration Druid Forever"), settings: settings, talents: druidTalents};
+    const state = { fightLength: fightLength, spec: "Restoration Druid Forever", statPercentages: convertStatPercentagesForever(stats, initialState.statBonuses, "Restoration Druid Forever"), settings: settings, talents: druidTalents};
 
     // Cast Profile
     // Maybe use manaOverride instead of freeCast
