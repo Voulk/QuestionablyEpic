@@ -594,13 +594,15 @@ function displayReport(
                     >
                       <Grid item xs={12} md={4} style={{ paddingBottom: 8 }}>
                         <Grid container justifyContent="flex-start" width="100%">
-                          {/*<TopSetStatsPanel
+                          {gameType === "Retail" && (
+                          <TopSetStatsPanel
                             statList={statList}
                             statBreakdown={topSet.statBreakdown}
                             spec={player.spec}
                             currentLanguage={currentLanguage}
                             gameType={gameType}
-                          />*/}
+                          />
+                          )}
                         </Grid>
                       </Grid>
                       <Grid
