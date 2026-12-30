@@ -608,11 +608,18 @@
     },
     "UpgradeFinder": {
       "BackButton": "Back to Setup",
+      "Crafted": "Crafted",
       "CurrentRaid": "Amirdrassil",
+      "Delves": "Delves",
+      "GroupBy": "Group by",
+      "GroupNone": "None",
+      "GroupSlot": "Slot",
+      "GroupSource": "Source",
       "Header": "Find your next upgrade!",
       "MythicPlus": "Mythic +",
       "PvP": "PvP",
-      "UpgradeBySlot": "Upgrades by Slot",
+      "UpgradeBySlot": "All Upgrades",
+      "UpgradesCount": "Upgrades",
       "WorldBosses": "World Bosses"
     },
     "UpgradeFinderFront": {
