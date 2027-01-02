@@ -357,6 +357,7 @@ export default function TrinketChart({ player }) {
                   theme={themeSelection(theme ? "candidate2" : "wong")}
                   gameType={gameType}
                   breakdown={breakdown}
+                  player={player}
                 />
               </Grid>
             </Grid>
